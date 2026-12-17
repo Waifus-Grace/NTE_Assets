@@ -4573,6 +4573,197 @@
         "IsCanReset": false,
         "ConfigIDAsMessageID": false,
         "IsSecondStyle": false
+      },
+      "Redpoint.ActivityAwardMain.OpActivity.BicycleRacing": {
+        "RedpointTag": {
+          "TagName": "Redpoint.ActivityAwardMain.OpActivity.BicycleRacing"
+        },
+        "TriggerTypeArray": [
+          {
+            "TriggerTypeArray": [
+              "ERedPointTriggerType::TT_OpAct_First_BicycleRacing"
+            ]
+          }
+        ],
+        "RedPointCondition": {
+          "IDSelector": null,
+          "Condition": {}
+        },
+        "SaveType": "ERedPointSaveType::ST_Server",
+        "IsNotRemove": false,
+        "IsOnlyOneMessage": false,
+        "IsCombinationType": false,
+        "IsCanReset": false,
+        "ConfigIDAsMessageID": false,
+        "IsSecondStyle": false
+      },
+      "Redpoint.BicycleRacing.RaceOpen": {
+        "RedpointTag": {
+          "TagName": "Redpoint.BicycleRacing.RaceOpen"
+        },
+        "TriggerTypeArray": [
+          {
+            "TriggerTypeArray": [
+              "ERedPointTriggerType::TT_BicycleRacingRaceOpen"
+            ]
+          }
+        ],
+        "RedPointCondition": {
+          "IDSelector": null,
+          "Condition": {}
+        },
+        "SaveType": "ERedPointSaveType::ST_Server",
+        "IsNotRemove": false,
+        "IsOnlyOneMessage": false,
+        "IsCombinationType": false,
+        "IsCanReset": false,
+        "ConfigIDAsMessageID": true,
+        "IsSecondStyle": false
+      },
+      "Redpoint.Menu.juese.Appearance.GunSkin": {
+        "RedpointTag": {
+          "TagName": "Redpoint.Menu.juese.Appearance.GunSkin"
+        },
+        "TriggerTypeArray": [
+          {
+            "TriggerTypeArray": [
+              "ERedPointTriggerType::TT_Character_UnlockAppearanceLike"
+            ]
+          }
+        ],
+        "RedPointCondition": {
+          "IDSelector": null,
+          "Condition": {
+            "AppearanceType": "EAppearanceType::GunSkin"
+          }
+        },
+        "SaveType": "ERedPointSaveType::ST_Server",
+        "IsNotRemove": false,
+        "IsOnlyOneMessage": false,
+        "IsCombinationType": false,
+        "IsCanReset": false,
+        "ConfigIDAsMessageID": true,
+        "IsSecondStyle": false
+      },
+      "Redpoint.ActivityAwardMain.OpActivity.TreasureHunting": {
+        "RedpointTag": {
+          "TagName": "Redpoint.ActivityAwardMain.OpActivity.TreasureHunting"
+        },
+        "TriggerTypeArray": [
+          {
+            "TriggerTypeArray": [
+              "ERedPointTriggerType::TT_MAX"
+            ]
+          }
+        ],
+        "RedPointCondition": {
+          "IDSelector": null,
+          "Condition": {}
+        },
+        "SaveType": "ERedPointSaveType::ST_Server",
+        "IsNotRemove": false,
+        "IsOnlyOneMessage": false,
+        "IsCombinationType": false,
+        "IsCanReset": false,
+        "ConfigIDAsMessageID": false,
+        "IsSecondStyle": false
+      },
+      "Redpoint.ActivityAwardMain.OpActivity.BossRush": {
+        "RedpointTag": {
+          "TagName": "Redpoint.ActivityAwardMain.OpActivity.BossRush"
+        },
+        "TriggerTypeArray": [
+          {
+            "TriggerTypeArray": [
+              "ERedPointTriggerType::TT_OpAct_First_BossRush"
+            ]
+          }
+        ],
+        "RedPointCondition": {
+          "IDSelector": null,
+          "Condition": {}
+        },
+        "SaveType": "ERedPointSaveType::ST_Server",
+        "IsNotRemove": false,
+        "IsOnlyOneMessage": false,
+        "IsCombinationType": false,
+        "IsCanReset": false,
+        "ConfigIDAsMessageID": false,
+        "IsSecondStyle": false
+      },
+      "Redpoint.Menu.Mall.ForkShop.ForkLottery": {
+        "RedpointTag": {
+          "TagName": "Redpoint.Menu.Mall.ForkShop.ForkLottery"
+        },
+        "TriggerTypeArray": [
+          {
+            "TriggerTypeArray": [
+              "ERedPointTriggerType::TT_OpAct_First_ForkLottery"
+            ]
+          }
+        ],
+        "RedPointCondition": {
+          "IDSelector": null,
+          "Condition": {}
+        },
+        "SaveType": "ERedPointSaveType::ST_Server",
+        "IsNotRemove": false,
+        "IsOnlyOneMessage": false,
+        "IsCombinationType": false,
+        "IsCanReset": false,
+        "ConfigIDAsMessageID": true,
+        "IsSecondStyle": false
+      },
+      "Redpoint.Menu.Entry.ResourceManagement": {
+        "RedpointTag": {
+          "TagName": "Redpoint.Menu.Entry.ResourceManagement"
+        },
+        "TriggerTypeArray": [
+          {
+            "FunctionID": "ResourceManagement",
+            "TriggerTypeArray": [
+              "ERedPointTriggerType::TT_Function_UnLock"
+            ]
+          }
+        ],
+        "RedPointCondition": {
+          "IDSelector": {
+            "EntryIDs": [
+              "Unlock"
+            ]
+          },
+          "Condition": {}
+        },
+        "SaveType": "ERedPointSaveType::ST_Server",
+        "IsNotRemove": true,
+        "IsOnlyOneMessage": false,
+        "IsCombinationType": false,
+        "IsCanReset": false,
+        "ConfigIDAsMessageID": false,
+        "IsSecondStyle": false
+      },
+      "Redpoint.ActivityAwardMain.OpActivity.TreasureHunting.CanDig": {
+        "RedpointTag": {
+          "TagName": "Redpoint.ActivityAwardMain.OpActivity.TreasureHunting.CanDig"
+        },
+        "TriggerTypeArray": [
+          {
+            "TriggerTypeArray": [
+              "ERedPointTriggerType::TT_TreasureHuntingDataChanged"
+            ]
+          }
+        ],
+        "RedPointCondition": {
+          "IDSelector": null,
+          "Condition": {}
+        },
+        "SaveType": "ERedPointSaveType::ST_Server",
+        "IsNotRemove": false,
+        "IsOnlyOneMessage": false,
+        "IsCombinationType": false,
+        "IsCanReset": false,
+        "ConfigIDAsMessageID": false,
+        "IsSecondStyle": true
       }
     }
   }

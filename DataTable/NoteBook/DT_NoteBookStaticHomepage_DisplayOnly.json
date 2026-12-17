@@ -7,9 +7,10 @@
     "Package": "/Game/DataTable/NoteBook/DT_NoteBookStaticHomepage_DisplayOnly",
     "Properties": {
       "RowStruct": {
-        "ObjectName": "Class'NoteBookStaticHomepage'",
+        "ObjectName": "Class'NoteBookStaticHomepageDisplayOnly'",
         "ObjectPath": "/Script/HTGame"
-      }
+      },
+      "ImportKeyField": "RowName"
     },
     "Rows": {
       "TestArticleNPC": {
@@ -23,10 +24,7 @@
         "ImageAvatar": {
           "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_039.player_039",
           "SubPathString": ""
-        },
-        "likeCount": 2267,
-        "fansCount": 186,
-        "FollowCount": 78
+        }
       },
       "TestArticleNPC2": {
         "NPCID": "Bagel_NPC_002_Name",
@@ -34,15 +32,25 @@
           "TableId": "/Game/Text/Bagel/ST_Bagel_Name.ST_Bagel_Name",
           "Key": "Bagel_NPC_002_Name",
           "SourceString": "奈丽",
-          "LocalizedString": "Nelly"
+          "LocalizedString": "奈丽"
         },
         "ImageAvatar": {
           "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_054.player_054",
           "SubPathString": ""
+        }
+      },
+      "Bagel_109_Name": {
+        "NPCID": "Bagel_109_Name",
+        "Name": {
+          "TableId": "/Game/Text/Bagel/ST_Bagel_Name.ST_Bagel_Name",
+          "Key": "Bagel_109_Name",
+          "SourceString": "噗卡内幕挖掘机",
+          "LocalizedString": "噗卡内幕挖掘机"
         },
-        "likeCount": 0,
-        "fansCount": 0,
-        "FollowCount": 0
+        "ImageAvatar": {
+          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_059.player_059",
+          "SubPathString": ""
+        }
       }
     }
   }

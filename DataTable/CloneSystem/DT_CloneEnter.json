@@ -19,6 +19,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "001",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "DLC_levelbreakthrough_001",
           "DLC_levelbreakthrough_002",
@@ -42,13 +43,13 @@
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "DT_CloneEnter_HuDiNiName",
           "SourceString": "胡迪尼的魔术舞台",
-          "LocalizedString": "Houdinii's Magic Stage"
+          "LocalizedString": "胡迪尼的魔术舞台"
         },
         "CloneDes": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "CloneEnter_01_Des",
           "SourceString": "关于「胡迪尼」本人，他的传言就像他的魔术一样精彩。擅长纸牌魔术的青年亦或是善于变物的俏皮女郎？又或者这位以逃脱魔术扬名的大魔术师，早就逃出了时间的囚牢，成为了最自由的鸽子。\r\n无人知晓。",
-          "LocalizedString": "As for Houdinii himself, the rumors are as spectacular as his magic. A young man skilled in card tricks, or perhaps a playful trickster adept at transformations? Could it be that this grand magician, famous for his escape acts, has already escaped Time's prison and become the freest dove of all?\r\nNo one knows for certain."
+          "LocalizedString": "关于「胡迪尼」本人，他的传言就像他的魔术一样精彩。擅长纸牌魔术的青年亦或是善于变物的俏皮女郎？又或者这位以逃脱魔术扬名的大魔术师，早就逃出了时间的囚牢，成为了最自由的鸽子。\r\n无人知晓。"
         },
         "WeeklyIconTips": {
           "AssetPathName": "",
@@ -69,6 +70,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "004",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "DLC_talent_001",
           "DLC_talent_002",
@@ -87,13 +89,13 @@
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "CloneEnter_02_Name",
           "SourceString": "胡迪尼的诡计舞台",
-          "LocalizedString": "Houdinii's Schemes"
+          "LocalizedString": "胡迪尼的诡计舞台"
         },
         "CloneDes": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "CloneEnter_02_Des",
           "SourceString": "这是全世界最伟大的「魔术师」胡迪尼先生精心准备的彩蛋表演！「哦可怜的——我是说，可爱的，可爱的幸运儿，挑选你喜欢的剧目吧，毕竟这是唯一你能自己决定的事情了。」",
-          "LocalizedString": "This is a special bonus performance carefully prepared by the world's greatest magician, Mr. Houdinii! Oh poor little—I mean, cute, cute lucky one… choose whichever show you prefer. After all, this is the only thing you'll get to decide for yourself."
+          "LocalizedString": "这是全世界最伟大的「魔术师」胡迪尼先生精心准备的彩蛋表演！「哦可怜的——我是说，可爱的，可爱的幸运儿，挑选你喜欢的剧目吧，毕竟这是唯一你能自己决定的事情了。」"
         },
         "WeeklyIconTips": {
           "AssetPathName": "",
@@ -114,6 +116,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "005",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "DLC_forkbreakthrough_001",
           "DLC_forkbreakthrough_002",
@@ -132,13 +135,13 @@
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "CloneEnter_03_Name",
           "SourceString": "泡影罐头工厂",
-          "LocalizedString": "Bubble Can Factory"
+          "LocalizedString": "泡影罐头工厂"
         },
         "CloneDes": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "CloneEnter_03_Des",
           "SourceString": "卡珊德拉女士知名话剧《红锡兵和蓝锡兵》于「海角巨蛋」热烈上映中！持有观影票根，可享受泡影罐头半价优惠！「赞颂最良心的罐头商人！赞颂最美丽的卡珊德拉女士！」",
-          "LocalizedString": "Ms. Cassandra's famous play \"The Red Tin Soldier and the Blue Tin Soldier\" is now showing to great acclaim at Cape Dome! Show your ticket stub and enjoy half-price Bubble Cans! \"Praise the most honest canned goods merchant! Praise the most beautiful Ms. Cassandra!\""
+          "LocalizedString": "卡珊德拉女士知名话剧《红锡兵和蓝锡兵》于「海角巨蛋」热烈上映中！持有观影票根，可享受泡影罐头半价优惠！「赞颂最良心的罐头商人！赞颂最美丽的卡珊德拉女士！」"
         },
         "WeeklyIconTips": {
           "AssetPathName": "",
@@ -148,7 +151,7 @@
         "StaminaCount": 40,
         "bShowSkipUI": true,
         "CloneSystemContainIcon": {
-          "AssetPathName": "/Game/UI/UI/CloneSystem/UI_CloneIcon/UI_Icon_Clone_GuanTou_Enter.UI_Icon_Clone_GuanTou_Enter",
+          "AssetPathName": "/Game/UI/UI/CloneSystem/UI_CloneIcon/UI_Icon_Clone_TuZiDong_Enter.UI_Icon_Clone_TuZiDong_Enter",
           "SubPathString": ""
         }
       },
@@ -159,6 +162,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "005",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "DLC_equipment_001",
           "DLC_equipment_002",
@@ -178,13 +182,13 @@
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "CloneEnter_04_Name",
           "SourceString": "兔子洞",
-          "LocalizedString": "Rabbit Hole"
+          "LocalizedString": "兔子洞"
         },
         "CloneDes": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "CloneEnter_04_Des",
           "SourceString": "一只黑兔子掉进洞里，一只灰兔子掉进洞里，一只白兔子看着怀表说：「要迟到了！要迟到了！」所以跳吧！跳吧！快跳进洞里！游戏要开始了！",
-          "LocalizedString": "A black rabbit fell into the hole, a gray rabbit fell into the hole, and a white rabbit looked at its pocket watch and said: \"We're going to be late! We're going to be late!\" So jump! Jump! Hurry and jump into the hole! The game is about to begin!"
+          "LocalizedString": "一只黑兔子掉进洞里，一只灰兔子掉进洞里，一只白兔子看着怀表说：「要迟到了！要迟到了！」所以跳吧！跳吧！快跳进洞里！游戏要开始了！"
         },
         "WeeklyIconTips": {
           "AssetPathName": "",
@@ -194,7 +198,7 @@
         "StaminaCount": 40,
         "bShowSkipUI": true,
         "CloneSystemContainIcon": {
-          "AssetPathName": "/Game/UI/UI/CloneSystem/UI_CloneIcon/UI_Icon_Clone_TuZiDong_Enter.UI_Icon_Clone_TuZiDong_Enter",
+          "AssetPathName": "/Game/UI/UI/CloneSystem/UI_CloneIcon/UI_Icon_Clone_GuanTou_Enter.UI_Icon_Clone_GuanTou_Enter",
           "SubPathString": ""
         }
       },
@@ -205,6 +209,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "001",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "WeeklyClone_Boss05"
         ],
@@ -219,13 +224,13 @@
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_Hockshop_Des",
           "SourceString": "墨菲克斯",
-          "LocalizedString": "Morphix"
+          "LocalizedString": "墨菲克斯"
         },
         "CloneDes": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_Hockshop_Introduce",
           "SourceString": "月光当铺是异象墨菲克斯产生的单独空间，只有拥有强烈愿望的人才能进入。",
-          "LocalizedString": "Pawn Moonlight is a separate space created by the Anomaly Morphix; only those with strong desires can enter."
+          "LocalizedString": "月光当铺是异象墨菲克斯产生的单独空间，只有拥有强烈愿望的人才能进入。"
         },
         "WeeklyIconTips": {
           "AssetPathName": "/Game/UI/UI/SystematicGameFeatureUnlock/UnlockIcon/UI_YH_FB_FunctionUnLockIcon_1.UI_YH_FB_FunctionUnLockIcon_1",
@@ -246,6 +251,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "005",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "WeeklyClone_Boss10"
         ],
@@ -260,13 +266,13 @@
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_Hotel_Name",
           "SourceString": "永不谢幕的阿拉克涅",
-          "LocalizedString": "The Never-ending Arachne"
+          "LocalizedString": "永不谢幕的阿拉克涅"
         },
         "CloneDes": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "DT_CloneEnter_Hotel",
           "SourceString": "何人惊扰她的安眠？\r\n何人牵起她的裙袂？\r\n何人……愿共舞一曲？",
-          "LocalizedString": "Who dares disturb her slumber?\r\nWho lifts the hem of her dress?\r\nWho… wishes to dance with her?"
+          "LocalizedString": "何人惊扰她的安眠？\r\n何人牵起她的裙袂？\r\n何人……愿共舞一曲？"
         },
         "WeeklyIconTips": {
           "AssetPathName": "/Game/UI/UI/SystematicGameFeatureUnlock/UnlockIcon/UI_YH_FB_FunctionUnLockIcon_2.UI_YH_FB_FunctionUnLockIcon_2",
@@ -287,6 +293,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "None",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [],
         "NotContainsCloneIDsToMap": [],
         "UnlockLevel": 0,
@@ -320,6 +327,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "004",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [],
         "NotContainsCloneIDsToMap": [],
         "UnlockLevel": 1,
@@ -332,13 +340,13 @@
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "AbyssClone",
           "SourceString": "轨外之境",
-          "LocalizedString": "Beyond the Rails"
+          "LocalizedString": "轨外之境"
         },
         "CloneDes": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "AbyssClone_Desc",
           "SourceString": "亲爱的乘客，欢迎您乘坐海特洛市异象列车「幽灵号」。为保证您与其他乘客的乘车安全，请您严格遵守《幽灵号乘客守则》，文明乘车。祝您旅途愉快。",
-          "LocalizedString": "Dear passengers, welcome aboard Hethereau's Anomaly Metro \"Ghost Train.\" To ensure your safety and that of other passengers, please strictly follow the \"Ghost Train Passenger Manual\" and ride courteously. We wish you a pleasant journey."
+          "LocalizedString": "亲爱的乘客，欢迎您乘坐海特洛市异象列车「幽灵号」。为保证您与其他乘客的乘车安全，请您严格遵守《幽灵号乘客守则》，文明乘车。祝您旅途愉快。"
         },
         "WeeklyIconTips": {
           "AssetPathName": "",
@@ -359,6 +367,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "None",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "robbank"
         ],
@@ -376,7 +385,7 @@
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "AbyssClone_Desc",
           "SourceString": "亲爱的乘客，欢迎您乘坐海特洛市异象列车「幽灵号」。为保证您与其他乘客的乘车安全，请您严格遵守《幽灵号乘客守则》，文明乘车。祝您旅途愉快。",
-          "LocalizedString": "Dear passengers, welcome aboard Hethereau's Anomaly Metro \"Ghost Train.\" To ensure your safety and that of other passengers, please strictly follow the \"Ghost Train Passenger Manual\" and ride courteously. We wish you a pleasant journey."
+          "LocalizedString": "亲爱的乘客，欢迎您乘坐海特洛市异象列车「幽灵号」。为保证您与其他乘客的乘车安全，请您严格遵守《幽灵号乘客守则》，文明乘车。祝您旅途愉快。"
         },
         "WeeklyIconTips": {
           "AssetPathName": "",
@@ -397,6 +406,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "None",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "LibraryText",
           "LibraryText_0"
@@ -412,13 +422,13 @@
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "DT_CloneEnter_HuDiNiName",
           "SourceString": "胡迪尼的魔术舞台",
-          "LocalizedString": "Houdinii's Magic Stage"
+          "LocalizedString": "胡迪尼的魔术舞台"
         },
         "CloneDes": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "CloneEnter_01_Des",
           "SourceString": "关于「胡迪尼」本人，他的传言就像他的魔术一样精彩。擅长纸牌魔术的青年亦或是善于变物的俏皮女郎？又或者这位以逃脱魔术扬名的大魔术师，早就逃出了时间的囚牢，成为了最自由的鸽子。\r\n无人知晓。",
-          "LocalizedString": "As for Houdinii himself, the rumors are as spectacular as his magic. A young man skilled in card tricks, or perhaps a playful trickster adept at transformations? Could it be that this grand magician, famous for his escape acts, has already escaped Time's prison and become the freest dove of all?\r\nNo one knows for certain."
+          "LocalizedString": "关于「胡迪尼」本人，他的传言就像他的魔术一样精彩。擅长纸牌魔术的青年亦或是善于变物的俏皮女郎？又或者这位以逃脱魔术扬名的大魔术师，早就逃出了时间的囚牢，成为了最自由的鸽子。\r\n无人知晓。"
         },
         "WeeklyIconTips": {
           "AssetPathName": "",
@@ -439,6 +449,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "005",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "Museum_Lamp_01",
           "Museum_Lamp_02"
@@ -454,7 +465,7 @@
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_Museum_Lamp_Name",
           "SourceString": "异象展品「灯」",
-          "LocalizedString": "Anomaly Exhibit \"Lamp\""
+          "LocalizedString": "异象展品「灯」"
         },
         "CloneDes": {
           "CultureInvariantString": null
@@ -478,6 +489,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "None",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "DLC_Hospital_Single",
           "DLC_Hospital_Multi"
@@ -493,7 +505,7 @@
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_Hospital_Name",
           "SourceString": "「无名医院」",
-          "LocalizedString": "Nameless Hospital"
+          "LocalizedString": "「无名医院」"
         },
         "CloneDes": {
           "CultureInvariantString": null
@@ -517,6 +529,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "004",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "WeeklyClone_Boss26"
         ],
@@ -531,13 +544,13 @@
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "WeeklyClone_Name_03",
           "SourceString": "讨债人",
-          "LocalizedString": "Debt Collector"
+          "LocalizedString": "讨债人"
         },
         "CloneDes": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "WeeklyClone_Des_03",
           "SourceString": "妄图窃取时间的「负债者」，不过是在时间的仓鼠轮上徒劳地奔逃。",
-          "LocalizedString": "The \"debtor\" who seeks to steal time merely runs in vain upon time's hamster wheel."
+          "LocalizedString": "妄图窃取时间的「负债者」，不过是在时间的仓鼠轮上徒劳地奔逃。"
         },
         "WeeklyIconTips": {
           "AssetPathName": "/Game/UI/UI/SystematicGameFeatureUnlock/UnlockIcon/UI_YH_FB_FunctionUnLockIcon_3.UI_YH_FB_FunctionUnLockIcon_3",
@@ -558,6 +571,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "None",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "DLC_Scaled_Single",
           "DLC_Scaled_Multi"
@@ -573,7 +587,7 @@
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_Scaled_Name",
           "SourceString": "爱丽丝的梳妆镜",
-          "LocalizedString": "Alice's Looking Glass"
+          "LocalizedString": "爱丽丝的梳妆镜"
         },
         "CloneDes": {
           "CultureInvariantString": null
@@ -597,6 +611,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "None",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "EndlessTrial_Clone"
         ],
@@ -611,13 +626,13 @@
           "TableId": "/Game/Text/ST_UI_Wy.ST_UI_Wy",
           "Key": "dt_cloneenter_EndlessTrial_name",
           "SourceString": "全站深境",
-          "LocalizedString": "Terminal Depths"
+          "LocalizedString": "全站深境"
         },
         "CloneDes": {
           "TableId": "/Game/Text/ST_UI_Wy.ST_UI_Wy",
           "Key": "dt_cloneenter_endlesstrial_desc",
           "SourceString": "亲爱的乘客您好，前方停靠，▇ ▇站。",
-          "LocalizedString": "Dear passengers, our next stop is ▇ ▇ Station."
+          "LocalizedString": "亲爱的乘客您好，前方停靠，▇ ▇站。"
         },
         "WeeklyIconTips": {
           "AssetPathName": "",
@@ -638,6 +653,7 @@
         "BelongsFloorArea": "None",
         "floor": 0,
         "BelongsAreaID": "001",
+        "ShowInMiniMapType": 3,
         "CloneSystemIDs": [
           "WeeklyClone_Boss36"
         ],
@@ -652,19 +668,61 @@
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "WeeklyClone_Name_36",
           "SourceString": "贵腐巢母",
-          "LocalizedString": "Amber Broodmother"
+          "LocalizedString": "贵腐巢母"
         },
         "CloneDes": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "WeeklyClone_Des_36",
           "SourceString": "母亲将我栽种到花园里，那里有温暖的阳光，甘甜的露水，有我的兄弟姊妹……可是母亲啊，人应该被栽种吗？",
-          "LocalizedString": "Mother planted me in the Garden. The sunlight was warm, the dew was sweet, and my brothers and sisters were there… But Mother, are people meant to be planted?"
+          "LocalizedString": "母亲将我栽种到花园里，那里有温暖的阳光，甘甜的露水，有我的兄弟姊妹……可是母亲啊，人应该被栽种吗？"
         },
         "WeeklyIconTips": {
           "AssetPathName": "/Game/UI/UI/SystematicGameFeatureUnlock/UnlockIcon/UI_YH_FB_FunctionUnLockIcon_4.UI_YH_FB_FunctionUnLockIcon_4",
           "SubPathString": ""
         },
         "ExitCloneTransferID": "WeeklyCloneExit_Boss36",
+        "StaminaCount": 60,
+        "bShowSkipUI": false,
+        "CloneSystemContainIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "WeeklyClone_Boss39": {
+        "CloneSystemContainID": "WeeklyClone_Boss39",
+        "BelongLevelName": "XL_map_bigworld_test",
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0,
+        "BelongsAreaID": "001",
+        "ShowInMiniMapType": 3,
+        "CloneSystemIDs": [
+          "WeeklyClone_Boss39"
+        ],
+        "NotContainsCloneIDsToMap": [],
+        "UnlockLevel": 1,
+        "AwardDropID": "None",
+        "VisionID": "None",
+        "YaHahaID": "Yahaha_Weekly_Boss39",
+        "FuncUnlockID": "None",
+        "bWeeklyClone": true,
+        "CloneName": {
+          "TableId": "/Game/Text/ST_Clone.ST_Clone",
+          "Key": "WeeklyClone_Name_39",
+          "SourceString": "审判官",
+          "LocalizedString": "审判官"
+        },
+        "CloneDes": {
+          "TableId": "/Game/Text/ST_Clone.ST_Clone",
+          "Key": "WeeklyClone_Des_39",
+          "SourceString": "当审判的权柄被放上天平的一端，另一端又要放上什么？",
+          "LocalizedString": "当审判的权柄被放上天平的一端，另一端又要放上什么？"
+        },
+        "WeeklyIconTips": {
+          "AssetPathName": "/Game/UI/UI/SystematicGameFeatureUnlock/UnlockIcon/UI_YH_FB_FunctionUnLockIcon_5.UI_YH_FB_FunctionUnLockIcon_5",
+          "SubPathString": ""
+        },
+        "ExitCloneTransferID": "WeeklyCloneExit_Boss39",
         "StaminaCount": 60,
         "bShowSkipUI": false,
         "CloneSystemContainIcon": {

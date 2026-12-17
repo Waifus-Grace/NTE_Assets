@@ -2564,9 +2564,21 @@
         "bOnlyLoad": false,
         "bOnlyInVisibleActors": false
       },
+      "Maria_Quest": {
+        "BeginQuest": "q210101",
+        "EndQuest": "q210199_122",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/QuestDataLayer/q210101.q210101",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
       "q112000": {
         "BeginQuest": "q112001",
-        "EndQuest": "q112101",
+        "EndQuest": "q112090",
         "DataLayerAssets": [
           {
             "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/q112000.q112000",
@@ -2576,9 +2588,21 @@
         "bOnlyLoad": false,
         "bOnlyInVisibleActors": false
       },
+      "q112090_FakeOperaHouse": {
+        "BeginQuest": "q112088",
+        "EndQuest": "q112090",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/q112090_FakeOperaHouse.q112090_FakeOperaHouse",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
       "PUKA_Mainland_Art": {
         "BeginQuest": "q112001",
-        "EndQuest": "q112101",
+        "EndQuest": "q112054_01",
         "DataLayerAssets": [
           {
             "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PUKA_Mainland_Art.PUKA_Mainland_Art",
@@ -2588,12 +2612,252 @@
         "bOnlyLoad": false,
         "bOnlyInVisibleActors": false
       },
+      "PUKA_Mainland_Art_02": {
+        "BeginQuest": "q112066",
+        "EndQuest": "q112067",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PUKA_Mainland_Art.PUKA_Mainland_Art",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PUKA_Mainland_Art_03": {
+        "BeginQuest": "q112078",
+        "EndQuest": "q112090",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PUKA_Mainland_Art.PUKA_Mainland_Art",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PUKA_Mainland_Art_03_Preload": {
+        "BeginQuest": "q112077",
+        "EndQuest": "q112090",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PUKA_Mainland_Art.PUKA_Mainland_Art",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": true,
+        "bOnlyInVisibleActors": false
+      },
+      "DLC_PuzzleMaze_Rei_Art": {
+        "BeginQuest": "q112054",
+        "EndQuest": "q112064",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/DLC_PuzzleMaze_Rei_Art.DLC_PuzzleMaze_Rei_Art",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "DLC_PuzzleMaze_Nitsa_01_Art": {
+        "BeginQuest": "q112066",
+        "EndQuest": "q112069",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/DLC_PuzzleMaze_Nitsa_01_Art.DLC_PuzzleMaze_Nitsa_01_Art",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "DLC_PuzzleMaze_Nitsa_02_Art": {
+        "BeginQuest": "q112069",
+        "EndQuest": "q112071",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/DLC_PuzzleMaze_Nitsa_02_Art.DLC_PuzzleMaze_Nitsa_02_Art",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "DLC_PuzzleMaze_Nitsa_03_Art": {
+        "BeginQuest": "q112071",
+        "EndQuest": "q112077",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/DLC_PuzzleMaze_Nitsa_03_Art.DLC_PuzzleMaze_Nitsa_03_Art",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "DLC_PuzzleMaze_Nitsa_Wild_Art": {
+        "BeginQuest": "q112072",
+        "EndQuest": "q112077",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/DLC_PuzzleMaze_Nitsa_Wild_Art.DLC_PuzzleMaze_Nitsa_Wild_Art",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "DLC_PuzzleMaze_Player_Art": {
+        "BeginQuest": "q112062",
+        "EndQuest": "q112064",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/DLC_PuzzleMaze_Player_Art.DLC_PuzzleMaze_Player_Art",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "DLC_PuzzleMaze_PlayerBroken_Art": {
+        "BeginQuest": "q112064_01",
+        "EndQuest": "q112066",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/DLC_PuzzleMaze_PlayerBroken_Art.DLC_PuzzleMaze_PlayerBroken_Art",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PUKA_Boss_Art": {
+        "BeginQuest": "q112082",
+        "EndQuest": "q112087",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PUKA_Boss_Art.PUKA_Boss_Art",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
       "PUKA_Mainland_Level": {
         "BeginQuest": "q112001",
-        "EndQuest": "q112101",
+        "EndQuest": "q112054_01",
         "DataLayerAssets": [
           {
             "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PUKA_Mainland_Level.PUKA_Mainland_Level",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PUKA_Mainland_Level_02": {
+        "BeginQuest": "q112066",
+        "EndQuest": "q112067",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PUKA_Mainland_Level.PUKA_Mainland_Level",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PUKA_Mainland_Level_03": {
+        "BeginQuest": "q112078",
+        "EndQuest": "q112090",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PUKA_Mainland_Level.PUKA_Mainland_Level",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PuzzleMaze_Rei_Level": {
+        "BeginQuest": "q112054",
+        "EndQuest": "q112064",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PuzzleMaze_Rei_Level.PuzzleMaze_Rei_Level",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PuzzleMaze_Nitsa_01_Level": {
+        "BeginQuest": "q112066",
+        "EndQuest": "q112069",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PuzzleMaze_Nitsa_01_Level.PuzzleMaze_Nitsa_01_Level",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PuzzleMaze_Nitsa_02_Level": {
+        "BeginQuest": "q112070",
+        "EndQuest": "q112071",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PuzzleMaze_Nitsa_02_Level.PuzzleMaze_Nitsa_02_Level",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PuzzleMaze_Nitsa_03_Level": {
+        "BeginQuest": "q112071",
+        "EndQuest": "q112077",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PuzzleMaze_Nitsa_03_Level.PuzzleMaze_Nitsa_03_Level",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PuzzleMaze_Nitsa_Wild_Level": {
+        "BeginQuest": "q112072",
+        "EndQuest": "q112077",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PuzzleMaze_Nitsa_Wild_Level.PuzzleMaze_Nitsa_Wild_Level",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PuzzleMaze_Player_Level": {
+        "BeginQuest": "q112062",
+        "EndQuest": "q112066",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PuzzleMaze_Player_Level.PuzzleMaze_Player_Level",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PUKA_Boss_Level": {
+        "BeginQuest": "q112082",
+        "EndQuest": "q112087",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_DLC/DLC_MainQuestPUKA/PUKA_Boss_Level.PUKA_Boss_Level",
             "SubPathString": ""
           }
         ],
@@ -2978,6 +3242,258 @@
         "DataLayerAssets": [
           {
             "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/QuestDataLayer/Q111000/Q111000_Meta_GamePlay.Q111000_Meta_GamePlay",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "K112601": {
+        "BeginQuest": "K112601",
+        "EndQuest": "K112610",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/QuestDataLayer/K112601.K112601",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "L200001": {
+        "BeginQuest": "L200001",
+        "EndQuest": "L200077",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/QuestDataLayer/L200001.L200001",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "L200016_Fish_Fenwei": {
+        "BeginQuest": "L200016",
+        "EndQuest": "L200039",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/QuestDataLayer/L200016_Fish_Fenwei.L200016_Fish_Fenwei",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "L200052": {
+        "BeginQuest": "L200052",
+        "EndQuest": "L200054",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/QuestDataLayer/L200052.L200052",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "L200057_Sea_Fenwei": {
+        "BeginQuest": "L200057",
+        "EndQuest": "L200074",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/QuestDataLayer/L200057_Sea_Fenwei.L200057_Sea_Fenwei",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "L200074_Sea_Boss": {
+        "BeginQuest": "L200074",
+        "EndQuest": "L200075",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/QuestDataLayer/L200074_Sea_Boss.L200074_Sea_Boss",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "K112801": {
+        "BeginQuest": "K112801",
+        "EndQuest": "K112808",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/QuestDataLayer/K112801.K112801",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "Main_Nemo": {
+        "BeginQuest": "q210008",
+        "EndQuest": "q210081",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/QuestDataLayer/MainQuest_Nemo.MainQuest_Nemo",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PlayerPrison_Art_q210018": {
+        "BeginQuest": "q210018",
+        "EndQuest": "q210021",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_01.PlayerPrison_Art_01",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_02.PlayerPrison_Art_02",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PlayerPrison_Art_q210026": {
+        "BeginQuest": "q210026",
+        "EndQuest": "q210030",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_01.PlayerPrison_Art_01",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_02.PlayerPrison_Art_02",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_04.PlayerPrison_Art_04",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PlayerPrison_Art_q210045": {
+        "BeginQuest": "q210045",
+        "EndQuest": "q210048",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_01.PlayerPrison_Art_01",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_02.PlayerPrison_Art_02",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_03.PlayerPrison_Art_03",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "CybelePrison_Art_q210033": {
+        "BeginQuest": "q210031",
+        "EndQuest": "q210033",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/CybelePrison_Art_01.CybelePrison_Art_01",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "MultiplayerPrison_Art_q210034": {
+        "BeginQuest": "q210035",
+        "EndQuest": "q210041",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/MultiplayerPrison_Art.MultiplayerPrison_Art",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_01.PlayerPrison_Art_01",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_02.PlayerPrison_Art_02",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_04.PlayerPrison_Art_04",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PlayerPrison_Art_q210057": {
+        "BeginQuest": "q210057",
+        "EndQuest": "q210059",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_01.PlayerPrison_Art_01",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_02.PlayerPrison_Art_02",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_03.PlayerPrison_Art_03",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "PlayerPrison_Art_q210066": {
+        "BeginQuest": "q210066",
+        "EndQuest": "q210069",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_01.PlayerPrison_Art_01",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_02.PlayerPrison_Art_02",
+            "SubPathString": ""
+          },
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/PlayerPrison_Art_03.PlayerPrison_Art_03",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "MeetingPrison_Art_q210074": {
+        "BeginQuest": "q210073",
+        "EndQuest": "q210075",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps_prison/Map_BigWorld2/DATALAYER/ArtDataLayer/MeetingPrison_Art_01.MeetingPrison_Art_01",
+            "SubPathString": ""
+          }
+        ],
+        "bOnlyLoad": false,
+        "bOnlyInVisibleActors": false
+      },
+      "K112901": {
+        "BeginQuest": "K112901",
+        "EndQuest": "K112910",
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/QuestDataLayer/K112901.K112901",
             "SubPathString": ""
           }
         ],

@@ -3812,19 +3812,11 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 0.32
-          },
-          {
-            "Time": 2.0,
-            "Value": 0.4
-          },
-          {
-            "Time": 3.0,
-            "Value": 0.48
+            "Value": 0.28
           },
           {
             "Time": 5.0,
-            "Value": 0.64
+            "Value": 0.4
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -3925,6 +3917,174 @@
           {
             "Time": 5.0,
             "Value": 0.3
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "buff_Nitsa_CritBase": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 1.0,
+            "Value": 0.1
+          },
+          {
+            "Time": 4.0,
+            "Value": 0.175
+          },
+          {
+            "Time": 5.0,
+            "Value": 0.2
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "buff_Nitsa_Psychically": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 1.0,
+            "Value": 0.16
+          },
+          {
+            "Time": 2.0,
+            "Value": 0.2
+          },
+          {
+            "Time": 3.0,
+            "Value": 0.24
+          },
+          {
+            "Time": 5.0,
+            "Value": 0.32
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "buff_Nitsa_Psyche": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 1.0,
+            "Value": 0.16
+          },
+          {
+            "Time": 2.0,
+            "Value": 0.2
+          },
+          {
+            "Time": 3.0,
+            "Value": 0.24
+          },
+          {
+            "Time": 5.0,
+            "Value": 0.32
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "buff_Nitsa_StackCritDmg": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 1.0,
+            "Value": 0.16
+          },
+          {
+            "Time": 2.0,
+            "Value": 0.2
+          },
+          {
+            "Time": 3.0,
+            "Value": 0.24
+          },
+          {
+            "Time": 5.0,
+            "Value": 0.32
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "buff_Nitsa_StackCritDmgMax": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 1.0,
+            "Value": 0.48
+          },
+          {
+            "Time": 3.0,
+            "Value": 0.72
+          },
+          {
+            "Time": 4.0,
+            "Value": 0.84
+          },
+          {
+            "Time": 5.0,
+            "Value": 0.96
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "buff_Ellie_HPMax": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 1.0,
+            "Value": 0.3
+          },
+          {
+            "Time": 4.0,
+            "Value": 0.525
+          },
+          {
+            "Time": 5.0,
+            "Value": 0.6
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "buff_Ellie_DamageUp": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 1.0,
+            "Value": 0.003
+          },
+          {
+            "Time": 5.0,
+            "Value": 0.006
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "buff_Ellie_Mag": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 1.0,
+            "Value": 1.0
+          },
+          {
+            "Time": 5.0,
+            "Value": 2.0
           }
         ],
         "DefaultValue": 3.4028235E+38,

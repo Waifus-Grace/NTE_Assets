@@ -1391,6 +1391,106 @@
           "SubPathString": ""
         },
         "bReliveNeedAddAgain": false
+      },
+      "GA_Nitsa_Melee": {
+        "AbilityGameplayTag": {
+          "TagName": "Ability.Melee"
+        },
+        "GameplayEffectToActivate": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "bReliveNeedAddAgain": false
+      },
+      "GA_Nitsa_Skill": {
+        "AbilityGameplayTag": {
+          "TagName": "Ability.Skill"
+        },
+        "GameplayEffectToActivate": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "bReliveNeedAddAgain": false
+      },
+      "GA_Nitsa_UltraSkill": {
+        "AbilityGameplayTag": {
+          "TagName": "Ability.UltraSkill"
+        },
+        "GameplayEffectToActivate": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "bReliveNeedAddAgain": false
+      },
+      "GA_Nitsa_Passive_1": {
+        "AbilityGameplayTag": {
+          "TagName": "None"
+        },
+        "GameplayEffectToActivate": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/Buff_Nitsa078_Passive1.Buff_Nitsa078_Passive1_C",
+          "SubPathString": ""
+        },
+        "bReliveNeedAddAgain": false
+      },
+      "GA_Nitsa_Passive_2": {
+        "AbilityGameplayTag": {
+          "TagName": "None"
+        },
+        "GameplayEffectToActivate": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/Buff_Nitsa078_Passive2.Buff_Nitsa078_Passive2_C",
+          "SubPathString": ""
+        },
+        "bReliveNeedAddAgain": false
+      },
+      "GA_Eri044_Melee": {
+        "AbilityGameplayTag": {
+          "TagName": "Ability.Melee"
+        },
+        "GameplayEffectToActivate": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "bReliveNeedAddAgain": false
+      },
+      "GA_Eri044_Skill": {
+        "AbilityGameplayTag": {
+          "TagName": "Ability.Skill"
+        },
+        "GameplayEffectToActivate": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "bReliveNeedAddAgain": false
+      },
+      "GA_Eri044_UltraSkill": {
+        "AbilityGameplayTag": {
+          "TagName": "Ability.UltraSkill"
+        },
+        "GameplayEffectToActivate": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "bReliveNeedAddAgain": false
+      },
+      "GA_Eri044_Passive1": {
+        "AbilityGameplayTag": {
+          "TagName": "None"
+        },
+        "GameplayEffectToActivate": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/PassiveEffect/Buff_Eri044_Passive1.Buff_Eri044_Passive1_C",
+          "SubPathString": ""
+        },
+        "bReliveNeedAddAgain": false
+      },
+      "GA_Eri044_Passive2": {
+        "AbilityGameplayTag": {
+          "TagName": "None"
+        },
+        "GameplayEffectToActivate": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/PassiveEffect/Buff_Eri044_Passive2.Buff_Eri044_Passive2_C",
+          "SubPathString": ""
+        },
+        "bReliveNeedAddAgain": false
       }
     }
   }

@@ -1,0 +1,119 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_GunSkinData",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Character/Appearance/DT_GunSkinData",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'GunSkinData'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "GunSkin_1_0": {
+        "GunId": "Gun_1",
+        "Name": {
+          "Namespace": "",
+          "Key": "21BE9AAB407682C13215F8A1691A92BD",
+          "SourceString": "<!>枪械皮肤1_0",
+          "LocalizedString": "<!>枪械皮肤1_0"
+        },
+        "Quality": "EItemQuality::ITEM_QUALITY_WHITE",
+        "Desc": {
+          "Namespace": "",
+          "Key": "7F751C33451CBEA1CB2D92A251BA1F16",
+          "SourceString": "<!>枪械皮肤1_0描述",
+          "LocalizedString": "<!>枪械皮肤1_0描述"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_8.432_Pendant_8",
+          "SubPathString": ""
+        },
+        "MeshMaterials": [],
+        "SourceID": "None",
+        "SourceText": {
+          "TableId": "/Game/Text/ST_Output.ST_Output",
+          "Key": "CumLottery_name",
+          "SourceString": "「集市分福」活动获得",
+          "LocalizedString": "「集市分福」活动获得"
+        },
+        "SourceLockText": {
+          "CultureInvariantString": null
+        },
+        "IsDefault": true,
+        "IsCharacterShow": true,
+        "IsCheckLimitTime": true
+      },
+      "GunSkin_1_1": {
+        "GunId": "Gun_1",
+        "Name": {
+          "Namespace": "",
+          "Key": "12141CC14F62C0E2E2289DAC5331BF8F",
+          "SourceString": "<!>枪械皮肤1_1",
+          "LocalizedString": "<!>枪械皮肤1_1"
+        },
+        "Quality": "EItemQuality::ITEM_QUALITY_WHITE",
+        "Desc": {
+          "Namespace": "",
+          "Key": "675757A0494DE7ECC9C2AC9C31D75732",
+          "SourceString": "<!>枪械皮肤1_1描述",
+          "LocalizedString": "<!>枪械皮肤1_1描述"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_1.432_Pendant_1",
+          "SubPathString": ""
+        },
+        "MeshMaterials": [],
+        "SourceID": "None",
+        "SourceText": {
+          "TableId": "/Game/Text/ST_Output.ST_Output",
+          "Key": "CumLottery_name",
+          "SourceString": "「集市分福」活动获得",
+          "LocalizedString": "「集市分福」活动获得"
+        },
+        "SourceLockText": {
+          "CultureInvariantString": null
+        },
+        "IsDefault": false,
+        "IsCharacterShow": true,
+        "IsCheckLimitTime": true
+      },
+      "GunSkin_2_0": {
+        "GunId": "Gun_2",
+        "Name": {
+          "Namespace": "",
+          "Key": "638AE8D44CA0336931ECAABE6DAF25C0",
+          "SourceString": "<!>枪械皮肤2_0",
+          "LocalizedString": "<!>枪械皮肤2_0"
+        },
+        "Quality": "EItemQuality::ITEM_QUALITY_WHITE",
+        "Desc": {
+          "Namespace": "",
+          "Key": "2A2E36A74E29AED4C3329DB3136C2922",
+          "SourceString": "<!>枪械皮肤2_0描述",
+          "LocalizedString": "<!>枪械皮肤2_0描述"
+        },
+        "icon": {
+          "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_9.432_Pendant_9",
+          "SubPathString": ""
+        },
+        "MeshMaterials": [],
+        "SourceID": "None",
+        "SourceText": {
+          "TableId": "/Game/Text/ST_Output.ST_Output",
+          "Key": "CumLottery_name",
+          "SourceString": "「集市分福」活动获得",
+          "LocalizedString": "「集市分福」活动获得"
+        },
+        "SourceLockText": {
+          "CultureInvariantString": null
+        },
+        "IsDefault": true,
+        "IsCharacterShow": true,
+        "IsCheckLimitTime": true
+      }
+    }
+  }
+]

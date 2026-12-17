@@ -1,0 +1,56 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_PhoneCallMsg",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/DT_PhoneCallMsg",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'HTPhoneCallConfig'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "PhoneCallTest": {
+        "CallID": "PhoneCallTest",
+        "CallerName": {
+          "CultureInvariantString": "测试-Caller Name"
+        },
+        "CallerPortraitMaterial": {
+          "AssetPathName": "/Game/UI/Blueprints/Character/Abilityies/MI_CharacterAbilityIllustrate.MI_CharacterAbilityIllustrate",
+          "SubPathString": ""
+        },
+        "CallerPortraitFrames": [],
+        "CallerPortraitFrameRate": 12.0,
+        "IncomingDuration": 2.0,
+        "ClosingDuration": 0.5,
+        "Messages": [
+          {
+            "TableId": "/Game/Text/IntroduceMsg/ST_IntroduceMsg_World.ST_IntroduceMsg_World",
+            "Key": "PObⅡS-0026_Tip_005_Player",
+            "SourceString": "委托所说的异象，看来就在这附近。",
+            "LocalizedString": "委托所说的异象，看来就在这附近。"
+          },
+          {
+            "TableId": "/Game/Text/IntroduceMsg/ST_IntroduceMsg_World.ST_IntroduceMsg_World",
+            "Key": "SUW_YWL004_004",
+            "SourceString": "「国不再是国；而我的王，迷失于黄金乡。」",
+            "LocalizedString": "「国不再是国；而我的王，迷失于黄金乡。」"
+          }
+        ],
+        "UIClassName": "PhoneCallTestUI",
+        "bRestrictOperation": false,
+        "bForceWalk": false,
+        "BlockedInteractionMessage": {
+          "TableId": "/Game/Text/ST_Common.ST_Common",
+          "Key": "PhoneCall_InteractionBlocked",
+          "SourceString": "<!>此时正在电联中，请专注通话",
+          "LocalizedString": "<!>此时正在电联中，请专注通话"
+        },
+        "CompletionActions": [],
+        "WidgetLoadTimeout": 30.0
+      }
+    }
+  }
+]

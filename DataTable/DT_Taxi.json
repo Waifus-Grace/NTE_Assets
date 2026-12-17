@@ -13,12 +13,13 @@
     },
     "Rows": {
       "tq110001": {
+        "bEnabled": true,
         "QuestId": "tq110001",
         "QuestName": {
           "TableId": "/Game/Text/ST_Taxi.ST_Taxi",
           "Key": "Taxi_QuestName",
           "SourceString": "雨燕出行",
-          "LocalizedString": "Swift Travel"
+          "LocalizedString": "雨燕出行"
         },
         "ChapterID": "None",
         "ChapterProgress": -1.0,
@@ -50,7 +51,7 @@
               "TableId": "/Game/Text/ST_Taxi.ST_Taxi",
               "Key": "Taxi_Toguest",
               "SourceString": "前往乘客上车点",
-              "LocalizedString": "Go to the Passenger Pickup Point"
+              "LocalizedString": "前往乘客上车点"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -133,12 +134,13 @@
         }
       },
       "tq110002": {
+        "bEnabled": true,
         "QuestId": "tq110002",
         "QuestName": {
           "TableId": "/Game/Text/ST_Taxi.ST_Taxi",
           "Key": "Taxi_QuestName",
           "SourceString": "雨燕出行",
-          "LocalizedString": "Swift Travel"
+          "LocalizedString": "雨燕出行"
         },
         "ChapterID": "None",
         "ChapterProgress": -1.0,
@@ -170,7 +172,7 @@
               "TableId": "/Game/Text/ST_Taxi.ST_Taxi",
               "Key": "Taxi_Totarget",
               "SourceString": "前往乘客目的地",
-              "LocalizedString": "Go to the Passenger's Destination"
+              "LocalizedString": "前往乘客目的地"
             },
             "CompletedDescription": {
               "CultureInvariantString": null

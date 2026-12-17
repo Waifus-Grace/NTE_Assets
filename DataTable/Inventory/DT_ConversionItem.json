@@ -1,0 +1,465 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_ConversionItem",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Inventory/DT_ConversionItem",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'ConversionItemData'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "SkillUpMaterial_01_lv1": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_01_lv2": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_01_lv3": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_02_lv1": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_02_lv2": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_02_lv3": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_03_lv1": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_03_lv2": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_03_lv3": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_04_lv1": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_04_lv2": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_04_lv3": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_05_lv1": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_05_lv2": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "SkillUpMaterial_05_lv3": {
+        "ConversionType": "SkillUpMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_01_lv1": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_01_lv2": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_01_lv3": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_02_lv1": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_02_lv2": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_02_lv3": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_03_lv1": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_03_lv2": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_03_lv3": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_04_lv1": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_04_lv2": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_04_lv3": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_05_lv1": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_05_lv2": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "WeaponBreakMaterial_05_lv3": {
+        "ConversionType": "WeaponBreakMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_01",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_01_lv1": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_01_lv2": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_01_lv3": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_02_lv1": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_02_lv2": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_02_lv3": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_03_lv1": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_03_lv2": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_03_lv3": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_04_lv1": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 1,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_04_lv2": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 3,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "OrdinaryMonMaterial_04_lv3": {
+        "ConversionType": "OrdinaryMonMaterial",
+        "SourceOptionalBox": [
+          {
+            "OptionalBoxID": "Common_material_02",
+            "CanExchangeCount": 9,
+            "bSupportDynamicSelection": false
+          }
+        ]
+      },
+      "Worldboss_material_01": {
+        "ConversionType": "WorldBossMaterial",
+        "SourceOptionalBox": []
+      },
+      "Worldboss_material_02": {
+        "ConversionType": "WorldBossMaterial",
+        "SourceOptionalBox": []
+      },
+      "Worldboss_material_03": {
+        "ConversionType": "WorldBossMaterial",
+        "SourceOptionalBox": []
+      },
+      "Worldboss_material_04": {
+        "ConversionType": "WorldBossMaterial",
+        "SourceOptionalBox": []
+      },
+      "Worldboss_material_05": {
+        "ConversionType": "WorldBossMaterial",
+        "SourceOptionalBox": []
+      },
+      "Worldboss_material_06": {
+        "ConversionType": "WorldBossMaterial",
+        "SourceOptionalBox": []
+      },
+      "Worldboss_material_07": {
+        "ConversionType": "WorldBossMaterial",
+        "SourceOptionalBox": []
+      }
+    }
+  }
+]

@@ -21,7 +21,7 @@
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_star1_name",
               "SourceString": "print 你好，我的世界",
-              "LocalizedString": "print Hello, My World!"
+              "LocalizedString": "print 你好，我的世界"
             },
             "AwakenIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1074_1.1074_1",
@@ -40,8 +40,8 @@
             "Desc": {
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_star1_des",
-              "SourceString": "Exe的「评分」等级为SS及以上时，获得X%暗属性增伤。",
-              "LocalizedString": "Increases Exe's Chaos DMG by X% while his Rating is SS or higher."
+              "SourceString": "Exe的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeScore\">「评分」</>等级为SS及以上时，获得<NumGreen>20%</>暗属性增伤。",
+              "LocalizedString": "Exe的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeScore\">「评分」</>等级为SS及以上时，获得<NumGreen>20%</>暗属性增伤。"
             },
             "GEIdArray": []
           },
@@ -71,8 +71,8 @@
             "Desc": {
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_star2_des",
-              "SourceString": "Exe的「评分」等级为B/A/S/SS/SSS时，Exe分别可提升10%/12%/15%/20%/30%攻击力。",
-              "LocalizedString": "Increases Exe's ATK by 10%/12%/15%/20%/30% at Rating B/A/S/SS/SSS, respectively."
+              "SourceString": "Exe的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeScore\">「评分」</>等级为B/A/S/SS/SSS时，Exe分别可提升<NumGreen>10%</>/<NumGreen>12%</>/<NumGreen>15%</>/<NumGreen>20%</>/<NumGreen>30%</>攻击力。",
+              "LocalizedString": "Exe的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeScore\">「评分」</>等级为B/A/S/SS/SSS时，Exe分别可提升<NumGreen>10%</>/<NumGreen>12%</>/<NumGreen>15%</>/<NumGreen>20%</>/<NumGreen>30%</>攻击力。"
             },
             "GEIdArray": []
           },
@@ -83,7 +83,7 @@
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_star3_name",
               "SourceString": "for 永远一起玩",
-              "LocalizedString": "for Playing Together Forever"
+              "LocalizedString": "for 永远一起玩"
             },
             "AwakenIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1074_3.1074_3",
@@ -102,8 +102,8 @@
             "Desc": {
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_star3_des",
-              "SourceString": "「变轨技能：数据穿透」可吸附范围内目标敌人，并降低目标X%的暗属性抗性，持续X秒。",
-              "LocalizedString": "Causes Data Exfiltration to pull in enemies within range and reduce their Chaos Resistance by X% for Xs."
+              "SourceString": "「变轨技能：数据穿透」可吸附范围内目标敌人，并降低目标<NumGreen>15%</>的暗属性抗性，持续<NumGreen>12</>秒。",
+              "LocalizedString": "「变轨技能：数据穿透」可吸附范围内目标敌人，并降低目标<NumGreen>15%</>的暗属性抗性，持续<NumGreen>12</>秒。"
             },
             "GEIdArray": []
           },
@@ -114,7 +114,7 @@
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_star4_name",
               "SourceString": "kill 杀死进程",
-              "LocalizedString": "kill Process"
+              "LocalizedString": "kill 杀死进程"
             },
             "AwakenIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1074_4.1074_4",
@@ -133,8 +133,8 @@
             "Desc": {
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_star4_des",
-              "SourceString": "场上召唤物造成的伤害增加X%，「数字残像」造成的伤害在此基础上额外增加X%。",
-              "LocalizedString": "Increases DMG dealt by summons on the field by X%. Digital Echoes gain an additional X% DMG Bonus."
+              "SourceString": "场上召唤物造成的伤害增加<NumGreen>10%</>，<hot textstyle=\"TextEXPL\" param=\"nouns&ExeClone\">「数字残像」</>造成的伤害在此基础上额外增加<NumGreen>30%</>。",
+              "LocalizedString": "场上召唤物造成的伤害增加<NumGreen>10%</>，<hot textstyle=\"TextEXPL\" param=\"nouns&ExeClone\">「数字残像」</>造成的伤害在此基础上额外增加<NumGreen>30%</>。"
             },
             "GEIdArray": []
           },
@@ -145,7 +145,7 @@
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_star5_name",
               "SourceString": "null 空指针",
-              "LocalizedString": "null Pointer"
+              "LocalizedString": "null 空指针"
             },
             "AwakenIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1074_5.1074_5",
@@ -164,10 +164,12 @@
             "Desc": {
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_star5_des",
-              "SourceString": "极轨终结的「方程构建」状态持续期间，「数字残像」会在消失时对范围内目标产生冲击，造成等同于X%*攻击力的额外伤害。",
-              "LocalizedString": "Causes Digital Echoes to release a shockwave when they vanish while Shader Compile from Exe's Ultimate is active. Each shockwave deals additional DMG equal to X% of ATK to targets in range."
+              "SourceString": "极轨终结的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeUltra\">「方程构建」</>状态持续期间，<hot textstyle=\"TextEXPL\" param=\"nouns&ExeClone\">「数字残像」</>会在消失时对范围内目标产生冲击，造成等同于<NumGreen>{0}%</>*攻击力的额外伤害（倍率跟随普通攻击技能等级成长）。",
+              "LocalizedString": "极轨终结的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeUltra\">「方程构建」</>状态持续期间，<hot textstyle=\"TextEXPL\" param=\"nouns&ExeClone\">「数字残像」</>会在消失时对范围内目标产生冲击，造成等同于<NumGreen>{0}%</>*攻击力的额外伤害（倍率跟随普通攻击技能等级成长）。"
             },
-            "GEIdArray": []
+            "GEIdArray": [
+              "GE_Player_Exe_CloneBoom_Damage"
+            ]
           },
           {
             "EffectID": "Effect6",
@@ -176,7 +178,7 @@
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_star6_name",
               "SourceString": "log 驱动骸骨的代码",
-              "LocalizedString": "log Bone-Animating Code"
+              "LocalizedString": "log 驱动骸骨的代码"
             },
             "AwakenIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1074_6.1074_6",
@@ -195,8 +197,8 @@
             "Desc": {
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_star6_des",
-              "SourceString": "每次获取「帧数」时，恢复此次获得的「评分」点数*X%*攻击力的生命值；\r\n每次消耗「帧数」时，额外增加此次消耗的「评分」点数*X点「评分」。",
-              "LocalizedString": "Restores HP equal to X% of ATK per Rating point gained when gaining Frames.\r\nGrants additional Rating equal to X times the Rating gained from spending Frames."
+              "SourceString": "每次获取<hot textstyle=\"TextEXPL\" param=\"nouns&ExeFrame\">「帧数」</>时，恢复此次获得的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeFrame\">「帧数」</>点数*<NumGreen>2%</>*攻击力的生命值；\r\n每次消耗<hot textstyle=\"TextEXPL\" param=\"nouns&ExeFrame\">「帧数」</>时，根据此次消耗的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeFrame\">「帧数」</>点数提升<hot textstyle=\"TextEXPL\" param=\"nouns&ExeScore\">「评分」</>。",
+              "LocalizedString": "每次获取<hot textstyle=\"TextEXPL\" param=\"nouns&ExeFrame\">「帧数」</>时，恢复此次获得的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeFrame\">「帧数」</>点数*<NumGreen>2%</>*攻击力的生命值；\r\n每次消耗<hot textstyle=\"TextEXPL\" param=\"nouns&ExeFrame\">「帧数」</>时，根据此次消耗的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeFrame\">「帧数」</>点数提升<hot textstyle=\"TextEXPL\" param=\"nouns&ExeScore\">「评分」</>。"
             },
             "GEIdArray": []
           },
@@ -207,7 +209,7 @@
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_starExtra1_name",
               "SourceString": "save 不曾想象的未来",
-              "LocalizedString": "save A Future We Never Imagined"
+              "LocalizedString": "save 不曾想象的未来"
             },
             "AwakenIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1009_2.1009_2",
@@ -238,8 +240,8 @@
             "Desc": {
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_starExtra1_des",
-              "SourceString": "「普通攻击」、「变轨技能」和「极轨终结」的技能等级提升<NumGreen>1</>级。充能效率提高X%。\r\n直至脱离本次战斗，「评分」不会下降。",
-              "LocalizedString": "Increases the skill levels of Basic Attack, Redirect Skill, and Ultimate by <NumGreen>1</>. Increases Charge Efficiency by X%.\r\nPrevents Rating from decreasing for the rest of the battle."
+              "SourceString": "「普通攻击」、「变轨技能」和「极轨终结」的技能等级提升<NumGreen>1</>级。充能效率提高<NumGreen>25%</>。\r\n直至脱离本次战斗，<hot textstyle=\"TextEXPL\" param=\"nouns&ExeScore\">「评分」</>不会下降。",
+              "LocalizedString": "「普通攻击」、「变轨技能」和「极轨终结」的技能等级提升<NumGreen>1</>级。充能效率提高<NumGreen>25%</>。\r\n直至脱离本次战斗，<hot textstyle=\"TextEXPL\" param=\"nouns&ExeScore\">「评分」</>不会下降。"
             },
             "GEIdArray": []
           },
@@ -250,7 +252,7 @@
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_starExtra2_name",
               "SourceString": "load 不可证明的宝物",
-              "LocalizedString": "load The Unprovable Treasure"
+              "LocalizedString": "load 不可证明的宝物"
             },
             "AwakenIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1009_2.1009_2",
@@ -269,8 +271,8 @@
             "Desc": {
               "TableId": "/Game/Text/PlayerSkillDes/Exe_SkillDes.Exe_SkillDes",
               "Key": "GA_Exe_starExtra2_des",
-              "SourceString": "「评分」提升效率提高X%，解锁「Ω评分」。处于「Ω评分」下，「觉醒：define X/Y」效果会更改为额外为Exe提供50%攻击力。\r\n极轨终结的「方程构建」期间，「普通攻击：纵深侵入」还可以斩杀血量低于10%的BOSS目标。",
-              "LocalizedString": "Increases Rating gain by X% and unlocks Ω Rating. Modifies Awaken: define X/Y to grant Exe an additional 50% ATK during Ω Rating.\r\nAllows Network Penetration to execute Boss targets below 10% HP while Shader Compile from Exe's Ultimate is active."
+              "SourceString": "<hot textstyle=\"TextEXPL\" param=\"nouns&ExeScore\">「评分」</>提升效率及抗打断能力提高<NumGreen>50%</>。\r\n解锁「Ω评分」，处于「Ω评分」下，Exe获得更高的「帧数」累积效率且「觉醒：define X/Y」效果会更改为额外为Exe提供<NumGreen>50%</>攻击力。\r\n极轨终结的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeUltra\">「方程构建」</>期间，「普通攻击：纵深侵入」还可以斩杀生命值低于<NumGreen>5%</>的BOSS目标。",
+              "LocalizedString": "<hot textstyle=\"TextEXPL\" param=\"nouns&ExeScore\">「评分」</>提升效率及抗打断能力提高<NumGreen>50%</>。\r\n解锁「Ω评分」，处于「Ω评分」下，Exe获得更高的「帧数」累积效率且「觉醒：define X/Y」效果会更改为额外为Exe提供<NumGreen>50%</>攻击力。\r\n极轨终结的<hot textstyle=\"TextEXPL\" param=\"nouns&ExeUltra\">「方程构建」</>期间，「普通攻击：纵深侵入」还可以斩杀生命值低于<NumGreen>5%</>的BOSS目标。"
             },
             "GEIdArray": []
           }

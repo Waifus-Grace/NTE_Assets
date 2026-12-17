@@ -74,6 +74,10 @@
         "ObjectName": "DataTable'DT_BidKingCabinetCitySkill'",
         "ObjectPath": "/Game/DataTable/BidKing/DT_BidKingCabinetCitySkill.0"
       },
+      "BidKingTournamentConfigDataTable": {
+        "ObjectName": "DataTable'DT_BidKingTournament'",
+        "ObjectPath": "/Game/DataTable/BidKing/DT_BidKingTournament.0"
+      },
       "AllowanceCurrencyID": "BidkingCoin",
       "AllowanceGetCount": 5,
       "AllowanceThreshold": 100000,
@@ -253,7 +257,26 @@
       "UrgencyBidTime": 20,
       "BidPunishmentTime": 0,
       "CabinetUpgradeItemID": "BidKingCoin",
-      "CabinetMonthCount": 10
+      "CabinetMonthCount": 10,
+      "TournamentBeginTime": {
+        "MainlandTime": {
+          "Hour": 10
+        },
+        "OverseaTime": {
+          "Hour": 10
+        },
+        "OverseaUseUTCTime": false
+      },
+      "TournamentEndTime": {
+        "MainlandTime": {
+          "Hour": 22
+        },
+        "OverseaTime": {
+          "Hour": 22
+        },
+        "OverseaUseUTCTime": false
+      },
+      "TournamentMatchBidCount": 0
     }
   }
 ]

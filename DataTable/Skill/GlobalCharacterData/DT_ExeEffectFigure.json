@@ -120,7 +120,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 500.0
+            "Value": 300.0
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -132,7 +132,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 1000.0
+            "Value": 500.0
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -144,7 +144,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 2000.0
+            "Value": 3000.0
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -168,7 +168,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": -0.1
+            "Value": -0.15
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -192,7 +192,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 0.15
+            "Value": 0.2
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -204,7 +204,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 0.08
+            "Value": 0.1
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -216,7 +216,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 0.1
+            "Value": 0.12
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -228,7 +228,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 0.12
+            "Value": 0.15
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -240,7 +240,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 0.15
+            "Value": 0.2
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -252,7 +252,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 0.2
+            "Value": 0.3
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -264,7 +264,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 0.3
+            "Value": 0.5
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -288,7 +288,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 0.2
+            "Value": 0.3
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -312,7 +312,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 0.06
+            "Value": 0.02
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -360,7 +360,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": -500.0
+            "Value": -50.0
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -420,7 +420,7 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 5.0
+            "Value": 2.0
           }
         ],
         "DefaultValue": 3.4028235E+38,
@@ -432,7 +432,31 @@
         "Keys": [
           {
             "Time": 1.0,
-            "Value": 0.05
+            "Value": 0.025
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "Melee_Heterochrome_Show": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+        "Keys": [
+          {
+            "Time": 1.0,
+            "Value": 29.799
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      },
+      "Skill_Heterochrome_Show": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Constant",
+        "Keys": [
+          {
+            "Time": 1.0,
+            "Value": 7.8
           }
         ],
         "DefaultValue": 3.4028235E+38,

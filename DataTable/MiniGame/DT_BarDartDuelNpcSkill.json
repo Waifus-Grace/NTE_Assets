@@ -1,0 +1,69 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_BarDartDuelNpcSkill",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/MiniGame/DT_BarDartDuelNpcSkill",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'HTBarDartNpcSkillParams'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "Rookie": {
+        "MinExpectedScore": 0,
+        "bSteerTowardTarget": false,
+        "MinDwellSeconds": 0.0,
+        "MaxWaitForTargetSeconds": 0.1,
+        "MinAimSeconds": 1.0,
+        "MaxAimSeconds": 3.0,
+        "AccurateReleaseChance": 0.0,
+        "AimPrecisionScale": 1.0,
+        "TargetRing": "EHTBarDartNpcTargetRing::Any",
+        "FailedScatterScale": 1.0,
+        "BullseyeAimChance": 0.01
+      },
+      "Amateur": {
+        "MinExpectedScore": 10,
+        "bSteerTowardTarget": true,
+        "MinDwellSeconds": 0.0,
+        "MaxWaitForTargetSeconds": 3.0,
+        "MinAimSeconds": 1.0,
+        "MaxAimSeconds": 3.0,
+        "AccurateReleaseChance": 0.0,
+        "AimPrecisionScale": 1.0,
+        "TargetRing": "EHTBarDartNpcTargetRing::Any",
+        "FailedScatterScale": 1.0,
+        "BullseyeAimChance": 0.02
+      },
+      "Veteran": {
+        "MinExpectedScore": 15,
+        "bSteerTowardTarget": true,
+        "MinDwellSeconds": 0.4,
+        "MaxWaitForTargetSeconds": 3.0,
+        "MinAimSeconds": 0.8,
+        "MaxAimSeconds": 2.0,
+        "AccurateReleaseChance": 0.5,
+        "AimPrecisionScale": 0.5,
+        "TargetRing": "EHTBarDartNpcTargetRing::DoubleOrTriple",
+        "FailedScatterScale": 1.0,
+        "BullseyeAimChance": 0.1
+      },
+      "Master": {
+        "MinExpectedScore": 18,
+        "bSteerTowardTarget": true,
+        "MinDwellSeconds": 0.6,
+        "MaxWaitForTargetSeconds": 4.0,
+        "MinAimSeconds": 0.6,
+        "MaxAimSeconds": 1.5,
+        "AccurateReleaseChance": 1.0,
+        "AimPrecisionScale": 0.0,
+        "TargetRing": "EHTBarDartNpcTargetRing::DoubleOrTriple",
+        "FailedScatterScale": 1.0,
+        "BullseyeAimChance": 0.3
+      }
+    }
+  }
+]

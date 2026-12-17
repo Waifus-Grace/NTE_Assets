@@ -1,0 +1,36 @@
+[
+  {
+    "Type": "CurveTable",
+    "Name": "CT_StrikePower",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'CurveTable'",
+    "Package": "/Game/DataTable/Billiards/CT_StrikePower",
+    "CurveTableMode": "SimpleCurves",
+    "Rows": {
+      "BilliardsStrikePower": {
+        "InterpMode": "ERichCurveInterpMode::RCIM_Linear",
+        "Keys": [
+          {
+            "Time": 0.1,
+            "Value": 0.1
+          },
+          {
+            "Time": 0.8,
+            "Value": 0.8
+          },
+          {
+            "Time": 0.90000004,
+            "Value": 0.9
+          },
+          {
+            "Time": 1.0,
+            "Value": 1.0
+          }
+        ],
+        "DefaultValue": 3.4028235E+38,
+        "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+        "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+      }
+    }
+  }
+]

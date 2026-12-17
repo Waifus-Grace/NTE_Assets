@@ -1,0 +1,281 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "1094AwakenEffect",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Character/Awaken/1094AwakenEffect",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'CharacterAwakenEffectData'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "1094": {
+        "AwakenEffectStructList": [
+          {
+            "EffectID": "Effect1",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star1_name",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1036_1.1036_1",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Upgrade/Buff_Nimo094_Level1.Buff_Nimo094_Level1_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star1_des",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect2",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star2_name",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1036_2.1036_2",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Upgrade/Buff_Nimo094_Level2.Buff_Nimo094_Level2_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star2_des",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect3",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star3_name",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1036_3.1036_3",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Upgrade/Buff_Nimo094_Level3.Buff_Nimo094_Level3_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star3_des",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect4",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star4_name",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1036_4.1036_4",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Upgrade/Buff_Nimo094_Level4.Buff_Nimo094_Level4_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star4_des",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect5",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star5_name",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1036_5.1036_5",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Upgrade/Buff_Nimo094_Level5.Buff_Nimo094_Level5_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star5_des",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect6",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star6_name",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1036_6.1036_6",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Upgrade/Buff_Nimo094_Level6.Buff_Nimo094_Level6_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_star6_des",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "resonance_3",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_starExtra1_name",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1009_2.1009_2",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "SkillName": "GA_Nimo_Melee",
+                "SkillLevel": 1
+              },
+              {
+                "SkillName": "GA_Nimo_Skill",
+                "SkillLevel": 1
+              },
+              {
+                "SkillName": "GA_Nimo_UltraSkill",
+                "SkillLevel": 1
+              },
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Upgrade/Buff_Nimo094_Level3_extra.Buff_Nimo094_Level3_extra_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Resonance",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_starExtra1_des",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "resonance_6",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_starExtra2_name",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1009_2.1009_2",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Upgrade/Buff_Nimo094_Level6_extra.Buff_Nimo094_Level6_extra_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Resonance",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nimo_SkillDes.Nimo_SkillDes",
+              "Key": "GA_Nimo_starExtra2_des",
+              "SourceString": "1",
+              "LocalizedString": "1"
+            },
+            "GEIdArray": []
+          }
+        ]
+      }
+    }
+  }
+]

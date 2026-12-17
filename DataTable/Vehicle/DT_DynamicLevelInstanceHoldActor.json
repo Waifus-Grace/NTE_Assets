@@ -17,7 +17,37 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_054/DLC_Vehicle_054.DLC_Vehicle_054",
           "SubPathString": ""
         },
-        "LoadDistance": 20000.0
+        "bSaveVehicleDlcToRec": false,
+        "LoadDistance": 20000.0,
+        "SpawnActors": [
+          {
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/Level/World/Interact/Seat/BP_SeatActor_Base/Seat_act/Furniture_act/BP_Vehicle_054_seat.BP_Vehicle_054_seat_C",
+              "SubPathString": ""
+            },
+            "RelativeTransform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            }
+          }
+        ]
       }
     }
   }

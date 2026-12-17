@@ -5240,7 +5240,7 @@
       },
       "PrisonCountDown": {
         "Slot": {
-          "TagName": "HUD.Slot.PrisonCountDown"
+          "TagName": "None"
         },
         "ExtraData": null,
         "UITemplet": {
@@ -5266,7 +5266,7 @@
       },
       "PrisonRemainTime": {
         "Slot": {
-          "TagName": "HUD.Slot.PrisonRemainTime"
+          "TagName": "None"
         },
         "ExtraData": null,
         "UITemplet": {
@@ -5708,7 +5708,7 @@
       },
       "OneiroiExtraMoon": {
         "Slot": {
-          "TagName": "HUD.Slot.OneiroiExtraMoon"
+          "TagName": "None"
         },
         "ExtraData": null,
         "UITemplet": {
@@ -8646,24 +8646,24 @@
       },
       "MuseumDetectiveEntryButtons": {
         "Slot": {
-          "TagName": "HUD.Slot.MuseumDetective"
+          "TagName": "HUD.Slot.ExtraSkillPane"
         },
         "ExtraData": null,
         "UITemplet": {
           "AssetPathName": "/Game/UI/Blueprints/SideStory/MuseumDetective/BPUI_MuseumDetectiveEntryButtons.BPUI_MuseumDetectiveEntryButtons_C",
           "SubPathString": ""
         },
-        "bChangedExtensionOnInputTypeChanged": false,
+        "bChangedExtensionOnInputTypeChanged": true,
         "UITemplate_Gamepad": {
-          "AssetPathName": "",
+          "AssetPathName": "/Game/UI/Blueprints/SideStory/MuseumDetective/BPUI_MuseumDetectiveEntryButtons_PS.BPUI_MuseumDetectiveEntryButtons_PS_C",
           "SubPathString": ""
         },
         "UITemplate_Mobile": {
-          "AssetPathName": "",
+          "AssetPathName": "/Game/UI/Blueprints/SideStory/MuseumDetective/BPUI_MuseumDetectiveEntryButtons_Mobile.BPUI_MuseumDetectiveEntryButtons_Mobile_C",
           "SubPathString": ""
         },
         "UITemplate_PlayStation": {
-          "AssetPathName": "",
+          "AssetPathName": "/Game/UI/Blueprints/SideStory/MuseumDetective/BPUI_MuseumDetectiveEntryButtons_PS.BPUI_MuseumDetectiveEntryButtons_PS_C",
           "SubPathString": ""
         },
         "AutoAdd": false,
@@ -9314,6 +9314,890 @@
         },
         "UITemplate_PlayStation": {
           "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "HeistHUD": {
+        "Slot": {
+          "TagName": "HUD.Slot.CloneMainForm"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Heist/WBP_HeistHUD.WBP_HeistHUD_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "OpActivityBicycleRacing": {
+        "Slot": {
+          "TagName": "HUD.Slot.Activity"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/BicycleRacing/BPUI_BicycleRacingActivity.BPUI_BicycleRacingActivity_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "RoomPropPanelCamp": {
+        "Slot": {
+          "TagName": "HUD.Slot.RoomPropPanel"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Room/BPUI_RoomPropSlotCamp.BPUI_RoomPropSlotCamp_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangDiscoMain": {
+        "Slot": {
+          "TagName": "UI.Slot.GangMiniGame.Main"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Disco/BPUI_GangDiscoMainWidget.BPUI_GangDiscoMainWidget_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Disco/BPUI_GangDiscoMainWidget.BPUI_GangDiscoMainWidget_C",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Disco/BPUI_GangDiscoMainWidget.BPUI_GangDiscoMainWidget_C",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Disco/BPUI_GangDiscoMainWidget.BPUI_GangDiscoMainWidget_C",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "MuseumDetectiveCandidates": {
+        "Slot": {
+          "TagName": "HUD.Slot.MuseumDetectiveCandidates"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/SideStory/MuseumDetective/PersonOrganize/BPUI_MuseumDetectivePersonOrganizeCandidates.BPUI_MuseumDetectivePersonOrganizeCandidates_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangBigEaterPlayMain": {
+        "Slot": {
+          "TagName": "UI.Slot.GangMiniGame.Main"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Activity/BigEater/BPUI_BigEaterPlayMain.BPUI_BigEaterPlayMain_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangBarDartDuelMain": {
+        "Slot": {
+          "TagName": "UI.Slot.GangMiniGame.Main"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/MiniGame/BarGame/DartDuel/UI_DartDuelMain.UI_DartDuelMain_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/MiniGame/BarGame/DartDuel/UI_DartDuelMain_Mobile.UI_DartDuelMain_Mobile_C",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangBarRPSDrinkMain": {
+        "Slot": {
+          "TagName": "UI.Slot.GangMiniGame.Main"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/MiniGame/BarGame/BPUI_BarRPSDrink.BPUI_BarRPSDrink_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/MiniGame/BarGame/BPUI_BarRPSDrink.BPUI_BarRPSDrink_C",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/MiniGame/BarGame/BPUI_BarRPSDrink.BPUI_BarRPSDrink_C",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/MiniGame/BarGame/BPUI_BarRPSDrink.BPUI_BarRPSDrink_C",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangBarDice12DuelMain": {
+        "Slot": {
+          "TagName": "UI.Slot.GangMiniGame.Main"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/MiniGame/BarGame/BPUI_BarDice12.BPUI_BarDice12_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/MiniGame/BarGame/BPUI_BarDice12.BPUI_BarDice12_C",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/MiniGame/BarGame/BPUI_BarDice12.BPUI_BarDice12_C",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/MiniGame/BarGame/BPUI_BarDice12.BPUI_BarDice12_C",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GymPullUpMain": {
+        "Slot": {
+          "TagName": "UI.Slot.GangMiniGame.Main"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Gym/BPUI_GymPullUpMain.BPUI_GymPullUpMain_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "UGCRecommend": {
+        "Slot": {
+          "TagName": "HUD.Slot.NoteBook.NoteBookMain"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/UGC/BPUI_UGC_Recommend.BPUI_UGC_Recommend_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "UGCHomepage": {
+        "Slot": {
+          "TagName": "HUD.Slot.NoteBook.NoteBookMain"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/UGC/BPUI_UGC_Homepage.BPUI_UGC_Homepage_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "MapIconDetails_BicycleRacing": {
+        "Slot": {
+          "TagName": "HUD.Slot.BigMapPopUpBoardRight"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniMap/IconDetails/BPUI_MapIconDetails_BicycleRacing.BPUI_MapIconDetails_BicycleRacing_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangBowlingMain": {
+        "Slot": {
+          "TagName": "UI.Slot.GangMiniGame.Main"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Bowling/BPUI_BowlingMain.BPUI_BowlingMain_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Bowling/BPUI_BowlingMain.BPUI_BowlingMain_C",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "ComposeDetail": {
+        "Slot": {
+          "TagName": "HUD.Slot.ComposeDetail"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Compose/BPUI_ComposeDetail.BPUI_ComposeDetail_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "ElectricMainJoyStick": {
+        "Slot": {
+          "TagName": "HUD.Slot.MainJoyStickElectric"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/JoyStick/BPUI_JoyStick_Main.BPUI_JoyStick_Main_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "ComposeMaterials": {
+        "Slot": {
+          "TagName": "HUD.Slot.ComposeMaterials"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Compose/BPUI_ComposeMaterials.BPUI_ComposeMaterials_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangBilliardsMain": {
+        "Slot": {
+          "TagName": "UI.Slot.GangMiniGame.Main"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Billiards/BPUI_BilliardsMain.BPUI_BilliardsMain_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "HeistMapIconDetails": {
+        "Slot": {
+          "TagName": "HUD.Slot.BigMapPopUpBoardRight"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Heist/UI_MapIconDetails_Heist.UI_MapIconDetails_Heist_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "OpActSuperpowerVolleyballMain": {
+        "Slot": {
+          "TagName": "HUD.Slot.Activity"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/ActivityOp/Superpower/BPUI_OpActSuperpowerVolleyballMain.BPUI_OpActSuperpowerVolleyballMain_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GymCommonMain": {
+        "Slot": {
+          "TagName": "UI.Slot.GangMiniGame.Main"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Gym/GymCommon/BPUI_GymCommonMain.BPUI_GymCommonMain_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "MuseumDetectiveInteract": {
+        "Slot": {
+          "TagName": "HUD.Slot.MuseumDetectiveInteract"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/BPUI_Interation.BPUI_Interation_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "/Game/UI/Blueprints/BPUI_Interation_Mobile.BPUI_Interation_Mobile_C",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": true,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "AbyssVirtualPrepare": {
+        "Slot": {
+          "TagName": "HUD.Slot.AbyssPrepare"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Abyss/BPUI_AbyssVirtualClonePrepare.BPUI_AbyssVirtualClonePrepare_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "BilliardsCharacterInvite": {
+        "Slot": {
+          "TagName": "HUD.Slot.Billiards.Interaction"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Billiards/BPUI_BilliardsCharacterInvite.BPUI_BilliardsCharacterInvite_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "OpActTreasureHunting": {
+        "Slot": {
+          "TagName": "HUD.Slot.Activity"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Activity/TreasureHunting/BPUI_TreasureHuntingMain.BPUI_TreasureHuntingMain_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangEventList": {
+        "Slot": {
+          "TagName": "HUD.Slot.BigMapPopUpBoardLeft"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/BPUI_GangEventList.BPUI_GangEventList_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangTerritoryEventList": {
+        "Slot": {
+          "TagName": "HUD.Slot.BigMapPopUpBoardLeft"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/BPUI_GangTerritoryEventList.BPUI_GangTerritoryEventList_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangEventDetail": {
+        "Slot": {
+          "TagName": "HUD.Slot.BigMapPopUpBoardRight"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/BPUI_GangEventDetail.BPUI_GangEventDetail_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangTerritoryOccupationHUD": {
+        "Slot": {
+          "TagName": "HUD.Slot.GangTerritoryOccupationHUD"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Gang/BPUI_GangTerritoryOccupationHUD.BPUI_GangTerritoryOccupationHUD_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": true,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "Date_painting": {
+        "Slot": {
+          "TagName": "HUD.Slot.Date"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/Dating/BPUI_Date_Painting_eri.BPUI_Date_Painting_eri_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "BilliardsCueSpin": {
+        "Slot": {
+          "TagName": "HUD.Slot.Billiards.Interaction"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Billiards/BPUI_BilliardsCueSpin.BPUI_BilliardsCueSpin_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "GangBaseBallMain": {
+        "Slot": {
+          "TagName": "UI.Slot.GangMiniGame.Main"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/BaseBall/BPUI_BaseBallMainGameWidget.BPUI_BaseBallMainGameWidget_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/Disco/BPUI_GangDiscoMainWidget.BPUI_GangDiscoMainWidget_C",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/BaseBall/BPUI_BaseBallMainGameWidget.BPUI_BaseBallMainGameWidget_C",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniGame/BaseBall/BPUI_BaseBallMainGameWidget.BPUI_BaseBallMainGameWidget_C",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "BigMapChangeAreaBoard": {
+        "Slot": {
+          "TagName": "HUD.Slot.BigMapPopUpBoardRight"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/MiniMap/BPUI_BigMapContainer_ChangeAreaBoard.BPUI_BigMapContainer_ChangeAreaBoard_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": false,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "AutoAdd": false,
+        "ForbidLevelSceneAdd": [],
+        "ForbidAddSceneNames": []
+      },
+      "ElectricElfMainUI": {
+        "Slot": {
+          "TagName": "HUD.Slot.VolleyBallMainForm"
+        },
+        "ExtraData": null,
+        "UITemplet": {
+          "AssetPathName": "/Game/UI/Blueprints/EletricElf/BPUI_ElectricElfMain.BPUI_ElectricElfMain_C",
+          "SubPathString": ""
+        },
+        "bChangedExtensionOnInputTypeChanged": true,
+        "UITemplate_Gamepad": {
+          "AssetPathName": "/Game/UI/Blueprints/EletricElf/BPUI_ElectricElfMain_PlayStation.BPUI_ElectricElfMain_PlayStation_C",
+          "SubPathString": ""
+        },
+        "UITemplate_Mobile": {
+          "AssetPathName": "/Game/UI/Blueprints/EletricElf/BPUI_ElectricElfMain_Mobile.BPUI_ElectricElfMain_Mobile_C",
+          "SubPathString": ""
+        },
+        "UITemplate_PlayStation": {
+          "AssetPathName": "/Game/UI/Blueprints/EletricElf/BPUI_ElectricElfMain_PlayStation.BPUI_ElectricElfMain_PlayStation_C",
           "SubPathString": ""
         },
         "AutoAdd": false,

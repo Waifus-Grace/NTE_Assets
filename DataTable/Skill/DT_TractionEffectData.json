@@ -215,6 +215,54 @@
           "LimitMin": 0.0,
           "LimitMax": 1000.0
         }
+      },
+      "EllieQTE": {
+        "OuterRadius": 1000.0,
+        "InnerRadius": 50.0,
+        "DistanceAttenuationCoeff": 0.0,
+        "strength": 1500.0,
+        "duration": 0.3,
+        "MaxSpeed": 2000.0,
+        "MassRange": {
+          "LimitMin": 0.0,
+          "LimitMax": 1000.0
+        }
+      },
+      "EllieQ": {
+        "OuterRadius": 1500.0,
+        "InnerRadius": 50.0,
+        "DistanceAttenuationCoeff": 0.0,
+        "strength": 3000.0,
+        "duration": 0.3,
+        "MaxSpeed": 2000.0,
+        "MassRange": {
+          "LimitMin": 0.0,
+          "LimitMax": 1000.0
+        }
+      },
+      "EllieMelee5": {
+        "OuterRadius": 1000.0,
+        "InnerRadius": 50.0,
+        "DistanceAttenuationCoeff": 1.0,
+        "strength": 2000.0,
+        "duration": 0.1,
+        "MaxSpeed": 1000.0,
+        "MassRange": {
+          "LimitMin": 0.0,
+          "LimitMax": 1000.0
+        }
+      },
+      "NimoSkill3": {
+        "OuterRadius": 1000.0,
+        "InnerRadius": 50.0,
+        "DistanceAttenuationCoeff": 0.0,
+        "strength": 2000.0,
+        "duration": 0.15,
+        "MaxSpeed": 100000.0,
+        "MassRange": {
+          "LimitMin": 0.0,
+          "LimitMax": 1000.0
+        }
       }
     }
   }

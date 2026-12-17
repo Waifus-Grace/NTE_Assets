@@ -17,7 +17,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_001_name",
           "SourceString": "极点",
-          "LocalizedString": "Apex"
+          "LocalizedString": "极点"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -27,7 +27,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0001",
           "SourceString": "队伍中所有角色攻击力增加75，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 75 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加75，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -38,6 +38,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 0,
@@ -50,7 +51,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_002_name",
           "SourceString": "茶界T-Fusion",
-          "LocalizedString": "TeaRealm T-Fusion"
+          "LocalizedString": "茶界T-Fusion"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -60,7 +61,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0002",
           "SourceString": "队伍中所有角色消耗的体力降低20%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Reduces Team Stamina Cost by 20% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色消耗的体力降低20%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -71,6 +72,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 1,
@@ -83,7 +85,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_003_name",
           "SourceString": "冰点冷萃",
-          "LocalizedString": "0-K Cold Brew"
+          "LocalizedString": "冰点冷萃"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -93,7 +95,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0003",
           "SourceString": "队伍中所有角色体力回复速度提升20%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team Stamina Recovery Speed by 20% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色体力回复速度提升20%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -104,6 +106,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 2,
@@ -116,7 +119,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_004_name",
           "SourceString": "魔法膨胀全麦面包",
-          "LocalizedString": "Magi-Puff Whole Wheat Bread"
+          "LocalizedString": "魔法膨胀全麦面包"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -126,7 +129,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0004",
           "SourceString": "为当前角色恢复生命值上限的12%，并额外恢复850点生命值。",
-          "LocalizedString": "Heals the current character for 12% of their Max HP plus an additional 850 HP."
+          "LocalizedString": "为当前角色恢复生命值上限的12%，并额外恢复850点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -137,6 +140,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 3,
@@ -149,7 +153,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_005_name",
           "SourceString": "坂井蜜瓜包",
-          "LocalizedString": "Sakai Melon Bread"
+          "LocalizedString": "坂井蜜瓜包"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -159,7 +163,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0005",
           "SourceString": "为当前角色恢复生命值上限的10%，并在之后的30秒内，每5秒恢复260点生命值。",
-          "LocalizedString": "Heals the current character for 10% of their Max HP, then restores 260 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复生命值上限的10%，并在之后的30秒内，每5秒恢复260点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -170,6 +174,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 4,
@@ -182,7 +187,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_006_name",
           "SourceString": "酷辣辣辣条",
-          "LocalizedString": "Cool-lala Spicy Snack"
+          "LocalizedString": "酷辣辣辣条"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -192,7 +197,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0006",
           "SourceString": "队伍中所有角色暴击率增加4%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 4% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加4%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -203,6 +208,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 5,
@@ -215,7 +221,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_007_name",
           "SourceString": "炫动",
-          "LocalizedString": "DynamiK"
+          "LocalizedString": "炫动"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -225,7 +231,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0007",
           "SourceString": "队伍中所有角色攻击力增加50，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 50 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加50，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -236,6 +242,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 6,
@@ -248,7 +255,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_008_name",
           "SourceString": "炫动「零点」",
-          "LocalizedString": "DynamiK Zero"
+          "LocalizedString": "炫动「零点」"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -258,7 +265,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0008",
           "SourceString": "队伍中所有角色攻击力增加80，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 80 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加80，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -269,6 +276,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 7,
@@ -281,7 +289,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_009_name",
           "SourceString": "劲爽「果漾」",
-          "LocalizedString": "Refreshing Fruity"
+          "LocalizedString": "劲爽「果漾」"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -291,7 +299,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0009",
           "SourceString": "队伍中所有角色暴击率增加6.4%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 6.4% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加6.4%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -302,6 +310,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 8,
@@ -314,7 +323,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_010_name",
           "SourceString": "劲爽「冰川」",
-          "LocalizedString": "Refreshing Glacier"
+          "LocalizedString": "劲爽「冰川」"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_critdam.bufficon_common_critdam",
@@ -324,7 +333,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0010",
           "SourceString": "队伍中所有角色暴击伤害增加12.8%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT DMG by 12.8% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击伤害增加12.8%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -335,6 +344,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 9,
@@ -347,7 +357,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_011_name",
           "SourceString": "劲爽「谜」",
-          "LocalizedString": "Refreshing Mystery"
+          "LocalizedString": "劲爽「谜」"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -357,7 +367,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0011",
           "SourceString": "队伍中所有角色攻击力增加140，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 140 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加140，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -368,6 +378,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 10,
@@ -380,7 +391,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_012_name",
           "SourceString": "咕比奇原味薯片",
-          "LocalizedString": "Gubichi Original Flavor Chips"
+          "LocalizedString": "咕比奇原味薯片"
         },
         "icon": {
           "AssetPathName": "",
@@ -390,7 +401,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0012",
           "SourceString": "为当前角色恢复生命值上限的24%。",
-          "LocalizedString": "Heals the current character for 24% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的24%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -401,6 +412,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 11,
@@ -413,7 +425,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_013_name",
           "SourceString": "咕比奇黄瓜薯片",
-          "LocalizedString": "Gubichi Cucumber Flavor Chips"
+          "LocalizedString": "咕比奇黄瓜薯片"
         },
         "icon": {
           "AssetPathName": "",
@@ -423,7 +435,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0013",
           "SourceString": "为当前角色恢复1750点生命值。",
-          "LocalizedString": "Heals the current character for 1,750 HP."
+          "LocalizedString": "为当前角色恢复1750点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -434,6 +446,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 12,
@@ -446,7 +459,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_014_name",
           "SourceString": "咕比奇黄油薯片",
-          "LocalizedString": "Gubichi Butter Flavor Chips"
+          "LocalizedString": "咕比奇黄油薯片"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -456,7 +469,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0014",
           "SourceString": "当前角色在之后的30秒内，每5秒回复455生命值",
-          "LocalizedString": "Restores 455 HP every 5s to the current character for the next 30s."
+          "LocalizedString": "当前角色在之后的30秒内，每5秒回复455生命值"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -467,6 +480,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 13,
@@ -479,7 +493,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_015_name",
           "SourceString": "再来一口！「牛奶味」",
-          "LocalizedString": "Crave Bites! Milk Flavor"
+          "LocalizedString": "再来一口！「牛奶味」"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -489,7 +503,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0015",
           "SourceString": "队伍中所有角色暴击率增加4.8%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 4.8% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加4.8%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -500,6 +514,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 14,
@@ -512,7 +527,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_016_name",
           "SourceString": "再来一口！「巧克力味」",
-          "LocalizedString": "Crave Bites! Chocolate Flavor"
+          "LocalizedString": "再来一口！「巧克力味」"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_critdam.bufficon_common_critdam",
@@ -522,7 +537,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0016",
           "SourceString": "队伍中所有角色暴击伤害增加9.6%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT DMG by 9.6% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击伤害增加9.6%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -533,6 +548,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 15,
@@ -545,7 +561,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_017_name",
           "SourceString": "咕比脆",
-          "LocalizedString": "Gubicrisp"
+          "LocalizedString": "咕比脆"
         },
         "icon": {
           "AssetPathName": "",
@@ -555,7 +571,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0017",
           "SourceString": "为当前角色恢复生命值上限的20%。",
-          "LocalizedString": "Heals the current character for 20% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的20%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -566,6 +582,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 16,
@@ -578,7 +595,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_018_name",
           "SourceString": "鲍勃茶园",
-          "LocalizedString": "Bob's Tea Garden"
+          "LocalizedString": "鲍勃茶园"
         },
         "icon": {
           "AssetPathName": "",
@@ -588,7 +605,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0018",
           "SourceString": "为当前角色恢复1450点生命值。",
-          "LocalizedString": "Heals the current character for 1,450 HP."
+          "LocalizedString": "为当前角色恢复1450点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -599,6 +616,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 17,
@@ -611,7 +629,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_019_name",
           "SourceString": "鲍勃橙意满满",
-          "LocalizedString": "Bob's Orange Delight"
+          "LocalizedString": "鲍勃橙意满满"
         },
         "icon": {
           "AssetPathName": "",
@@ -621,7 +639,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0019",
           "SourceString": "为当前角色恢复2500点生命值。",
-          "LocalizedString": "Heals the current character for 2,500 HP."
+          "LocalizedString": "为当前角色恢复2500点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -632,6 +650,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 18,
@@ -644,7 +663,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_020_name",
           "SourceString": "鲍勃莓莓相遇",
-          "LocalizedString": "Bob's Berry Encounter"
+          "LocalizedString": "鲍勃莓莓相遇"
         },
         "icon": {
           "AssetPathName": "",
@@ -654,7 +673,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0020",
           "SourceString": "为当前角色恢复生命值上限的34%。",
-          "LocalizedString": "Heals the current character for 34% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的34%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -665,6 +684,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 19,
@@ -677,7 +697,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_021_name",
           "SourceString": "鲍勃惊喜果园",
-          "LocalizedString": "Bob's Surprise Orchard"
+          "LocalizedString": "鲍勃惊喜果园"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -687,7 +707,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0021",
           "SourceString": "当前角色在之后的30秒内，每5秒回复650生命值",
-          "LocalizedString": "Restores 650 HP every 5s to the current character for the next 30s."
+          "LocalizedString": "当前角色在之后的30秒内，每5秒回复650生命值"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -698,6 +718,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 20,
@@ -710,7 +731,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_022_name",
           "SourceString": "鲍勃阳光牧场",
-          "LocalizedString": "Bob's Sunshine Ranch"
+          "LocalizedString": "鲍勃阳光牧场"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -720,7 +741,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0022",
           "SourceString": "为当前角色恢复生命值上限的16%，并在之后的30秒内，每5秒恢复299点生命值。",
-          "LocalizedString": "Heals the current character for 16% of their Max HP, then restores 299 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复生命值上限的16%，并在之后的30秒内，每5秒恢复299点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -731,6 +752,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 21,
@@ -743,7 +765,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_023_name",
           "SourceString": "噗卡巧克力「经典系列」",
-          "LocalizedString": "Puka Chocoa Classic Series"
+          "LocalizedString": "噗卡巧克力「经典系列」"
         },
         "icon": {
           "AssetPathName": "",
@@ -753,7 +775,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0023",
           "SourceString": "为当前角色恢复生命值上限的40%。",
-          "LocalizedString": "Heals the current character for 40% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的40%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -764,6 +786,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 22,
@@ -776,7 +799,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_024_name",
           "SourceString": "噗卡巧克力「果仁风暴」",
-          "LocalizedString": "Puka Chocoa Nutty Storm"
+          "LocalizedString": "噗卡巧克力「果仁风暴」"
         },
         "icon": {
           "AssetPathName": "",
@@ -786,7 +809,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0024",
           "SourceString": "为当前角色恢复2950点生命值。",
-          "LocalizedString": "Heals the current character for 2,950 HP."
+          "LocalizedString": "为当前角色恢复2950点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -797,6 +820,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 23,
@@ -809,7 +833,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_025_name",
           "SourceString": "噗卡巧克力「热辣挑战」",
-          "LocalizedString": "Puka Chocoa Spicy Challenge"
+          "LocalizedString": "噗卡巧克力「热辣挑战」"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -819,7 +843,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0025",
           "SourceString": "当前角色在之后的30秒内，每5秒回复767生命值",
-          "LocalizedString": "Restores 767 HP every 5s to the current character for the next 30s."
+          "LocalizedString": "当前角色在之后的30秒内，每5秒回复767生命值"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -830,6 +854,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 24,
@@ -842,7 +867,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_026_name",
           "SourceString": "噗卡巧克力「绘莉巡演纪念款」",
-          "LocalizedString": "Puka Chocoa Ellie Tour Special"
+          "LocalizedString": "噗卡巧克力「绘莉巡演纪念款」"
         },
         "icon": {
           "AssetPathName": "",
@@ -852,7 +877,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0026",
           "SourceString": "为当前角色恢复生命值上限的56%。",
-          "LocalizedString": "Heals the current character for 56% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的56%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -863,6 +888,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 25,
@@ -875,7 +901,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_027_name",
           "SourceString": "噗卡好梦棉花糖",
-          "LocalizedString": "Puka Sweet Dreams Marshmallow"
+          "LocalizedString": "噗卡好梦棉花糖"
         },
         "icon": {
           "AssetPathName": "",
@@ -885,7 +911,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0027",
           "SourceString": "复活选中角色，并额外恢复2200生命值。",
-          "LocalizedString": "Resurrects the selected character and heals them for 2,200 HP."
+          "LocalizedString": "复活选中角色，并额外恢复2200生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -896,6 +922,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 26,
@@ -908,7 +935,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_028_name",
           "SourceString": "噗卡幸运星",
-          "LocalizedString": "Puka Lucky Star"
+          "LocalizedString": "噗卡幸运星"
         },
         "icon": {
           "AssetPathName": "",
@@ -918,7 +945,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0028",
           "SourceString": "为当前角色恢复生命值上限的30%。",
-          "LocalizedString": "Heals the current character for 30% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的30%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -929,6 +956,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 27,
@@ -941,7 +969,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_029_name",
           "SourceString": "极品豆腐排",
-          "LocalizedString": "Premium Tofu Steak"
+          "LocalizedString": "极品豆腐排"
         },
         "icon": {
           "AssetPathName": "",
@@ -951,7 +979,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0029",
           "SourceString": "复活选中角色，并恢复生命值上限的30%。",
-          "LocalizedString": "Resurrects the selected character and heals them for 30% of their max HP."
+          "LocalizedString": "复活选中角色，并恢复生命值上限的30%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -962,6 +990,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 28,
@@ -974,7 +1003,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_030_name",
           "SourceString": "炸豆腐",
-          "LocalizedString": "Fried Tofu"
+          "LocalizedString": "炸豆腐"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -984,7 +1013,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0030",
           "SourceString": "为当前角色恢复生命值上限的20%，并在之后的30秒内，每5秒恢复182点生命值。",
-          "LocalizedString": "Heals the current character for 20% of their Max HP, then restores 182 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复生命值上限的20%，并在之后的30秒内，每5秒恢复182点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -995,6 +1024,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 29,
@@ -1007,7 +1037,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_031_name",
           "SourceString": "手磨纯豆乳",
-          "LocalizedString": "Hand-ground Pure Soy Milk"
+          "LocalizedString": "手磨纯豆乳"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -1017,7 +1047,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0031",
           "SourceString": "为当前角色恢复1450点生命值，并在之后的30秒内，每5秒恢复182点生命值。",
-          "LocalizedString": "Heals the current character for 1,450 HP, then restores 182 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复1450点生命值，并在之后的30秒内，每5秒恢复182点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1028,6 +1058,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 30,
@@ -1040,7 +1071,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_032_name",
           "SourceString": "白雪豆花",
-          "LocalizedString": "Snowy Tofu Pudding"
+          "LocalizedString": "白雪豆花"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -1050,7 +1081,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0032",
           "SourceString": "为当前角色恢复生命值上限的10%，并在之后的30秒内，每5秒恢复377点生命值。",
-          "LocalizedString": "Heals the current character for 10% of their Max HP, then restores 377 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复生命值上限的10%，并在之后的30秒内，每5秒恢复377点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1061,6 +1092,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 31,
@@ -1073,7 +1105,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_033_name",
           "SourceString": "超级豚骨拉面",
-          "LocalizedString": "Super Tonkotsu Ramen"
+          "LocalizedString": "超级豚骨拉面"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -1083,7 +1115,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0033",
           "SourceString": "队伍中所有角色攻击力增加100，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 100 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加100，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1094,6 +1126,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 32,
@@ -1106,7 +1139,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_034_name",
           "SourceString": "时令寿司船",
-          "LocalizedString": "Seasonal Sushi Boat"
+          "LocalizedString": "时令寿司船"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -1116,7 +1149,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0034",
           "SourceString": "队伍中所有角色暴击率增加8%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 8% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加8%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1127,6 +1160,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 33,
@@ -1139,7 +1173,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_035_name",
           "SourceString": "酥酥酥天丼",
-          "LocalizedString": "Crunchy Tempura Rice Bowl"
+          "LocalizedString": "酥酥酥天丼"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_critdam.bufficon_common_critdam",
@@ -1149,7 +1183,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0035",
           "SourceString": "队伍中所有角色暴击伤害增加16%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT DMG by 16% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击伤害增加16%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1160,6 +1194,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 34,
@@ -1172,7 +1207,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_036_name",
           "SourceString": "蜜汁鸡肉串",
-          "LocalizedString": "Honey Chicken Skewers"
+          "LocalizedString": "蜜汁鸡肉串"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -1182,7 +1217,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0036",
           "SourceString": "队伍中所有角色攻击力增加75，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 75 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加75，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1193,6 +1228,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 35,
@@ -1205,7 +1241,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_037_name",
           "SourceString": "炭烤青花鱼",
-          "LocalizedString": "Charcoal Grilled Mackerel"
+          "LocalizedString": "炭烤青花鱼"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -1215,7 +1251,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0037",
           "SourceString": "队伍中所有角色暴击率增加6%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 6% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加6%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1226,6 +1262,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 36,
@@ -1238,7 +1275,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_038_name",
           "SourceString": "千代家自酿生啤",
-          "LocalizedString": "Chiyo Family Brew"
+          "LocalizedString": "千代家自酿生啤"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_def.bufficon_common_def",
@@ -1248,7 +1285,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0038",
           "SourceString": "队伍中所有角色防御力增加50，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team DEF by 50 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色防御力增加50，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1259,6 +1296,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 37,
@@ -1271,7 +1309,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_039_name",
           "SourceString": "番茄百分百",
-          "LocalizedString": "Tomato 100"
+          "LocalizedString": "番茄百分百"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -1281,7 +1319,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0039",
           "SourceString": "队伍中所有角色体力回复速度提升10%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team Stamina Recovery Speed by 10% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色体力回复速度提升10%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1292,6 +1330,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 38,
@@ -1304,7 +1343,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_040_name",
           "SourceString": "咔咔蔬菜三明治",
-          "LocalizedString": "Kaka Veggie Sandwich"
+          "LocalizedString": "咔咔蔬菜三明治"
         },
         "icon": {
           "AssetPathName": "",
@@ -1314,7 +1353,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0040",
           "SourceString": "复活选中角色，并额外恢复1150生命值。",
-          "LocalizedString": "Resurrects the selected character and heals them for 1,150 HP."
+          "LocalizedString": "复活选中角色，并额外恢复1150生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1325,6 +1364,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 39,
@@ -1337,7 +1377,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_041_name",
           "SourceString": "热辣烤鸡菠萝丼",
-          "LocalizedString": "Pineapple Yakitori Bowl"
+          "LocalizedString": "热辣烤鸡菠萝丼"
         },
         "icon": {
           "AssetPathName": "",
@@ -1347,7 +1387,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0041",
           "SourceString": "复活选中角色，并恢复生命值上限的40%。",
-          "LocalizedString": "Resurrects the selected character and heals them for 40% of their max HP."
+          "LocalizedString": "复活选中角色，并恢复生命值上限的40%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1358,6 +1398,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 40,
@@ -1370,7 +1411,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_044_name",
           "SourceString": "咔叽玛薯霸",
-          "LocalizedString": "Clicky Fries"
+          "LocalizedString": "咔叽玛薯霸"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -1380,7 +1421,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0044",
           "SourceString": "队伍中所有角色暴击率增加4%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 4% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加4%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1391,6 +1432,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 41,
@@ -1403,7 +1445,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_045_name",
           "SourceString": "咔叽玛熔岩瀑布堡",
-          "LocalizedString": "Clicky Lavaburger"
+          "LocalizedString": "咔叽玛熔岩瀑布堡"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_def.bufficon_common_def",
@@ -1413,7 +1455,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0045",
           "SourceString": "队伍中所有角色防御力增加75，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team DEF by 75 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色防御力增加75，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1424,6 +1466,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 42,
@@ -1436,7 +1479,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_046_name",
           "SourceString": "咔叽玛火山哞哞堡",
-          "LocalizedString": "Clicky Fireburger"
+          "LocalizedString": "咔叽玛火山哞哞堡"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -1446,7 +1489,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0046",
           "SourceString": "队伍中所有角色攻击力增加75，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 75 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加75，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1457,6 +1500,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 43,
@@ -1469,7 +1513,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_047_name",
           "SourceString": "咔叽玛浓情蜜翼",
-          "LocalizedString": "Clicky Honey Wings"
+          "LocalizedString": "咔叽玛浓情蜜翼"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_critdam.bufficon_common_critdam",
@@ -1479,7 +1523,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0047",
           "SourceString": "队伍中所有角色暴击伤害增加12%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT DMG by 12% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击伤害增加12%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1490,6 +1534,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 44,
@@ -1502,7 +1547,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_048_name",
           "SourceString": "青酱培根司康",
-          "LocalizedString": "Pesto Bacon Scone"
+          "LocalizedString": "青酱培根司康"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -1512,7 +1557,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0048",
           "SourceString": "为当前角色恢复生命值上限的20%，并额外回复1450点生命值。",
-          "LocalizedString": "Heals the current character for 20% of their Max HP plus an additional 1,450 HP."
+          "LocalizedString": "为当前角色恢复生命值上限的20%，并额外回复1450点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1523,6 +1568,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 45,
@@ -1535,7 +1581,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_049_name",
           "SourceString": "斑斓椰果子",
-          "LocalizedString": "Coconut Delights"
+          "LocalizedString": "斑斓椰果子"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -1545,7 +1591,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0049",
           "SourceString": "为当前角色恢复850点生命值，并在之后的30秒内，每5秒恢复377点生命值。",
-          "LocalizedString": "Heals the current character for 850 HP, then restores 377 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复850点生命值，并在之后的30秒内，每5秒恢复377点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1556,6 +1602,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 46,
@@ -1568,7 +1615,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_050_name",
           "SourceString": "莓果总汇奶油长棍面包",
-          "LocalizedString": "Creamy Berry Baguette"
+          "LocalizedString": "莓果总汇奶油长棍面包"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -1578,7 +1625,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0050",
           "SourceString": "为当前角色恢复生命值上限的20%，并额外回复850点生命值。",
-          "LocalizedString": "Heals the current character for 20% of their Max HP plus an additional 850 HP."
+          "LocalizedString": "为当前角色恢复生命值上限的20%，并额外回复850点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1589,6 +1636,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 47,
@@ -1601,7 +1649,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_051_name",
           "SourceString": "玫瑰荔枝蛋糕",
-          "LocalizedString": "Rose Lychee Cake"
+          "LocalizedString": "玫瑰荔枝蛋糕"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -1611,7 +1659,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0051",
           "SourceString": "为当前角色恢复1600点生命值，并在之后的30秒内，每5秒恢复416点生命值。",
-          "LocalizedString": "Heals the current character for 1,600 HP, then restores 416 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复1600点生命值，并在之后的30秒内，每5秒恢复416点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1622,6 +1670,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 48,
@@ -1634,7 +1683,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_052_name",
           "SourceString": "奶油柿子千层",
-          "LocalizedString": "Persimmon Butter Millefeuille"
+          "LocalizedString": "奶油柿子千层"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -1644,7 +1693,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0052",
           "SourceString": "为当前角色恢复生命值上限的22%，并额外回复1600点生命值。",
-          "LocalizedString": "Heals the current character for 22% of their Max HP plus an additional 1,600 HP."
+          "LocalizedString": "为当前角色恢复生命值上限的22%，并额外回复1600点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1655,6 +1704,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 49,
@@ -1667,7 +1717,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_053_name",
           "SourceString": "开心果榛子千层",
-          "LocalizedString": "Pistachio Hazelnut Millefeuille"
+          "LocalizedString": "开心果榛子千层"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -1677,7 +1727,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0053",
           "SourceString": "为当前角色恢复生命值上限的22%，并在之后的30秒内，每5秒恢复416点生命值。",
-          "LocalizedString": "Heals the current character for 22% of their Max HP, then restores 416 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复生命值上限的22%，并在之后的30秒内，每5秒恢复416点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1688,6 +1738,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 50,
@@ -1700,7 +1751,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_054_name",
           "SourceString": "夏日冷萃",
-          "LocalizedString": "Cold Brew"
+          "LocalizedString": "夏日冷萃"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -1710,7 +1761,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0054",
           "SourceString": "队伍中所有角色消耗的体力降低15%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Reduces Team Stamina Cost by 15% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色消耗的体力降低15%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1721,6 +1772,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 51,
@@ -1733,7 +1785,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_055_name",
           "SourceString": "沸腾炼金术",
-          "LocalizedString": "Modern Alchemy"
+          "LocalizedString": "沸腾炼金术"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -1743,7 +1795,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0055",
           "SourceString": "队伍中所有角色消耗的体力降低20%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Reduces Team Stamina Cost by 20% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色消耗的体力降低20%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1754,6 +1806,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 52,
@@ -1766,7 +1819,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_056_name",
           "SourceString": "热巧元气弹",
-          "LocalizedString": "Hot Chocolate Energy Bomb"
+          "LocalizedString": "热巧元气弹"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -1776,7 +1829,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0056",
           "SourceString": "队伍中所有角色体力回复速度提升20%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team Stamina Recovery Speed by 20% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色体力回复速度提升20%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1787,6 +1840,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 53,
@@ -1799,7 +1853,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_057_name",
           "SourceString": "白胡子拍档",
-          "LocalizedString": "Whitebeard"
+          "LocalizedString": "白胡子拍档"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -1809,7 +1863,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0057",
           "SourceString": "队伍中所有角色体力回复速度提升20%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team Stamina Recovery Speed by 20% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色体力回复速度提升20%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1820,6 +1874,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 54,
@@ -1832,7 +1887,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_058_name",
           "SourceString": "砂海白",
-          "LocalizedString": "Seaside White"
+          "LocalizedString": "砂海白"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -1842,7 +1897,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0058",
           "SourceString": "队伍中所有角色体力回复速度提升15%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team Stamina Recovery Speed by 15% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色体力回复速度提升15%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1853,6 +1908,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 55,
@@ -1865,7 +1921,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_059_name",
           "SourceString": "海特威",
-          "LocalizedString": "Heitwein"
+          "LocalizedString": "海特威"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -1875,7 +1931,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0059",
           "SourceString": "队伍中所有角色攻击力增加100，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 100 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加100，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1886,6 +1942,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 56,
@@ -1898,7 +1955,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_060_name",
           "SourceString": "心迷宫",
-          "LocalizedString": "Deep in the Heart"
+          "LocalizedString": "心迷宫"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -1908,7 +1965,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0060",
           "SourceString": "队伍中所有角色暴击率增加12%，持续600秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 12% for 600s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加12%，持续600秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1919,6 +1976,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 57,
@@ -1931,7 +1989,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_060_01_name",
           "SourceString": "海盐心迷宫",
-          "LocalizedString": "Sea Salt Deep in the Heart"
+          "LocalizedString": "海盐心迷宫"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -1941,7 +1999,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0060",
           "SourceString": "队伍中所有角色暴击率增加12%，持续600秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 12% for 600s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加12%，持续600秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1952,6 +2010,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 58,
@@ -1964,7 +2023,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_061_name",
           "SourceString": "浪人的班卓琴",
-          "LocalizedString": "Wanderer's Banjo"
+          "LocalizedString": "浪人的班卓琴"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_critdam.bufficon_common_critdam",
@@ -1974,7 +2033,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0061",
           "SourceString": "队伍中所有角色暴击伤害增加24%，持续600秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT DMG by 24% for 600s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击伤害增加24%，持续600秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -1985,6 +2044,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 59,
@@ -1997,7 +2057,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_062_name",
           "SourceString": "角斗士之歌",
-          "LocalizedString": "Song of the Gladiator"
+          "LocalizedString": "角斗士之歌"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -2007,7 +2067,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0062",
           "SourceString": "队伍中所有角色攻击力增加150，持续600秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 150 for 600s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加150，持续600秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2018,6 +2078,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 60,
@@ -2030,7 +2091,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_063_name",
           "SourceString": "猫猫猛锤荔浦芋头布丁奶茶",
-          "LocalizedString": "Nyanko Punch Taro Pudding Milktea"
+          "LocalizedString": "猫猫猛锤荔浦芋头布丁奶茶"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -2040,7 +2101,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0063",
           "SourceString": "队伍中所有角色攻击力增加75，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 75 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加75，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2051,6 +2112,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 61,
@@ -2063,7 +2125,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_064_name",
           "SourceString": "猫猫噗通噗通黑糖丸子脏脏茶",
-          "LocalizedString": "Nyanko Splash Black Sugar Boba Dirty Chai"
+          "LocalizedString": "猫猫噗通噗通黑糖丸子脏脏茶"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_def.bufficon_common_def",
@@ -2073,7 +2135,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0064",
           "SourceString": "队伍中所有角色防御力增加75，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team DEF by 75 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色防御力增加75，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2084,6 +2146,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 62,
@@ -2096,7 +2159,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_065_name",
           "SourceString": "猫猫讨厌柠檬冰茶",
-          "LocalizedString": "Nyanko Enemy Iced Lemon Tea"
+          "LocalizedString": "猫猫讨厌柠檬冰茶"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -2106,7 +2169,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0065",
           "SourceString": "队伍中所有角色暴击率增加6%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 6% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加6%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2117,6 +2180,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 63,
@@ -2129,7 +2193,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_066_name",
           "SourceString": "猫猫惬意鱼治摸茶",
-          "LocalizedString": "Nyanko Cozy Uji Matcha"
+          "LocalizedString": "猫猫惬意鱼治摸茶"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_critdam.bufficon_common_critdam",
@@ -2139,7 +2203,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0066",
           "SourceString": "队伍中所有角色暴击伤害增加12%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT DMG by 12% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击伤害增加12%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2150,6 +2214,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 64,
@@ -2162,7 +2227,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_067_name",
           "SourceString": "经典提拉米苏",
-          "LocalizedString": "Tiramisu"
+          "LocalizedString": "经典提拉米苏"
         },
         "icon": {
           "AssetPathName": "",
@@ -2172,7 +2237,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0067",
           "SourceString": "为当前角色恢复生命值上限的32%。",
-          "LocalizedString": "Heals the current character for 32% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的32%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2183,6 +2248,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 65,
@@ -2195,7 +2261,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_068_name",
           "SourceString": "奶油香草梦",
-          "LocalizedString": "Creamy Vanilla"
+          "LocalizedString": "奶油香草梦"
         },
         "icon": {
           "AssetPathName": "",
@@ -2205,7 +2271,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0068",
           "SourceString": "为当前角色恢复2350点生命值。",
-          "LocalizedString": "Heals the current character for 2,350 HP."
+          "LocalizedString": "为当前角色恢复2350点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2216,6 +2282,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 66,
@@ -2228,7 +2295,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_069_name",
           "SourceString": "缤纷果香派对",
-          "LocalizedString": "Fruity Rainbow Party"
+          "LocalizedString": "缤纷果香派对"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2238,7 +2305,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0069",
           "SourceString": "当前角色在之后的30秒内，每5秒回复611生命值",
-          "LocalizedString": "Restores 611 HP every 5s to the current character for the next 30s."
+          "LocalizedString": "当前角色在之后的30秒内，每5秒回复611生命值"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2249,6 +2316,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 67,
@@ -2261,7 +2329,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_070_name",
           "SourceString": "莓莓四重奏",
-          "LocalizedString": "Berry Quartet"
+          "LocalizedString": "莓莓四重奏"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2271,7 +2339,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0070",
           "SourceString": "为当前角色恢复1150点生命值，并在之后的30秒内，每5秒恢复299点生命值。",
-          "LocalizedString": "Heals the current character for 1,150 HP, then restores 299 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复1150点生命值，并在之后的30秒内，每5秒恢复299点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2282,6 +2350,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 68,
@@ -2294,7 +2363,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_071_name",
           "SourceString": "坚果焦糖爆爆杯",
-          "LocalizedString": "Nut & Caramel Cupcake"
+          "LocalizedString": "坚果焦糖爆爆杯"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2304,7 +2373,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0071",
           "SourceString": "为当前角色恢复生命值上限的16%，并额外回复1150点生命值。",
-          "LocalizedString": "Heals the current character for 16% of their Max HP plus an additional 1,150 HP."
+          "LocalizedString": "为当前角色恢复生命值上限的16%，并额外回复1150点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2315,6 +2384,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 69,
@@ -2327,7 +2397,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_072_name",
           "SourceString": "炭火脆皮烤肉",
-          "LocalizedString": "Charcoal Grilled Crispy BBQ"
+          "LocalizedString": "炭火脆皮烤肉"
         },
         "icon": {
           "AssetPathName": "",
@@ -2337,7 +2407,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0072",
           "SourceString": "复活选中角色，并额外恢复700生命值。",
-          "LocalizedString": "Resurrects the selected character and heals them for 700 HP."
+          "LocalizedString": "复活选中角色，并额外恢复700生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2348,6 +2418,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 70,
@@ -2360,7 +2431,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_073_name",
           "SourceString": "蒜香筋道烤肉",
-          "LocalizedString": "Garlic Infused Tender BBQ"
+          "LocalizedString": "蒜香筋道烤肉"
         },
         "icon": {
           "AssetPathName": "",
@@ -2370,7 +2441,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0073",
           "SourceString": "复活选中角色，并额外恢复700生命值。",
-          "LocalizedString": "Resurrects the selected character and heals them for 700 HP."
+          "LocalizedString": "复活选中角色，并额外恢复700生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2381,6 +2452,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 71,
@@ -2393,7 +2465,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_074_name",
           "SourceString": "孜然飘香烤肉",
-          "LocalizedString": "Cumin Aromatic BBQ"
+          "LocalizedString": "孜然飘香烤肉"
         },
         "icon": {
           "AssetPathName": "",
@@ -2403,7 +2475,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0074",
           "SourceString": "复活选中角色，并额外恢复700生命值。",
-          "LocalizedString": "Resurrects the selected character and heals them for 700 HP."
+          "LocalizedString": "复活选中角色，并额外恢复700生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2414,6 +2486,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 72,
@@ -2426,7 +2499,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_075_name",
           "SourceString": "人间土豆",
-          "LocalizedString": "Once a Potato"
+          "LocalizedString": "人间土豆"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2436,7 +2509,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0075",
           "SourceString": "当前角色在之后的30秒内，每5秒回复338生命值",
-          "LocalizedString": "Restores 338 HP every 5s to the current character for the next 30s."
+          "LocalizedString": "当前角色在之后的30秒内，每5秒回复338生命值"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2447,6 +2520,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 73,
@@ -2459,7 +2533,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_076_name",
           "SourceString": "烤玉米",
-          "LocalizedString": "Grilled Corn"
+          "LocalizedString": "烤玉米"
         },
         "icon": {
           "AssetPathName": "",
@@ -2469,7 +2543,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0076",
           "SourceString": "复活选中角色，并额外恢复100生命值。",
-          "LocalizedString": "Resurrects the selected character and heals them for 100 HP."
+          "LocalizedString": "复活选中角色，并额外恢复100生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2480,6 +2554,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 74,
@@ -2492,7 +2567,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_077_name",
           "SourceString": "大肉包",
-          "LocalizedString": "Meat Baozi"
+          "LocalizedString": "大肉包"
         },
         "icon": {
           "AssetPathName": "",
@@ -2502,7 +2577,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0077",
           "SourceString": "为当前角色恢复生命值上限的20%。",
-          "LocalizedString": "Heals the current character for 20% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的20%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2513,6 +2588,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 75,
@@ -2525,7 +2601,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_078_name",
           "SourceString": "巨嘴奶黄包",
-          "LocalizedString": "Bigmouth Custard Baozi"
+          "LocalizedString": "巨嘴奶黄包"
         },
         "icon": {
           "AssetPathName": "",
@@ -2535,7 +2611,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0078",
           "SourceString": "为当前角色恢复1450点生命值。",
-          "LocalizedString": "Heals the current character for 1,450 HP."
+          "LocalizedString": "为当前角色恢复1450点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2546,6 +2622,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 76,
@@ -2558,7 +2635,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_079_name",
           "SourceString": "叉烧包",
-          "LocalizedString": "Char Siu Bao"
+          "LocalizedString": "叉烧包"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2568,7 +2645,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0079",
           "SourceString": "当前角色在之后的30秒内，每5秒回复377生命值",
-          "LocalizedString": "Restores 377 HP every 5s to the current character for the next 30s."
+          "LocalizedString": "当前角色在之后的30秒内，每5秒回复377生命值"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2579,6 +2656,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 77,
@@ -2591,7 +2669,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_080_name",
           "SourceString": "蟹粉小笼",
-          "LocalizedString": "Crab Roe Soup Dumpling"
+          "LocalizedString": "蟹粉小笼"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2601,7 +2679,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0080",
           "SourceString": "为当前角色恢复700点生命值，并在之后的30秒内，每5秒恢复182点生命值。",
-          "LocalizedString": "Heals the current character for 700 HP, then restores 182 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复700点生命值，并在之后的30秒内，每5秒恢复182点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2612,6 +2690,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 78,
@@ -2624,7 +2703,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_081_name",
           "SourceString": "猫丸秘制豚骨拉面",
-          "LocalizedString": "Nekomaru Tonkotsu Ramen"
+          "LocalizedString": "猫丸秘制豚骨拉面"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2634,7 +2713,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0081",
           "SourceString": "为当前角色恢复生命值上限的24%，并在之后的30秒内，每5秒恢复143点生命值。",
-          "LocalizedString": "Heals the current character for 24% of their Max HP, then restores 143 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复生命值上限的24%，并在之后的30秒内，每5秒恢复143点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2645,6 +2724,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 79,
@@ -2657,7 +2737,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_082_name",
           "SourceString": "猫丸秘制鸡白汤拉面",
-          "LocalizedString": "Nekomaru Tori Paitan Ramen"
+          "LocalizedString": "猫丸秘制鸡白汤拉面"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2667,7 +2747,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0082",
           "SourceString": "为当前角色恢复生命值上限的24%，并在之后的30秒内，每5秒恢复143点生命值。",
-          "LocalizedString": "Heals the current character for 24% of their Max HP, then restores 143 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复生命值上限的24%，并在之后的30秒内，每5秒恢复143点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2678,6 +2758,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 80,
@@ -2690,7 +2771,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_083_name",
           "SourceString": "猫丸秘制豆乳拉面",
-          "LocalizedString": "Nekomaru Vegan Ramen"
+          "LocalizedString": "猫丸秘制豆乳拉面"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2700,7 +2781,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0083",
           "SourceString": "为当前角色恢复2200点生命值，并在之后的30秒内，每5秒恢复182点生命值。",
-          "LocalizedString": "Heals the current character for 2,200 HP, then restores 182 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复2200点生命值，并在之后的30秒内，每5秒恢复182点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2711,6 +2792,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 81,
@@ -2723,7 +2805,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_084_name",
           "SourceString": "猫丸秘制辛红拉面",
-          "LocalizedString": "Nekomaru Oni Ramen"
+          "LocalizedString": "猫丸秘制辛红拉面"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2733,7 +2815,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0084",
           "SourceString": "为当前角色恢复生命值上限的30%，并额外回复700点生命值。",
-          "LocalizedString": "Heals the current character for 30% of their Max HP plus an additional 700 HP."
+          "LocalizedString": "为当前角色恢复生命值上限的30%，并额外回复700点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2744,6 +2826,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 82,
@@ -2756,7 +2839,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_085_name",
           "SourceString": "经典三重奏",
-          "LocalizedString": "Classic Trio"
+          "LocalizedString": "经典三重奏"
         },
         "icon": {
           "AssetPathName": "",
@@ -2766,7 +2849,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0085",
           "SourceString": "为当前角色恢复3250点生命值。",
-          "LocalizedString": "Heals the current character for 3,250 HP."
+          "LocalizedString": "为当前角色恢复3250点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2777,6 +2860,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 83,
@@ -2789,7 +2873,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_086_name",
           "SourceString": "浓香火腿披萨",
-          "LocalizedString": "Rich and Savory Ham Pizza"
+          "LocalizedString": "浓香火腿披萨"
         },
         "icon": {
           "AssetPathName": "",
@@ -2799,7 +2883,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0086",
           "SourceString": "为当前角色恢复3250点生命值。",
-          "LocalizedString": "Heals the current character for 3,250 HP."
+          "LocalizedString": "为当前角色恢复3250点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2810,6 +2894,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 84,
@@ -2822,7 +2907,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_087_name",
           "SourceString": "番茄罗勒通心粉",
-          "LocalizedString": "Tomato Basil Macaroni"
+          "LocalizedString": "番茄罗勒通心粉"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2832,7 +2917,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0087",
           "SourceString": "当前角色在之后的30秒内，每5秒回复845生命值",
-          "LocalizedString": "Restores 845 HP every 5s to the current character for the next 30s."
+          "LocalizedString": "当前角色在之后的30秒内，每5秒回复845生命值"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2843,6 +2928,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 85,
@@ -2855,7 +2941,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_088_name",
           "SourceString": "肉酱千层面",
-          "LocalizedString": "Lasagna alla Bolognese"
+          "LocalizedString": "肉酱千层面"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2865,7 +2951,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0088",
           "SourceString": "当前角色在之后的30秒内，每5秒回复845生命值",
-          "LocalizedString": "Restores 845 HP every 5s to the current character for the next 30s."
+          "LocalizedString": "当前角色在之后的30秒内，每5秒回复845生命值"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2876,6 +2962,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 86,
@@ -2888,7 +2975,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_089_name",
           "SourceString": "柠檬气泡水",
-          "LocalizedString": "Acqua Frizzante al Limone"
+          "LocalizedString": "柠檬气泡水"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2898,7 +2985,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0089",
           "SourceString": "为当前角色恢复生命值上限的22%，并在之后的30秒内，每5秒恢复416点生命值。",
-          "LocalizedString": "Heals the current character for 22% of their Max HP, then restores 416 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复生命值上限的22%，并在之后的30秒内，每5秒恢复416点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2909,6 +2996,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 87,
@@ -2921,7 +3009,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_090_name",
           "SourceString": "辣鸡扒咖喱饭",
-          "LocalizedString": "Spicy Chicken Cutlet Curry Rice"
+          "LocalizedString": "辣鸡扒咖喱饭"
         },
         "icon": {
           "AssetPathName": "",
@@ -2931,7 +3019,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0090",
           "SourceString": "复活选中角色，并恢复生命值上限的14%。",
-          "LocalizedString": "Resurrects the selected character and heals them for 14% of their max HP."
+          "LocalizedString": "复活选中角色，并恢复生命值上限的14%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2942,6 +3030,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 88,
@@ -2954,7 +3043,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_091_name",
           "SourceString": "巨型汉堡肉",
-          "LocalizedString": "Hamburger Steak XL"
+          "LocalizedString": "巨型汉堡肉"
         },
         "icon": {
           "AssetPathName": "",
@@ -2964,7 +3053,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0091",
           "SourceString": "复活选中角色，并额外恢复1000生命值。",
-          "LocalizedString": "Resurrects the selected character and heals them for 1,000 HP."
+          "LocalizedString": "复活选中角色，并额外恢复1000生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -2975,6 +3064,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 89,
@@ -2987,7 +3077,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_092_name",
           "SourceString": "缤纷轻食沙拉",
-          "LocalizedString": "Colorful Light Salad"
+          "LocalizedString": "缤纷轻食沙拉"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -2997,7 +3087,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0092",
           "SourceString": "当前角色在之后的30秒内，每5秒回复572生命值",
-          "LocalizedString": "Restores 572 HP every 5s to the current character for the next 30s."
+          "LocalizedString": "当前角色在之后的30秒内，每5秒回复572生命值"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3008,6 +3098,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 90,
@@ -3020,7 +3111,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_093_name",
           "SourceString": "元气儿童套餐",
-          "LocalizedString": "Kids Energy Meal"
+          "LocalizedString": "元气儿童套餐"
         },
         "icon": {
           "AssetPathName": "",
@@ -3030,7 +3121,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0093",
           "SourceString": "为当前角色恢复生命值上限的30%。",
-          "LocalizedString": "Heals the current character for 30% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的30%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3041,6 +3132,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 91,
@@ -3053,7 +3145,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_094_name",
           "SourceString": "清凉凉提神药",
-          "LocalizedString": "Cooly Cool Refresher"
+          "LocalizedString": "清凉凉提神药"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -3063,7 +3155,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0094",
           "SourceString": "队伍中所有角色体力回复速度提升20%，持续900秒。",
-          "LocalizedString": "Increases Team Stamina Recovery Speed by 20% for 900s."
+          "LocalizedString": "队伍中所有角色体力回复速度提升20%，持续900秒。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3074,6 +3166,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 92,
@@ -3086,7 +3179,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_095_name",
           "SourceString": "净化守护含片",
-          "LocalizedString": "Purification Guard Lozenges"
+          "LocalizedString": "净化守护含片"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -3096,7 +3189,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0095",
           "SourceString": "为当前角色恢复1000点生命值，并在之后的30秒内，每5秒恢复260点生命值。",
-          "LocalizedString": "Heals the current character for 1,000 HP, then restores 260 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复1000点生命值，并在之后的30秒内，每5秒恢复260点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3107,6 +3200,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 93,
@@ -3119,7 +3213,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_096_name",
           "SourceString": "明亮~wink大作战！",
-          "LocalizedString": "Blink! Wink Battle!"
+          "LocalizedString": "明亮~wink大作战！"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -3129,7 +3223,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0096",
           "SourceString": "队伍中所有角色消耗的体力降低20%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Reduces Team Stamina Cost by 20% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色消耗的体力降低20%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3140,6 +3234,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 94,
@@ -3152,7 +3247,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_097_name",
           "SourceString": "大防御家！",
-          "LocalizedString": "Great Defender!"
+          "LocalizedString": "大防御家！"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_def.bufficon_common_def",
@@ -3162,7 +3257,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0097",
           "SourceString": "队伍中所有角色防御力增加175，持续600秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team DEF by 175 for 600s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色防御力增加175，持续600秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3173,6 +3268,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 95,
@@ -3185,7 +3281,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_098_name",
           "SourceString": "竹本！Vitamin！",
-          "LocalizedString": "Zhu! Vitamin!"
+          "LocalizedString": "竹本！Vitamin！"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -3195,7 +3291,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0098",
           "SourceString": "队伍中所有角色暴击率增加10%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 10% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加10%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3206,6 +3302,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 96,
@@ -3218,7 +3315,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_100_name",
           "SourceString": "番茄百分百果冻",
-          "LocalizedString": "Tomato 100 Jelly"
+          "LocalizedString": "番茄百分百果冻"
         },
         "icon": {
           "AssetPathName": "",
@@ -3228,7 +3325,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0100",
           "SourceString": "为当前角色恢复2350点生命值。",
-          "LocalizedString": "Heals the current character for 2,350 HP."
+          "LocalizedString": "为当前角色恢复2350点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3239,6 +3336,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 97,
@@ -3251,7 +3349,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_101_name",
           "SourceString": "番茄百分百果汁",
-          "LocalizedString": "Tomato 100 Juice"
+          "LocalizedString": "番茄百分百果汁"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -3261,7 +3359,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0101",
           "SourceString": "当前角色在之后的30秒内，每5秒回复611生命值",
-          "LocalizedString": "Restores 611 HP every 5s to the current character for the next 30s."
+          "LocalizedString": "当前角色在之后的30秒内，每5秒回复611生命值"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3272,6 +3370,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 98,
@@ -3284,7 +3383,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_102_name",
           "SourceString": "番茄百分百奶昔",
-          "LocalizedString": "Tomato 100 Milkshake"
+          "LocalizedString": "番茄百分百奶昔"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_healing.bufficon_common_healing",
@@ -3294,7 +3393,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0102",
           "SourceString": "为当前角色恢复1150点生命值，并在之后的30秒内，每5秒恢复299点生命值。",
-          "LocalizedString": "Heals the current character for 1,150 HP, then restores 299 HP every 5s for the next 30s."
+          "LocalizedString": "为当前角色恢复1150点生命值，并在之后的30秒内，每5秒恢复299点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3305,6 +3404,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 99,
@@ -3317,7 +3417,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_103_name",
           "SourceString": "惠比寿宫廷小塔",
-          "LocalizedString": "Ebisu Royal Tower"
+          "LocalizedString": "惠比寿宫廷小塔"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -3327,7 +3427,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0103",
           "SourceString": "队伍中所有角色攻击力增加125，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 125 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加125，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3338,6 +3438,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 100,
@@ -3350,7 +3451,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "food_104_name",
           "SourceString": "大将军章鱼烧",
-          "LocalizedString": "Taishou Takoyaki"
+          "LocalizedString": "大将军章鱼烧"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -3360,7 +3461,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0103",
           "SourceString": "队伍中所有角色攻击力增加125，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 125 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加125，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3371,6 +3472,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -3383,7 +3485,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "Food_105_name",
           "SourceString": "绵软番茄",
-          "LocalizedString": "Soft Tomato"
+          "LocalizedString": "绵软番茄"
         },
         "icon": {
           "AssetPathName": "",
@@ -3393,7 +3495,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0105",
           "SourceString": "为当前角色恢复生命值上限的50%。",
-          "LocalizedString": "Heals the current character for 50% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的50%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3404,6 +3506,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 102,
@@ -3416,7 +3519,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "Food_106_name",
           "SourceString": "盐盐轻语",
-          "LocalizedString": "Salty Whisper"
+          "LocalizedString": "盐盐轻语"
         },
         "icon": {
           "AssetPathName": "",
@@ -3426,7 +3529,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0106",
           "SourceString": "为当前角色恢复生命值上限的50%。",
-          "LocalizedString": "Heals the current character for 50% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的50%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3437,6 +3540,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 103,
@@ -3449,7 +3553,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "Food_107_name",
           "SourceString": "霜云交响",
-          "LocalizedString": "Frost Cloud Symphony"
+          "LocalizedString": "霜云交响"
         },
         "icon": {
           "AssetPathName": "",
@@ -3459,7 +3563,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0107",
           "SourceString": "为当前角色恢复生命值上限的50%。",
-          "LocalizedString": "Heals the current character for 50% of their Max HP."
+          "LocalizedString": "为当前角色恢复生命值上限的50%。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3470,6 +3574,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 104,
@@ -3482,7 +3587,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "Food_108_name",
           "SourceString": "经典番茄",
-          "LocalizedString": "Classic Tomato"
+          "LocalizedString": "经典番茄"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -3492,7 +3597,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0108",
           "SourceString": "队伍中所有角色攻击力增加200，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 200 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加200，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3503,6 +3608,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 105,
@@ -3515,7 +3621,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "Food_109_name",
           "SourceString": "盐盐王牌",
-          "LocalizedString": "Salty Ace"
+          "LocalizedString": "盐盐王牌"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -3525,7 +3631,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0109",
           "SourceString": "队伍中所有角色攻击力增加200，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 200 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加200，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3536,6 +3642,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 106,
@@ -3548,7 +3655,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "Food_110_name",
           "SourceString": "冰霜交响",
-          "LocalizedString": "Frost Ice Symphony"
+          "LocalizedString": "冰霜交响"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -3558,7 +3665,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0110",
           "SourceString": "队伍中所有角色攻击力增加200，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 200 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加200，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3569,6 +3676,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 107,
@@ -3581,7 +3689,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "Food_111_name",
           "SourceString": "硬核番茄",
-          "LocalizedString": "Hardcore Tomato"
+          "LocalizedString": "硬核番茄"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -3591,7 +3699,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0111",
           "SourceString": "队伍中所有角色暴击率增加20%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 20% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加20%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3602,6 +3710,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 108,
@@ -3614,7 +3723,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "Food_112_name",
           "SourceString": "盐盐烈风",
-          "LocalizedString": "Salty Tornado"
+          "LocalizedString": "盐盐烈风"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -3624,7 +3733,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0112",
           "SourceString": "队伍中所有角色暴击率增加20%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 20% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加20%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3635,6 +3744,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 109,
@@ -3647,7 +3757,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "Food_113_name",
           "SourceString": "霜铁交响",
-          "LocalizedString": "Frost Iron Symphony"
+          "LocalizedString": "霜铁交响"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -3657,7 +3767,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0113",
           "SourceString": "队伍中所有角色暴击率增加20%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 20% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加20%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3668,6 +3778,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 110,
@@ -3680,7 +3791,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "Food_114_name",
           "SourceString": "「惬意猫猫鱼」",
-          "LocalizedString": "\"Cozy Nyanko\""
+          "LocalizedString": "「惬意猫猫鱼」"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -3690,7 +3801,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0114",
           "SourceString": "队伍中所有角色暴击率增加6%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team CRIT Rate by 6% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加6%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3701,6 +3812,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 111,
@@ -3720,7 +3832,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0115",
           "SourceString": "为当前角色恢复2500点生命值。",
-          "LocalizedString": "Heals the current character for 2,500 HP."
+          "LocalizedString": "为当前角色恢复2500点生命值。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3731,6 +3843,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 112,
@@ -3743,7 +3856,7 @@
           "TableId": "/Game/Text/ST_Item.ST_Item",
           "Key": "Food_119_name",
           "SourceString": "焰火海鲜饭",
-          "LocalizedString": "Firework Seafood Paella"
+          "LocalizedString": "焰火海鲜饭"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -3753,7 +3866,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0119",
           "SourceString": "队伍中所有角色攻击力增加100，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 100 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加100，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3764,6 +3877,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -3776,7 +3890,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0121_name",
           "SourceString": "向阳一日",
-          "LocalizedString": "Sunward Day"
+          "LocalizedString": "向阳一日"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -3786,7 +3900,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0121",
           "SourceString": "队伍中所有角色攻击力增加140，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 140 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加140，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3797,6 +3911,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -3809,7 +3924,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0122_name",
           "SourceString": "包装完好的止痛药",
-          "LocalizedString": "Sealed Painkillers"
+          "LocalizedString": "包装完好的止痛药"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -3819,7 +3934,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0122",
           "SourceString": "队伍中所有角色消耗的体力降低10%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Reduces Team Stamina Cost by 10% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色消耗的体力降低10%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3830,6 +3945,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -3842,7 +3958,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0123_name",
           "SourceString": "过期的止痛药",
-          "LocalizedString": "Expired Painkillers"
+          "LocalizedString": "过期的止痛药"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -3852,7 +3968,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0123",
           "SourceString": "队伍中所有角色体力回复速度提升10%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team Stamina Recovery Speed by 10% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色体力回复速度提升10%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3863,6 +3979,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -3875,7 +3992,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0126_name",
           "SourceString": "风干的牛排",
-          "LocalizedString": "Dried-Out Steak"
+          "LocalizedString": "风干的牛排"
         },
         "icon": {
           "AssetPathName": "",
@@ -3885,7 +4002,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_usedesc_0126",
           "SourceString": "当前角色在之后的30秒内，每5秒回复515生命值",
-          "LocalizedString": "Restores 515 HP every 5s to the current character for the next 30s."
+          "LocalizedString": "当前角色在之后的30秒内，每5秒回复515生命值"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3896,6 +4013,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -3908,7 +4026,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0128_name",
           "SourceString": "噗噗暖香纪念咖啡",
-          "LocalizedString": "Puka Keepsake Coffee"
+          "LocalizedString": "噗噗暖香纪念咖啡"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -3918,7 +4036,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0128_usedesc",
           "SourceString": "队伍中所有角色消耗的体力降低15%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Reduces Team Stamina Cost by 15% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色消耗的体力降低15%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3929,6 +4047,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -3941,7 +4060,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0129_name",
           "SourceString": "云絮棉花糖奶茶",
-          "LocalizedString": "Cloud Candy Milk Tea"
+          "LocalizedString": "云絮棉花糖奶茶"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_crit.bufficon_common_crit",
@@ -3951,7 +4070,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0129_usedesc",
           "SourceString": "队伍中所有角色暴击率增加6%，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team Crit Rate by 6% for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色暴击率增加6%，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3962,6 +4081,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -3974,7 +4094,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0130_name",
           "SourceString": "可可熔心巧克力奶茶",
-          "LocalizedString": "Molten Cocoa Milk Tea"
+          "LocalizedString": "可可熔心巧克力奶茶"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -3984,7 +4104,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0130_usedesc",
           "SourceString": "队伍中所有角色攻击力增加75，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 75 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加75，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -3995,6 +4115,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -4007,7 +4128,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0133_name",
           "SourceString": "脆筒布丁冒险船",
-          "LocalizedString": "Crispy Cone Pudding Boat"
+          "LocalizedString": "脆筒布丁冒险船"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -4017,7 +4138,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0133_usedesc",
           "SourceString": "队伍中所有角色体力回复速度提升20%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team Stamina Recovery Speed by 20% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色体力回复速度提升20%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -4028,6 +4149,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -4040,7 +4162,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0134_name",
           "SourceString": "噗仔手套冰棒",
-          "LocalizedString": "Pukaboo Glove Pop"
+          "LocalizedString": "噗仔手套冰棒"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_def.bufficon_common_def",
@@ -4050,7 +4172,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0134_usedesc",
           "SourceString": "队伍中所有角色防御力增加75，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team DEF by 75 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色防御力增加75，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -4061,6 +4183,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -4073,7 +4196,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0139_name",
           "SourceString": "烟火熏烤超大火鸡腿",
-          "LocalizedString": "Firecracker Jumbo Turkey Leg"
+          "LocalizedString": "烟火熏烤超大火鸡腿"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_atk.bufficon_common_atk",
@@ -4083,7 +4206,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0139_usedesc",
           "SourceString": "队伍中所有角色攻击力增加125，持续180秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases Team ATK by 125 for 180s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色攻击力增加125，持续180秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -4094,6 +4217,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,
@@ -4106,7 +4230,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0143_name",
           "SourceString": "空想特饮",
-          "LocalizedString": "Daydream Tonic"
+          "LocalizedString": "空想特饮"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/WishingFountain/Buff/Common/bufficon_common_hp.bufficon_common_hp",
@@ -4116,7 +4240,7 @@
           "TableId": "/Game/Text/ST_food.ST_food",
           "Key": "Food_0143_usedesc",
           "SourceString": "队伍中所有角色体力回复速度提升20%，持续900秒。多人游戏时，仅对自己的角色生效。",
-          "LocalizedString": "Increases allies' Stamina Recovery Speed by 20% for 900s. Affects only your characters in multiplayer mode."
+          "LocalizedString": "队伍中所有角色体力回复速度提升20%，持续900秒。多人游戏时，仅对自己的角色生效。"
         },
         "BuffType": "BuffInfoType::StateBuff",
         "Hierarchy": -1,
@@ -4127,6 +4251,7 @@
         "IsShowInHeadUpBattleMark": false,
         "IsShowOnlySenderClient": false,
         "IsShowInSpecialBuffSlot": false,
+        "IsRelevanceGELevel": false,
         "DescParam": [],
         "GEParamName": "None",
         "GEParamNum": 101,

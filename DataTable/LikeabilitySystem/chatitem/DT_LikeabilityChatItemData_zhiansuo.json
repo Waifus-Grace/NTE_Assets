@@ -30,7 +30,52 @@
           "TableId": "/Game/Text/ST_Likeability.ST_Likeability",
           "Key": "chat_zhiansuo_a_1",
           "SourceString": "【通知】由于强对流天气影响，一艘游轮于我市附近海域意外沉没，搜救工作正在进行中，请广大市民不要恐慌。为配合搜救，即日起，海特洛市各航线暂时停航，视情况适时复航。",
-          "LocalizedString": "NOTICE: Due to severe convective weather, a cruise ship has unexpectedly sunk in waters near our city. Search and rescue operations are currently underway. Citizens, please remain calm. To support rescue efforts, all shipping routes in Hethereau are temporarily suspended effective immediately, and will resume as conditions permit."
+          "LocalizedString": "【通知】由于强对流天气影响，一艘游轮于我市附近海域意外沉没，搜救工作正在进行中，请广大市民不要恐慌。为配合搜救，即日起，海特洛市各航线暂时停航，视情况适时复航。"
+        },
+        "ParaContent": "",
+        "IconSource": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "QuestId": "None",
+        "DropID": "None",
+        "OptionType": "ELikeabilityChatOptionType::Null",
+        "Options": [],
+        "NextSetenceID": "None",
+        "HideChatIDs": [],
+        "ForceRefreshChatDatas": [],
+        "ForceRefreshChatID": "None",
+        "AddLikeabilityValue": 0,
+        "ChatPushType": "ELikeabilityChatPushType::Immediately",
+        "PustGameTimeDay": 1,
+        "PustGameTimeHour": 8,
+        "DelayPushTime": 0.0,
+        "ChatNoticeType": "ELikeabilityChatNoticeType::Notice",
+        "LikeabilityID": "None",
+        "LivingEmojiMaterial": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "zhiansuo_b_1": {
+        "ChatID": "zhiansuo_b",
+        "RoleId": "zhiansuo",
+        "bIsPlayer": false,
+        "bIsLastSetenceInDay": true,
+        "bIsFirstSetenceInSequence": true,
+        "bIsLastSetenceInSequence": true,
+        "bActiveRedPoint": true,
+        "bUnActiveRedPoint": true,
+        "ChatFlagType": "ELikeabilityActiveChatFLagType::NoOperate",
+        "ChatType": "ELikeabilityChatType::Event",
+        "Conditions": [],
+        "bIsImmediatelyShow": true,
+        "ChatItemType": "ELikeabilityChatItemType::Normal",
+        "Content": {
+          "TableId": "/Game/Text/ST_Likeability.ST_Likeability",
+          "Key": "zhiansuo_b_1",
+          "SourceString": "【海特洛市治安所】近期，以「能实现心愿的异象」为借口，邀人加入线下聚会并缴纳高额入会费等案件多发，已造成多人人身财产安全受损，请务必提高警惕，谨防上当受骗。",
+          "LocalizedString": "【海特洛市治安所】近期，以「能实现心愿的异象」为借口，邀人加入线下聚会并缴纳高额入会费等案件多发，已造成多人人身财产安全受损，请务必提高警惕，谨防上当受骗。"
         },
         "ParaContent": "",
         "IconSource": {

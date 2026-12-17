@@ -1221,6 +1221,99 @@
           "AssetPathName": "/Game/UI/UI_Icon/Appearance/1074/Fashion_1074_0/980_Fashion_1074_0.980_Fashion_1074_0",
           "SubPathString": ""
         }
+      },
+      "1078": {
+        "CoreID": "Psyche_orange",
+        "CoreLvl": 20,
+        "CoreMainAttrList": [
+          "DamageUpPsychicallyBase",
+          "CritBase",
+          "CritDamageBase",
+          "AtkUp"
+        ],
+        "RecommendAttrList": [
+          "DamageUpPsychicallyBase",
+          "CritBase",
+          "CritDamageBase",
+          "DamageUpGeneralBase",
+          "AtkUp",
+          "AtkAdd"
+        ],
+        "EquipmentList": [
+          "cell2_style1_1_Orange",
+          "cell3_style4_1_Orange",
+          "cell3_style2_1_Orange",
+          "cell4_style6_1_Orange",
+          "cell2_style1_1_Orange",
+          "cell2_style2_1_Orange",
+          "cell2_style1_1_Orange",
+          "cell2_style1_1_Orange"
+        ],
+        "EquipmentLvl": 20,
+        "EquipmentSlots": [
+          "-1,-1,-1,-1,-1,-1,-1",
+          "-1,-1,cell2_style1_1_Orange,0,cell3_style4_1_Orange,0,-1",
+          "-1,cell2_style1_1_Orange,0,0,0,0,-1",
+          "-1,cell2_style2_1_Orange,cell4_style6_1_Orange,0,-1,cell3_style2_1_Orange,-1",
+          "-1,0,0,-1,-1,0,-1",
+          "-1,cell2_style1_1_Orange,0,cell2_style1_1_Orange,0,-1,-1",
+          "-1,-1,-1,-1,-1,-1,-1"
+        ],
+        "ReferScore": 120,
+        "EquipPlanBg": {
+          "AssetPathName": "/Game/UI/UI/Cultivation/Development_Equip_Bg4.Development_Equip_Bg4",
+          "SubPathString": ""
+        },
+        "CharacterTabImg": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_0/980_Fashion_1078_0.980_Fashion_1078_0",
+          "SubPathString": ""
+        }
+      },
+      "1044": {
+        "CoreID": "Heal_orange",
+        "CoreLvl": 20,
+        "CoreMainAttrList": [
+          "HPMaxUp",
+          "HPMaxAdd",
+          "DefUp",
+          "DefAdd"
+        ],
+        "RecommendAttrList": [
+          "HPMaxUp",
+          "HPMaxAdd",
+          "DefUp",
+          "DefAdd",
+          "AtkUp",
+          "AtkAdd"
+        ],
+        "EquipmentList": [
+          "cell3_style1_1_Orange",
+          "cell3_style4_1_Orange",
+          "cell3_style5_1_Orange",
+          "cell3_style2_1_Orange",
+          "cell3_style3_1_Orange",
+          "cell2_style2_1_Orange",
+          "cell3_style2_1_Orange"
+        ],
+        "EquipmentLvl": 20,
+        "EquipmentSlots": [
+          "-1,-1,-1,-1,-1,-1,-1",
+          "-1,-1,-1,-1,-1,-1,-1",
+          "-1,0,cell3_style1_1_Orange,0,cell3_style4_1_Orange,0,-1",
+          "-1,0,cell3_style5_1_Orange,0,0,0,-1",
+          "-1,cell3_style2_1_Orange,cell3_style3_1_Orange,0,cell2_style2_1_Orange,cell3_style2_1_Orange,-1",
+          "-1,0,0,0,0,0,-1",
+          "-1,-1,-1,-1,-1,-1,-1"
+        ],
+        "ReferScore": 120,
+        "EquipPlanBg": {
+          "AssetPathName": "/Game/UI/UI/Cultivation/Development_Equip_Bg3.Development_Equip_Bg3",
+          "SubPathString": ""
+        },
+        "CharacterTabImg": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_0/980_Fashion_1044_0.980_Fashion_1044_0",
+          "SubPathString": ""
+        }
       }
     }
   }

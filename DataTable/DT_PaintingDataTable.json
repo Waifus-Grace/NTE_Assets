@@ -1,0 +1,191 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_PaintingDataTable",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/DT_PaintingDataTable",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'HTPaintingConfig'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "D0331044": {
+        "SceneType": "EHTPaintingSceneType::Date",
+        "WorldPointID": "None",
+        "UIExtensionID": "Date_painting",
+        "bWaitForTurnBeforeEntry": false,
+        "DropID": "None",
+        "Strokes": [
+          {
+            "LineIndex": 0,
+            "LayerIndex": 0,
+            "StartRadius": 0.05,
+            "PathTolerance": 0.05,
+            "EndRadius": 0.05,
+            "FirstCheckpoint": {
+              "PathProgress": 0.33,
+              "Radius": 0.05
+            },
+            "SecondCheckpoint": {
+              "PathProgress": 0.66,
+              "Radius": 0.05
+            },
+            "bHasFocusPoint": true,
+            "FocusPoint": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "FocusBlendDuration": 0.4,
+            "SuccessMontage": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            }
+          },
+          {
+            "LineIndex": 1,
+            "LayerIndex": 1,
+            "StartRadius": 0.05,
+            "PathTolerance": 0.05,
+            "EndRadius": 0.05,
+            "FirstCheckpoint": {
+              "PathProgress": 0.33,
+              "Radius": 0.05
+            },
+            "SecondCheckpoint": {
+              "PathProgress": 0.66,
+              "Radius": 0.05
+            },
+            "bHasFocusPoint": true,
+            "FocusPoint": {
+              "X": -0.0,
+              "Y": 10.764667,
+              "Z": 0.0
+            },
+            "FocusBlendDuration": 0.4,
+            "SuccessMontage": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            }
+          },
+          {
+            "LineIndex": 2,
+            "LayerIndex": 2,
+            "StartRadius": 0.05,
+            "PathTolerance": 0.05,
+            "EndRadius": 0.05,
+            "FirstCheckpoint": {
+              "PathProgress": 0.33,
+              "Radius": 0.05
+            },
+            "SecondCheckpoint": {
+              "PathProgress": 0.66,
+              "Radius": 0.05
+            },
+            "bHasFocusPoint": true,
+            "FocusPoint": {
+              "X": -0.0,
+              "Y": -11.234679,
+              "Z": 5.331037
+            },
+            "FocusBlendDuration": 0.4,
+            "SuccessMontage": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            }
+          }
+        ]
+      },
+      "D0331044_1": {
+        "SceneType": "EHTPaintingSceneType::World",
+        "WorldPointID": "D0331044_1",
+        "UIExtensionID": "Date_painting",
+        "bWaitForTurnBeforeEntry": false,
+        "DropID": "None",
+        "Strokes": [
+          {
+            "LineIndex": 0,
+            "LayerIndex": 0,
+            "StartRadius": 0.05,
+            "PathTolerance": 0.05,
+            "EndRadius": 0.05,
+            "FirstCheckpoint": {
+              "PathProgress": 0.33,
+              "Radius": 0.05
+            },
+            "SecondCheckpoint": {
+              "PathProgress": 0.66,
+              "Radius": 0.05
+            },
+            "bHasFocusPoint": true,
+            "FocusPoint": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "FocusBlendDuration": 0.4,
+            "SuccessMontage": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            }
+          },
+          {
+            "LineIndex": 1,
+            "LayerIndex": 1,
+            "StartRadius": 0.05,
+            "PathTolerance": 0.05,
+            "EndRadius": 0.05,
+            "FirstCheckpoint": {
+              "PathProgress": 0.33,
+              "Radius": 0.05
+            },
+            "SecondCheckpoint": {
+              "PathProgress": 0.66,
+              "Radius": 0.05
+            },
+            "bHasFocusPoint": true,
+            "FocusPoint": {
+              "X": -0.0,
+              "Y": 10.764667,
+              "Z": 0.0
+            },
+            "FocusBlendDuration": 0.4,
+            "SuccessMontage": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            }
+          },
+          {
+            "LineIndex": 2,
+            "LayerIndex": 2,
+            "StartRadius": 0.05,
+            "PathTolerance": 0.05,
+            "EndRadius": 0.05,
+            "FirstCheckpoint": {
+              "PathProgress": 0.33,
+              "Radius": 0.05
+            },
+            "SecondCheckpoint": {
+              "PathProgress": 0.66,
+              "Radius": 0.05
+            },
+            "bHasFocusPoint": true,
+            "FocusPoint": {
+              "X": -0.0,
+              "Y": -11.234679,
+              "Z": 5.331037
+            },
+            "FocusBlendDuration": 0.4,
+            "SuccessMontage": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            }
+          }
+        ]
+      }
+    }
+  }
+]

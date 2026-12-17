@@ -1,0 +1,65 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_TPSLoadout",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/TPS/DT_TPSLoadout",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'HTTPSLoadoutRow'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "HeistDefault": {
+        "UnarmedWeaponClass": {
+          "ObjectName": "BlueprintGeneratedClass'BP_HeistUnarmed_C'",
+          "ObjectPath": "/Game/Blueprints/GameFeatures/Heist/Weapons/BP_HeistUnarmed.0"
+        },
+        "Weapons": [
+          {
+            "WeaponID": "Rifle",
+            "MagazineAmmo": 30
+          }
+        ],
+        "Items": [
+          {
+            "ItemType": "Grenade",
+            "Count": 1
+          }
+        ],
+        "Ammo": [
+          {
+            "AmmoType": "RifleAmmo",
+            "Count": 50
+          }
+        ]
+      },
+      "TPSInventoryTest": {
+        "UnarmedWeaponClass": {
+          "ObjectName": "BlueprintGeneratedClass'BP_HeistUnarmed_C'",
+          "ObjectPath": "/Game/Blueprints/GameFeatures/Heist/Weapons/BP_HeistUnarmed.0"
+        },
+        "Weapons": [
+          {
+            "WeaponID": "Rifle",
+            "MagazineAmmo": 30
+          }
+        ],
+        "Items": [
+          {
+            "ItemType": "Grenade",
+            "Count": 1
+          }
+        ],
+        "Ammo": [
+          {
+            "AmmoType": "RifleAmmo",
+            "Count": 50
+          }
+        ]
+      }
+    }
+  }
+]

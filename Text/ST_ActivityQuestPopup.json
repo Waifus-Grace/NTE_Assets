@@ -1,0 +1,25 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_ActivityQuestPopup",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Text/ST_ActivityQuestPopup",
+    "StringTable": {
+      "TableNamespace": "ST_ActivityQuestPopup",
+      "KeysToEntries": {
+        "Header": "活动任务",
+        "PreviousPage": "上一页",
+        "NextPage": "下一页",
+        "AcceptQuest": "接受任务",
+        "JumpToQuest": "跳转",
+        "Close": "关闭",
+        "PageSeparator": "/",
+        "Gang20TestTitle": "黑帮都市主线",
+        "Gang20TestDesc": "翳约你今晚八点会面。",
+        "KubaTestDesc": "前往库霸快送站。"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

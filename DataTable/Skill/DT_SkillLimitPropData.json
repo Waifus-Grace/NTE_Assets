@@ -533,6 +533,18 @@
           "TagName": "State.Property.IgnoreInvisible"
         },
         "LimitPropertyType": "ECharacterLimitProptiesType::IgnoreInvisible"
+      },
+      "NewRow_46": {
+        "LimitTag": {
+          "TagName": "State.Property.CantAIMove"
+        },
+        "LimitPropertyType": "ECharacterLimitProptiesType::CantAIMove"
+      },
+      "TPSInfiniteReserveAmmo": {
+        "LimitTag": {
+          "TagName": "State.Property.TPSInfiniteReserveAmmo"
+        },
+        "LimitPropertyType": "ECharacterLimitProptiesType::TPSInfiniteReserveAmmo"
       }
     }
   }

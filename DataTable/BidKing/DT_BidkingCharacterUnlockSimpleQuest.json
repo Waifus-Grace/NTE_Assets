@@ -12,13 +12,13 @@
       }
     },
     "Rows": {
-      "S1_Yeermu": {
-        "QuestId": "S1_Yeermu",
+      "S1_Yeermu01": {
+        "QuestId": "S1_Yeermu01",
         "QuestName": {
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "BidKingSimpleQuest_Yeermu_Unlock",
           "SourceString": "累计参加15场竞拍",
-          "LocalizedString": "Join 15 Auctions"
+          "LocalizedString": "累计参加15场竞拍"
         },
         "SimpleQuestType": "ESimpleQuestType::BidKingCharacterUnlock",
         "QuestRefreshType": "ESimpleQuestRefresh::None",
@@ -94,7 +94,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "BidKingSimpleQuest_SC_01",
           "SourceString": "成功拍下1件藏品",
-          "LocalizedString": "Win 1 Collectible at Auction"
+          "LocalizedString": "成功拍下1件藏品"
         },
         "SimpleQuestType": "ESimpleQuestType::BidKingCharacterUnlock",
         "QuestRefreshType": "ESimpleQuestRefresh::None",
@@ -169,7 +169,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "BidKingSimpleQuest_S1_Heiyu",
           "SourceString": "成功拍下10件红色藏品",
-          "LocalizedString": "Win 10 bids on Red Collectibles."
+          "LocalizedString": "成功拍下10件红色藏品"
         },
         "SimpleQuestType": "ESimpleQuestType::BidKingCharacterUnlock",
         "QuestRefreshType": "ESimpleQuestRefresh::None",
@@ -244,7 +244,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "BidKingSimpleQuest_BN_02",
           "SourceString": "单次盈利超过100000金贝铢",
-          "LocalizedString": "Earn over 100,000 Gold Shells in a single round"
+          "LocalizedString": "单次盈利超过100000金贝铢"
         },
         "SimpleQuestType": "ESimpleQuestType::BidKingCharacterUnlock",
         "QuestRefreshType": "ESimpleQuestRefresh::None",
@@ -318,7 +318,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "BidKingSimpleQuest_BN_04",
           "SourceString": "累计盈利500000金贝铢",
-          "LocalizedString": "Earn a total of 500,000 Gold Shells"
+          "LocalizedString": "累计盈利500000金贝铢"
         },
         "SimpleQuestType": "ESimpleQuestType::BidKingCharacterUnlock",
         "QuestRefreshType": "ESimpleQuestRefresh::None",
@@ -340,6 +340,83 @@
         },
         "Comment": {
           "CultureInvariantString": "累计参与XX场竞拍"
+        },
+        "ExtensionData": {
+          "QuestType": "EBidKingQuestType::CharacterUnlock"
+        },
+        "bPopAwardsWindow": false,
+        "bTimeLimitQuest": false,
+        "QuestStartTime": {
+          "MainlandTime": {
+            "Year": 1,
+            "Month": 1,
+            "Day": 1,
+            "Hour": 0,
+            "minute": 0,
+            "Second": 0
+          },
+          "OverseaTime": {
+            "Year": 1,
+            "Month": 1,
+            "Day": 1,
+            "Hour": 0,
+            "minute": 0,
+            "Second": 0
+          },
+          "OverseaUseUTCTime": true
+        },
+        "QuestEndTime": {
+          "MainlandTime": {
+            "Year": 1,
+            "Month": 1,
+            "Day": 1,
+            "Hour": 0,
+            "minute": 0,
+            "Second": 0
+          },
+          "OverseaTime": {
+            "Year": 1,
+            "Month": 1,
+            "Day": 1,
+            "Hour": 0,
+            "minute": 0,
+            "Second": 0
+          },
+          "OverseaUseUTCTime": true
+        },
+        "ConditionArray": []
+      },
+      "S1_Huili": {
+        "QuestId": "S1_Huili",
+        "QuestName": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "BidKingSimpleQuest_Huili_Unlock",
+          "SourceString": "累计使用20次仪器",
+          "LocalizedString": "累计使用20次仪器"
+        },
+        "SimpleQuestType": "ESimpleQuestType::BidKingCharacterUnlock",
+        "QuestRefreshType": "ESimpleQuestRefresh::None",
+        "ObjectiveInfo": {
+          "ItemID": "None",
+          "ObjectiveType": "ESimpleQuestObjType::BidKingUseItemCount",
+          "Amount": 20
+        },
+        "QuestAwardData": {
+          "AwardGroupID": "None",
+          "SimpleAwards": [],
+          "bShowAwardWindow": false
+        },
+        "bAutoCommit": false,
+        "JumpPath": "None",
+        "QuestIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "Comment": {
+          "Namespace": "",
+          "Key": "6D5D9ABF40E849F7C129D5B5AB347596",
+          "SourceString": "累计使用XX次仪器",
+          "LocalizedString": "累计使用XX次仪器"
         },
         "ExtensionData": {
           "QuestType": "EBidKingQuestType::CharacterUnlock"

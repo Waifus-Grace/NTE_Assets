@@ -19,7 +19,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "Vehicle018_Skin001",
           "SourceString": "原版",
-          "LocalizedString": "Original"
+          "LocalizedString": "原版"
         },
         "Description": {
           "CultureInvariantString": null
@@ -33,11 +33,81 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_018/BP_Vehicle_018_Module.BP_Vehicle_018_Module_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_018/BP_Vehicle_018_Module.BP_Vehicle_018_Module_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_018_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_018/Material/MI_Vehicle_018_01.MI_Vehicle_018_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_018_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_018/Material/MI_Vehicle_018_02.MI_Vehicle_018_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_018_glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst.MI_CarLensFlare_inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_018_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_018/Material/MI_Vehicle_018_02.MI_Vehicle_018_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_018_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_018/Material/MI_Vehicle_018_02.MI_Vehicle_018_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_018_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_018/Material/MI_Vehicle_018_02.MI_Vehicle_018_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_018_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_018/Material/MI_Vehicle_018_02.MI_Vehicle_018_02",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle018_Skin002": {
         "SkinID": "Vehicle018_Skin002",
@@ -46,7 +116,7 @@
           "TableId": "/Game/Text/ST_UI_C.ST_UI_C",
           "Key": "SF_0014_name_2",
           "SourceString": "午夜幽灵",
-          "LocalizedString": "Midnight Ghost"
+          "LocalizedString": "午夜幽灵"
         },
         "Description": {
           "CultureInvariantString": null
@@ -60,10 +130,6 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_018/BP_Vehicle_018_Module.BP_Vehicle_018_Module_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_018/BP_Vehicle_018_Ghost_Hight.BP_Vehicle_018_Ghost_Hight_C",
-          "SubPathString": ""
-        },
         "FeatureActiveData": {
           "FeatureId": "None",
           "Requires": [
@@ -74,12 +140,86 @@
                 "TableId": "/Game/Text/ST_Ui.ST_Ui",
                 "Key": "Vehicle_069",
                 "SourceString": "异象家具：仿制幽灵车升到6级解锁。",
-                "LocalizedString": "Anomaly Furniture: Requires Lvl 6 Replica Ghost Car."
+                "LocalizedString": "异象家具：仿制幽灵车升到6级解锁。"
               },
               "ID": "SF_0014"
             }
           ]
-        }
+        },
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_018_01",
+            "Material": {
+              "AssetPathName": "/Game/FX/Mat/Scene/Model/M_Water007_Model_Inst60.M_Water007_Model_Inst60",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_018_02",
+            "Material": {
+              "AssetPathName": "/Game/FX/Mat/Scene/Model/M_Water007_Model_Inst60.M_Water007_Model_Inst60",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_018_glass",
+            "Material": {
+              "AssetPathName": "/Game/FX/Mat/Smoke/M_Smoke_001_Inst01f2.M_Smoke_001_Inst01f2",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/FX/Mat/Scene/Model/M_Water007_Model_Inst60.M_Water007_Model_Inst60",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst.MI_CarLensFlare_inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_018_02",
+            "Material": {
+              "AssetPathName": "/Game/FX/Mat/Scene/Model/M_Water007_Model_Inst60.M_Water007_Model_Inst60",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_018_02",
+            "Material": {
+              "AssetPathName": "/Game/FX/Mat/Scene/Model/M_Water007_Model_Inst60.M_Water007_Model_Inst60",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_018_02",
+            "Material": {
+              "AssetPathName": "/Game/FX/Mat/Scene/Model/M_Water007_Model_Inst60.M_Water007_Model_Inst60",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_018_02",
+            "Material": {
+              "AssetPathName": "/Game/FX/Mat/Scene/Model/M_Water007_Model_Inst60.M_Water007_Model_Inst60",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle015_Skin001": {
         "SkinID": "Vehicle015_Skin001",
@@ -88,7 +228,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "Vehicle018_Skin001",
           "SourceString": "原版",
-          "LocalizedString": "Original"
+          "LocalizedString": "原版"
         },
         "Description": {
           "CultureInvariantString": null
@@ -102,11 +242,57 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_015/BP_Vehicle_015_Hight.BP_Vehicle_015_Hight_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_015/BP_Vehicle_015_Hight.BP_Vehicle_015_Hight_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_015_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_015/Materials/MI_Vehicle_015_01.MI_Vehicle_015_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_015_02",
+            "Material": {
+              "AssetPathName": "/Game/Environment/Props/WaterGunCleaner/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_Vehicle015_inst.MI_CarLensFlare_Vehicle015_inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_015_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_015/Materials/MI_Vehicle_015_01.MI_Vehicle_015_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_015_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_015/Materials/MI_Vehicle_015_01.MI_Vehicle_015_01",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle015_Skin002": {
         "SkinID": "Vehicle015_Skin002",
@@ -115,7 +301,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V015_Decal_01_name",
           "SourceString": "城市行迹",
-          "LocalizedString": "City Trails"
+          "LocalizedString": "城市行迹"
         },
         "Description": {
           "CultureInvariantString": null
@@ -129,11 +315,57 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_015/BP_Vehicle_015_Hight.BP_Vehicle_015_Hight_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_015/BP_Vehicle_015A_Hight.BP_Vehicle_015A_Hight_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_015_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_015/Materials/MI_Vehicle_015_01_a.MI_Vehicle_015_01_a",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_015_02",
+            "Material": {
+              "AssetPathName": "/Game/Environment/Props/WaterGunCleaner/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_Vehicle015_inst.MI_CarLensFlare_Vehicle015_inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_015_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_015/Materials/MI_Vehicle_015_01.MI_Vehicle_015_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_015_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_015/Materials/MI_Vehicle_015_01.MI_Vehicle_015_01",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle016_Skin001": {
         "SkinID": "Vehicle016_Skin001",
@@ -142,7 +374,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "Vehicle018_Skin001",
           "SourceString": "原版",
-          "LocalizedString": "Original"
+          "LocalizedString": "原版"
         },
         "Description": {
           "CultureInvariantString": null
@@ -156,11 +388,113 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_016/BP_Vehicle_016_Module.BP_Vehicle_016_Module_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_016/BP_Vehicle_016_Module.BP_Vehicle_016_Module_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_016_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_01.MI_Vehicle_016_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_016_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_02.MI_Vehicle_016_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_016_glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst_01.MI_CarLensFlare_inst_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_016_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_02.MI_Vehicle_016_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_016_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_02.MI_Vehicle_016_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_016_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_02.MI_Vehicle_016_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_016_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_02.MI_Vehicle_016_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle016_Skin002": {
         "SkinID": "Vehicle016_Skin002",
@@ -169,7 +503,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V016_Decal_002_name",
           "SourceString": "金风迎客来-涂装",
-          "LocalizedString": "Golden Breeze - Livery"
+          "LocalizedString": "金风迎客来-涂装"
         },
         "Description": {
           "CultureInvariantString": null
@@ -183,11 +517,113 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_016/BP_Vehicle_016_Module.BP_Vehicle_016_Module_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_016/BP_Vehicle_016_Module_Jin_001.BP_Vehicle_016_Module_Jin_001_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_016_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_Decal_01.MI_Vehicle_016_Decal_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_016_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_02.MI_Vehicle_016_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_016_glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst_01.MI_CarLensFlare_inst_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_016_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_02.MI_Vehicle_016_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_016_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_02.MI_Vehicle_016_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_016_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_02.MI_Vehicle_016_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_016_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_016/Material/MI_Vehicle_016_02.MI_Vehicle_016_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle024_Skin001": {
         "SkinID": "Vehicle024_Skin001",
@@ -196,13 +632,13 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "Vehicle018_Skin001",
           "SourceString": "原版",
-          "LocalizedString": "Original"
+          "LocalizedString": "原版"
         },
         "Description": {
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "Vehicle018_Skin001",
           "SourceString": "原版",
-          "LocalizedString": "Original"
+          "LocalizedString": "原版"
         },
         "bDefault": true,
         "PreviewIcon": {
@@ -213,11 +649,81 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_024/BP_Vehicle_024_Hight.BP_Vehicle_024_Hight_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_024/BP_Vehicle_024_Hight.BP_Vehicle_024_Hight_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_024_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_024/Materials/MI_Vehicle_024_01.MI_Vehicle_024_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_024_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_024/Materials/MI_Vehicle_024_02.MI_Vehicle_024_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_part_4K_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_glass_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst_024.MI_CarLensFlare_inst_024",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_024_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_024/Materials/MI_Vehicle_024_02.MI_Vehicle_024_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_part_4K_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_024_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_024/Materials/MI_Vehicle_024_02.MI_Vehicle_024_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_part_4K_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle024_Skin002": {
         "SkinID": "Vehicle024_Skin002",
@@ -226,13 +732,13 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V024_Decal_002_name",
           "SourceString": "「焚天上乘」-涂装",
-          "LocalizedString": "Heaven's Inferno Supreme - Livery"
+          "LocalizedString": "「焚天上乘」-涂装"
         },
         "Description": {
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V024_Decal_002_desc",
           "SourceString": "「迦楼罗」成员自主设计的涂装。火焰燎燃，烧尽世间一切罪恶与不公。",
-          "LocalizedString": "A livery designed by Garuda members, with blazing flames that purge the world of evil and injustice."
+          "LocalizedString": "「迦楼罗」成员自主设计的涂装。火焰燎燃，烧尽世间一切罪恶与不公。"
         },
         "bDefault": false,
         "PreviewIcon": {
@@ -243,11 +749,81 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_024/BP_Vehicle_024_Hight.BP_Vehicle_024_Hight_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_024/BP_Vehicle_024_Skin1.BP_Vehicle_024_Skin1_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_024_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_024/Materials/MI_Vehicle_024_Decal_02.MI_Vehicle_024_Decal_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_024_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_024/Materials/MI_Vehicle_024_02.MI_Vehicle_024_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_part_4K_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_glass_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst_024.MI_CarLensFlare_inst_024",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_024_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_024/Materials/MI_Vehicle_024_02.MI_Vehicle_024_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_part_4K_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_024_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_024/Materials/MI_Vehicle_024_02.MI_Vehicle_024_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_part_4K_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle010_Skin001": {
         "SkinID": "Vehicle010_Skin001",
@@ -256,13 +832,13 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "Vehicle018_Skin001",
           "SourceString": "原版",
-          "LocalizedString": "Original"
+          "LocalizedString": "原版"
         },
         "Description": {
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "Vehicle018_Skin001",
           "SourceString": "原版",
-          "LocalizedString": "Original"
+          "LocalizedString": "原版"
         },
         "bDefault": true,
         "PreviewIcon": {
@@ -273,11 +849,81 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_010/BP_Vehicle_010_Hight.BP_Vehicle_010_Hight_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_010/BP_Vehicle_010_Hight.BP_Vehicle_010_Hight_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_010_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_01.MI_Vehicle_010_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_010_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_02.MI_Vehicle_010_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_010_03",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_Vehicle015_inst.MI_CarLensFlare_Vehicle015_inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_010_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_01.MI_Vehicle_010_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_010_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_02.MI_Vehicle_010_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_010_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_01.MI_Vehicle_010_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_010_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_02.MI_Vehicle_010_02",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle010_Skin002": {
         "SkinID": "Vehicle010_Skin002",
@@ -286,13 +932,13 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V010_Decal_002_name",
           "SourceString": "猎犬奔袭-涂装",
-          "LocalizedString": "Hound Blitz - Livery"
+          "LocalizedString": "猎犬奔袭-涂装"
         },
         "Description": {
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V010_Decal_002_desc",
           "SourceString": "「我之前还一直在担心，这玩意会不会把我的脸印上去……因为之前在大街上看到过别人的款式。幸好没有，这下我自己也能用上啦！这配色真帅啊！」",
-          "LocalizedString": "\"I was actually kinda worried this thing would print my face on it… I’ve seen other people’s versions out on the street before. Thank god it doesn’t! Now I can finally use it myself! This colorway looks awesome!\""
+          "LocalizedString": "「我之前还一直在担心，这玩意会不会把我的脸印上去……因为之前在大街上看到过别人的款式。幸好没有，这下我自己也能用上啦！这配色真帅啊！」"
         },
         "bDefault": false,
         "PreviewIcon": {
@@ -303,11 +949,81 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_010/BP_Vehicle_010_Hight.BP_Vehicle_010_Hight_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_010/BP_Vehicle_010_Skin_01.BP_Vehicle_010_Skin_01_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_010_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_01_Decal_01.MI_Vehicle_010_01_Decal_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_010_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_02_Decal_01.MI_Vehicle_010_02_Decal_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_010_03",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_Vehicle015_inst.MI_CarLensFlare_Vehicle015_inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_010_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_01_Decal_01.MI_Vehicle_010_01_Decal_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_010_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_02_Decal_01.MI_Vehicle_010_02_Decal_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_010_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_01_Decal_01.MI_Vehicle_010_01_Decal_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_010_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_010/Materials/MI_Vehicle_010_02_Decal_01.MI_Vehicle_010_02_Decal_01",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle026_Skin001": {
         "SkinID": "Vehicle026_Skin001",
@@ -327,11 +1043,121 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_026/BP_Vehicle_026_Module.BP_Vehicle_026_Module_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_026/BP_Vehicle_026_Module.BP_Vehicle_026_Module_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_Panel_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MM_Vehicle026_Billboard_Inst.MM_Vehicle026_Billboard_Inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst_01.MI_CarLensFlare_inst_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_02.MI_Vehicle_026_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle026_Skin002": {
         "SkinID": "Vehicle026_Skin002",
@@ -351,11 +1177,121 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_026/BP_Vehicle_026_Module.BP_Vehicle_026_Module_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_026/BP_Vehicle_026_Module_Skin002.BP_Vehicle_026_Module_Skin002_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_Decal_01.MI_Vehicle_026_Decal_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_Panel_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MM_Vehicle026_Billboard_Inst.MM_Vehicle026_Billboard_Inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst_01.MI_CarLensFlare_inst_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_02.MI_Vehicle_026_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle026_Skin003": {
         "SkinID": "Vehicle026_Skin003",
@@ -375,11 +1311,121 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_026/BP_Vehicle_026_Module.BP_Vehicle_026_Module_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_026/BP_Vehicle_026_Module_Decal_02.BP_Vehicle_026_Module_Decal_02_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_Decal_02.MI_Vehicle_026_Decal_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_Panel_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MM_Vehicle026_Billboard_Inst.MM_Vehicle026_Billboard_Inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst_01.MI_CarLensFlare_inst_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_026_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_02.MI_Vehicle_026_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RL",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_026_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_026/Materials/MI_Vehicle_026_01.MI_Vehicle_026_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_park_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01_WPO.MI_Vehicle_part_4K_01_WPO",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle043_Skin001": {
         "SkinID": "Vehicle043_Skin001",
@@ -388,7 +1434,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "Vehicle018_Skin001",
           "SourceString": "原版",
-          "LocalizedString": "Original"
+          "LocalizedString": "原版"
         },
         "Description": {
           "CultureInvariantString": null
@@ -402,11 +1448,49 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_043/BP_Vehicle_043.BP_Vehicle_043_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_043/BP_Vehicle_043.BP_Vehicle_043_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_043_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_043/Materials/MI_Vehicle_043_01.MI_Vehicle_043_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_043_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_043/Materials/MI_Vehicle_043_02.MI_Vehicle_043_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_043_03",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_Glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst_01.MI_CarLensFlare_inst_01",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle043_Skin002": {
         "SkinID": "Vehicle043_Skin002",
@@ -415,7 +1499,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V043_skin_02_desc",
           "SourceString": "白沙幻境-涂装",
-          "LocalizedString": "Sandy Mirage - Livery"
+          "LocalizedString": "白沙幻境-涂装"
         },
         "Description": {
           "CultureInvariantString": null
@@ -429,11 +1513,49 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_043/BP_Vehicle_043.BP_Vehicle_043_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_043/BP_Vehicle_043_Skin02.BP_Vehicle_043_Skin02_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_043_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_043/Materials/MI_Vehicle_043_skin1.MI_Vehicle_043_skin1",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_043_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_043/Materials/MI_Vehicle_043_02_BandW.MI_Vehicle_043_02_BandW",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_043_03",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_Glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Light_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst_01.MI_CarLensFlare_inst_01",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle013_Skin001": {
         "SkinID": "Vehicle013_Skin001",
@@ -442,7 +1564,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "Vehicle018_Skin001",
           "SourceString": "原版",
-          "LocalizedString": "Original"
+          "LocalizedString": "原版"
         },
         "Description": {
           "CultureInvariantString": null
@@ -456,11 +1578,57 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_013/BP_Vehicle_013_Hight.BP_Vehicle_013_Hight_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_013/BP_Vehicle_013_Hight.BP_Vehicle_013_Hight_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_013_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_c_01.MI_Vehicle_013_c_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_c_02.MI_Vehicle_013_c_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_Glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_Light",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_Vehicle015_inst.MI_CarLensFlare_Vehicle015_inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_c_02.MI_Vehicle_013_c_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_c_02.MI_Vehicle_013_c_02",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle013_Skin002": {
         "SkinID": "Vehicle013_Skin002",
@@ -469,7 +1637,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V013_skin_02_name",
           "SourceString": "高速运转的灵可",
-          "LocalizedString": "Turbo Linko"
+          "LocalizedString": "高速运转的灵可"
         },
         "Description": {
           "CultureInvariantString": null
@@ -483,11 +1651,57 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_013/BP_Vehicle_013_Skin_02.BP_Vehicle_013_Skin_02_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_013/BP_Vehicle_013_Skin_02.BP_Vehicle_013_Skin_02_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_013_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_e_01.MI_Vehicle_013_e_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_e_02.MI_Vehicle_013_e_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_Glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_Light",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_Vehicle015_inst.MI_CarLensFlare_Vehicle015_inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_c_02.MI_Vehicle_013_c_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_c_02.MI_Vehicle_013_c_02",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle013_Skin003": {
         "SkinID": "Vehicle013_Skin003",
@@ -496,7 +1710,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V013_skin_03_name",
           "SourceString": "夜色飞羽-涂装",
-          "LocalizedString": "Nightplume - Livery"
+          "LocalizedString": "夜色飞羽-涂装"
         },
         "Description": {
           "CultureInvariantString": null
@@ -510,11 +1724,57 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_013/BP_Vehicle_013_Skin_03.BP_Vehicle_013_Skin_03_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_013/BP_Vehicle_013_Skin_03.BP_Vehicle_013_Skin_03_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_013_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_f_01.MI_Vehicle_013_f_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_f_02.MI_Vehicle_013_f_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_Glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_Light",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_Vehicle015_inst.MI_CarLensFlare_Vehicle015_inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_c_02.MI_Vehicle_013_c_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_c_02.MI_Vehicle_013_c_02",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle013_Skin004": {
         "SkinID": "Vehicle013_Skin004",
@@ -523,7 +1783,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V013_skin_04_name",
           "SourceString": "音速流星-涂装",
-          "LocalizedString": "Starbeat Rush - Livery"
+          "LocalizedString": "音速流星-涂装"
         },
         "Description": {
           "CultureInvariantString": null
@@ -537,11 +1797,57 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_013/BP_Vehicle_013_Skin_04.BP_Vehicle_013_Skin_04_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_013/BP_Vehicle_013_Skin_04.BP_Vehicle_013_Skin_04_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_013_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_g_01.MI_Vehicle_013_g_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_g_02.MI_Vehicle_013_g_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_Glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_Light",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_Vehicle015_inst.MI_CarLensFlare_Vehicle015_inst",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_F",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_c_02.MI_Vehicle_013_c_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_R",
+            "MaterialSlotName": "MI_Vehicle_013_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_013/Materials/MI_Vehicle_013_c_02.MI_Vehicle_013_c_02",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle045_Skin001": {
         "SkinID": "Vehicle045_Skin001",
@@ -550,7 +1856,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "Vehicle018_Skin001",
           "SourceString": "原版",
-          "LocalizedString": "Original"
+          "LocalizedString": "原版"
         },
         "Description": {
           "CultureInvariantString": null
@@ -564,65 +1870,537 @@
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_045/BP_Vehicle_045_Hight.BP_Vehicle_045_Hight_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_045/BP_Vehicle_045_Hight.BP_Vehicle_045_Hight_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_045_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_045/Materials/MI_Vehicle_045_01.MI_Vehicle_045_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_045_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_045/Materials/MI_Vehicle_045_02.MI_Vehicle_045_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_045_glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_CarLensFlare_inst_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst.MI_CarLensFlare_inst",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle045_Skin002": {
         "SkinID": "Vehicle045_Skin002",
         "VehicleID": "Vehicle045",
         "Name": {
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
-          "Key": "Vehicle045_Original_desc",
-          "SourceString": "「坦途」的原厂形态",
-          "LocalizedString": "The Iron Ogre in its stock condition."
+          "Key": "V045_Skin_01_name",
+          "SourceString": "积木装甲-涂装",
+          "LocalizedString": "积木装甲-涂装"
         },
         "Description": {
-          "CultureInvariantString": null
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V045_Skin_01_desc",
+          "SourceString": "坐上小时候的玩具车吧！——仅对外观作出调整，并不影响其材质与性能，敬请放心。",
+          "LocalizedString": "坐上小时候的玩具车吧！——仅对外观作出调整，并不影响其材质与性能，敬请放心。"
         },
         "bDefault": false,
         "PreviewIcon": {
-          "AssetPathName": "/Game/UI/UI_Icon/Item/YH_UI_car_ICON30.YH_UI_car_ICON30",
+          "AssetPathName": "/Game/UI/UI/Vehicle/icon/YH_UI_car_icon_V005_Decal_002.YH_UI_car_icon_V005_Decal_002",
           "SubPathString": ""
         },
         "InVehicleBase": {
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_045/BP_Vehicle_045_Hight.BP_Vehicle_045_Hight_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_045/BP_Vehicle_045_Hight_Skin_01.BP_Vehicle_045_Hight_Skin_01_C",
-          "SubPathString": ""
-        },
-        "FeatureActiveData": null
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_045_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_045/Materials/MI_Vehicle_045_01_Skin01.MI_Vehicle_045_01_Skin01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_045_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_045/Materials/MI_Vehicle_045_02_a.MI_Vehicle_045_02_a",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_045/Materials/MI_Vehicle_045_chair.MI_Vehicle_045_chair",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_045_glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_CarLensFlare_inst_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst.MI_CarLensFlare_inst",
+              "SubPathString": ""
+            }
+          }
+        ]
       },
       "Vehicle045_Skin003": {
         "SkinID": "Vehicle045_Skin003",
         "VehicleID": "Vehicle045",
         "Name": {
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
-          "Key": "Vehicle045_Original_desc",
-          "SourceString": "「坦途」的原厂形态",
-          "LocalizedString": "The Iron Ogre in its stock condition."
+          "Key": "V045_Skin_02_name",
+          "SourceString": "小心涂鸦-涂装",
+          "LocalizedString": "小心涂鸦-涂装"
         },
         "Description": {
-          "CultureInvariantString": null
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V045_Skin_02_desc",
+          "SourceString": "「开着这个出门，不会被当成涂鸦怪吧？」",
+          "LocalizedString": "「开着这个出门，不会被当成涂鸦怪吧？」"
         },
         "bDefault": false,
         "PreviewIcon": {
-          "AssetPathName": "/Game/UI/UI_Icon/Item/YH_UI_car_ICON30.YH_UI_car_ICON30",
+          "AssetPathName": "/Game/UI/UI/Vehicle/icon/YH_UI_car_icon_V005_Decal_001.YH_UI_car_icon_V005_Decal_001",
           "SubPathString": ""
         },
         "InVehicleBase": {
           "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_045/BP_Vehicle_045_Hight.BP_Vehicle_045_Hight_C",
           "SubPathString": ""
         },
-        "InVehicleSkin": {
-          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_045/BP_Vehicle_045_Hight_Skin_02.BP_Vehicle_045_Hight_Skin_02_C",
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_045_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_045/Materials/MI_Vehicle_045_01_Skin02.MI_Vehicle_045_01_Skin02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_045_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_045/Materials/MI_Vehicle_045_02.MI_Vehicle_045_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_045_glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_02.MI_Vehicle_glass_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_CarLensFlare_inst_01",
+            "Material": {
+              "AssetPathName": "/Game/CoreMaterials/World/LensFlare/CarLensFlare/MI_CarLensFlare_inst.MI_CarLensFlare_inst",
+              "SubPathString": ""
+            }
+          }
+        ]
+      },
+      "Vehicle031a_Skin001": {
+        "SkinID": "Vehicle031a_Skin001",
+        "VehicleID": "Vehicle031a_Kuba",
+        "Name": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "Vehicle_Default_Original",
+          "SourceString": "原厂",
+          "LocalizedString": "原厂"
+        },
+        "Description": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V031a_Kuba_Original_desc",
+          "SourceString": "Ori-LV03的原厂状态。",
+          "LocalizedString": "Ori-LV03的原厂状态。"
+        },
+        "bDefault": true,
+        "PreviewIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Item/YH_UI_CarCard33.YH_UI_CarCard33",
           "SubPathString": ""
         },
-        "FeatureActiveData": null
+        "InVehicleBase": {
+          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_031/BP_Vehicle_031A_Kuba.BP_Vehicle_031A_Kuba_C",
+          "SubPathString": ""
+        },
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_031_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031_a/Materials/MI_Vehicle_031_01_white.MI_Vehicle_031_01_white",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_031_Glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_03.MI_Vehicle_glass_03",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_031_03",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_03.MI_Vehicle_031_03",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_031_a",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031_a/Materials/MI_Vehicle_031_a.MI_Vehicle_031_a",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR1",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL2",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL3",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL4",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR2",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR3",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          }
+        ]
+      },
+      "Vehicle031a_Skin002": {
+        "SkinID": "Vehicle031a_Skin002",
+        "VehicleID": "Vehicle031a_Kuba",
+        "Name": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V031a_Skin_02_name",
+          "SourceString": "世界第一❤绘莉殿下-涂装",
+          "LocalizedString": "世界第一❤绘莉殿下-涂装"
+        },
+        "Description": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V031a_Skin_02_desc",
+          "SourceString": "目标是，将绘莉殿下天使般的身影带到世界上每一个角落！",
+          "LocalizedString": "目标是，将绘莉殿下天使般的身影带到世界上每一个角落！"
+        },
+        "bDefault": false,
+        "PreviewIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Item/YH_UI_CarCard33.YH_UI_CarCard33",
+          "SubPathString": ""
+        },
+        "InVehicleBase": {
+          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_031/BP_Vehicle_031A_Kuba.BP_Vehicle_031A_Kuba_C",
+          "SubPathString": ""
+        },
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_031_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031_a/Materials/Ellie/MI_Vehicle_031_01_Ellie.MI_Vehicle_031_01_Ellie",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031_a/Materials/Ellie/MI_Vehicle_031_02_Ellie.MI_Vehicle_031_02_Ellie",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_031_Glass",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_glass_03.MI_Vehicle_glass_03",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_part_4K_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Materials/MI_Vehicle_part_4K_01.MI_Vehicle_part_4K_01",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_031_03",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_03.MI_Vehicle_031_03",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_031_a",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031_a/Materials/Ellie/MI_Vehicle_031_a_Ellie.MI_Vehicle_031_a_Ellie",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR1",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL2",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL3",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FL4",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_RR2",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          },
+          {
+            "ComponentName": "Wheel_FR3",
+            "MaterialSlotName": "MI_Vehicle_031_02",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_031/Materials/MI_Vehicle_031_02.MI_Vehicle_031_02",
+              "SubPathString": ""
+            }
+          }
+        ]
+      },
+      "Vehicle054_Skin001": {
+        "SkinID": "Vehicle054_Skin001",
+        "VehicleID": "Vehicle054",
+        "Name": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "Vehicle_Default_Original",
+          "SourceString": "原厂",
+          "LocalizedString": "原厂"
+        },
+        "Description": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V054_Original_desc",
+          "SourceString": "OFFLINE的默认状态。",
+          "LocalizedString": "OFFLINE的默认状态。"
+        },
+        "bDefault": true,
+        "PreviewIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Item/YH_UI_car_ICON38.YH_UI_car_ICON38",
+          "SubPathString": ""
+        },
+        "InVehicleBase": {
+          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_054/BP_Vehicle_054.BP_Vehicle_054_C",
+          "SubPathString": ""
+        },
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_054_01",
+            "Material": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            }
+          }
+        ]
+      },
+      "Vehicle054_Skin002": {
+        "SkinID": "Vehicle054_Skin002",
+        "VehicleID": "Vehicle054",
+        "Name": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V054_Skin_02_name",
+          "SourceString": "出游集合令",
+          "LocalizedString": "出游集合令"
+        },
+        "Description": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V054_Skin_02_desc",
+          "SourceString": "以郊游为主题设计的特别涂装。\n「变身小小旅行家，下一站是好风景！」",
+          "LocalizedString": "以郊游为主题设计的特别涂装。\n「变身小小旅行家，下一站是好风景！」"
+        },
+        "bDefault": false,
+        "PreviewIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Item/ItemIcon_V054_Decal_001.ItemIcon_V054_Decal_001",
+          "SubPathString": ""
+        },
+        "InVehicleBase": {
+          "AssetPathName": "/Game/Blueprints/Vehicle/Vehicle_054/BP_Vehicle_054.BP_Vehicle_054_C",
+          "SubPathString": ""
+        },
+        "FeatureActiveData": null,
+        "MaterialOverrides": [
+          {
+            "ComponentName": "VehicleMesh",
+            "MaterialSlotName": "MI_Vehicle_054_01",
+            "Material": {
+              "AssetPathName": "/Game/Characters/Vehicle/Vehicle_054/Materials/MI_Vehicle_054_Decal_01.MI_Vehicle_054_Decal_01",
+              "SubPathString": ""
+            }
+          }
+        ]
       }
     }
   }

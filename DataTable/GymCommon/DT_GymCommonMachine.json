@@ -1,0 +1,567 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_GymCommonMachine",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/GymCommon/DT_GymCommonMachine",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'GymCommonMachineConfig'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "GymSquat": {
+        "Description": {
+          "Namespace": "",
+          "Key": "F154699B4D5EA3726CC1EC8DE243852F",
+          "SourceString": "深蹲",
+          "LocalizedString": "深蹲"
+        },
+        "TrackShape": "EGymCommonTrackShape::Vertical",
+        "AttemptCount": 10,
+        "cycleDuration": 2.5,
+        "DifficultyUpdateTiming": "EGymCommonDifficultyUpdateTiming::OnNextGroup",
+        "JudgeZoneWidth": 0.12,
+        "ForwardBufferLength": 0.1,
+        "BackwardBufferLength": 0.1,
+        "BufferMaxLength": 0.4,
+        "MinRangeLength": 0.05,
+        "AnimRatePerCombo": 0.03,
+        "MaxAnimRate": 1.6,
+        "PlayerAttachComponentName": "PlayerSeat",
+        "PlayerAttachRelativeTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "ObserveTime": 0.8,
+        "SuccessScore": 60,
+        "CameraSequence": {
+          "ObjectName": "LevelSequence'LevelSequense_GymSquat'",
+          "ObjectPath": "/Game/Blueprints/Actors/GymCommon/LevelSequense_GymSquat.2"
+        },
+        "CameraSequenceBindingTag": "GymSquat",
+        "Difficulties": [
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyOne",
+            "Speed": 0.6,
+            "ScoreArray": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyTwo",
+            "Speed": 0.75,
+            "ScoreArray": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyThree",
+            "Speed": 0.9,
+            "ScoreArray": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyFour",
+            "Speed": 1.05,
+            "ScoreArray": [
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyFive",
+            "Speed": 1.25,
+            "ScoreArray": [
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultySix",
+            "Speed": 1.5,
+            "ScoreArray": [
+              6
+            ]
+          }
+        ],
+        "AnimSet": {
+          "PrepareMontageId": "None",
+          "IdleMontageId": "UI_Stand",
+          "StartMontageId": "Selfie_Act2",
+          "SuccessMontageId": "Selfie_Act2",
+          "MissMontageId": "HalfHitMontage",
+          "EndMontageId": "Selfie_Act2",
+          "EndMontageId2": "Selfie_Act2",
+          "LoopMontageId": "None"
+        },
+        "FacilityAnimSet": {
+          "PrepareAnim": null,
+          "IdleAnim": {
+            "ObjectName": "AnimMontage'npc_1032_chaofeng_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_chaofeng_start_Montage.0"
+          },
+          "StartAnim": {
+            "ObjectName": "AnimMontage'npc_1032_chaofeng_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_chaofeng_start_Montage.0"
+          },
+          "LoopAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Chushihuihe_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Chushihuihe_start_Montage.0"
+          },
+          "SuccessAnim": {
+            "ObjectName": "AnimMontage'npc_1032_jiama_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_jiama_start_Montage.0"
+          },
+          "MissAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Yuweiwen_defend_Montage2'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Yuweiwen_defend_Montage2.0"
+          },
+          "EndAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Panghaibao_defend_Montage1'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Panghaibao_defend_Montage1.0"
+          }
+        }
+      },
+      "GymChestFly": {
+        "Description": {
+          "Namespace": "",
+          "Key": "27982E4C4098BE075705D09656F06572",
+          "SourceString": "扩胸运动",
+          "LocalizedString": "扩胸运动"
+        },
+        "TrackShape": "EGymCommonTrackShape::Circle",
+        "AttemptCount": 10,
+        "cycleDuration": 2.5,
+        "DifficultyUpdateTiming": "EGymCommonDifficultyUpdateTiming::OnNextGroup",
+        "JudgeZoneWidth": 0.12,
+        "ForwardBufferLength": 0.2,
+        "BackwardBufferLength": 0.1,
+        "BufferMaxLength": 0.4,
+        "MinRangeLength": 0.05,
+        "AnimRatePerCombo": 0.03,
+        "MaxAnimRate": 1.6,
+        "PlayerAttachComponentName": "PlayerSeat",
+        "PlayerAttachRelativeTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "ObserveTime": 0.6,
+        "SuccessScore": 60,
+        "CameraSequence": {
+          "ObjectName": "LevelSequence'LevelSequense_GymSquat'",
+          "ObjectPath": "/Game/Blueprints/Actors/GymCommon/LevelSequense_GymSquat.2"
+        },
+        "CameraSequenceBindingTag": "GymSquat",
+        "Difficulties": [
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyOne",
+            "Speed": 0.6,
+            "ScoreArray": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyTwo",
+            "Speed": 0.75,
+            "ScoreArray": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyThree",
+            "Speed": 0.9,
+            "ScoreArray": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyFour",
+            "Speed": 1.05,
+            "ScoreArray": [
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyFive",
+            "Speed": 1.25,
+            "ScoreArray": [
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultySix",
+            "Speed": 1.5,
+            "ScoreArray": [
+              6
+            ]
+          }
+        ],
+        "AnimSet": {
+          "PrepareMontageId": "None",
+          "IdleMontageId": "UI_Stand",
+          "StartMontageId": "None",
+          "SuccessMontageId": "Selfie_Act2",
+          "MissMontageId": "HalfHitMontage",
+          "EndMontageId": "Selfie_Act2",
+          "EndMontageId2": "Selfie_Act2",
+          "LoopMontageId": "UI_Stand"
+        },
+        "FacilityAnimSet": {
+          "PrepareAnim": null,
+          "IdleAnim": {
+            "ObjectName": "AnimMontage'npc_1032_chaofeng_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_chaofeng_start_Montage.0"
+          },
+          "StartAnim": {
+            "ObjectName": "AnimMontage'npc_1032_chaofeng_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_chaofeng_start_Montage.0"
+          },
+          "LoopAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Chushihuihe_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Chushihuihe_start_Montage.0"
+          },
+          "SuccessAnim": {
+            "ObjectName": "AnimMontage'npc_1032_jiama_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_jiama_start_Montage.0"
+          },
+          "MissAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Yuweiwen_defend_Montage2'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Yuweiwen_defend_Montage2.0"
+          },
+          "EndAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Panghaibao_defend_Montage1'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Panghaibao_defend_Montage1.0"
+          }
+        }
+      },
+      "GymBike": {
+        "Description": {
+          "Namespace": "",
+          "Key": "024A7F0C4012F5C10709AD91EEE9493E",
+          "SourceString": "动感单车",
+          "LocalizedString": "动感单车"
+        },
+        "TrackShape": "EGymCommonTrackShape::HalfCircle",
+        "AttemptCount": 99,
+        "cycleDuration": 2.5,
+        "DifficultyUpdateTiming": "EGymCommonDifficultyUpdateTiming::Immediately",
+        "JudgeZoneWidth": 0.06,
+        "ForwardBufferLength": 0.2,
+        "BackwardBufferLength": 0.1,
+        "BufferMaxLength": 0.4,
+        "MinRangeLength": 0.05,
+        "AnimRatePerCombo": 0.03,
+        "MaxAnimRate": 1.6,
+        "PlayerAttachComponentName": "PlayerSeat",
+        "PlayerAttachRelativeTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "ObserveTime": 0.8,
+        "SuccessScore": 60,
+        "CameraSequence": {
+          "ObjectName": "LevelSequence'LevelSequense_GymSquat'",
+          "ObjectPath": "/Game/Blueprints/Actors/GymCommon/LevelSequense_GymSquat.2"
+        },
+        "CameraSequenceBindingTag": "GymSquat",
+        "Difficulties": [
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyOne",
+            "Speed": 0.6,
+            "ScoreArray": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyTwo",
+            "Speed": 0.75,
+            "ScoreArray": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyThree",
+            "Speed": 0.9,
+            "ScoreArray": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyFour",
+            "Speed": 1.05,
+            "ScoreArray": [
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyFive",
+            "Speed": 1.25,
+            "ScoreArray": [
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultySix",
+            "Speed": 1.5,
+            "ScoreArray": [
+              6
+            ]
+          }
+        ],
+        "AnimSet": {
+          "PrepareMontageId": "None",
+          "IdleMontageId": "UI_Stand",
+          "StartMontageId": "Selfie_Act2",
+          "SuccessMontageId": "None",
+          "MissMontageId": "HalfHitMontage",
+          "EndMontageId": "Selfie_Act2",
+          "EndMontageId2": "Selfie_Act2",
+          "LoopMontageId": "furniturebike"
+        },
+        "FacilityAnimSet": {
+          "PrepareAnim": null,
+          "IdleAnim": {
+            "ObjectName": "AnimMontage'npc_1032_chaofeng_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_chaofeng_start_Montage.0"
+          },
+          "StartAnim": null,
+          "LoopAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Chushihuihe_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Chushihuihe_start_Montage.0"
+          },
+          "SuccessAnim": {
+            "ObjectName": "AnimMontage'npc_1032_jiama_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_jiama_start_Montage.0"
+          },
+          "MissAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Yuweiwen_defend_Montage2'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Yuweiwen_defend_Montage2.0"
+          },
+          "EndAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Panghaibao_defend_Montage1'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Panghaibao_defend_Montage1.0"
+          }
+        }
+      },
+      "GymTreadmill": {
+        "Description": {
+          "Namespace": "",
+          "Key": "155D17F84B66FBA14D6B63BF9BA62B70",
+          "SourceString": "跑步机",
+          "LocalizedString": "跑步机"
+        },
+        "TrackShape": "EGymCommonTrackShape::Horizontal",
+        "AttemptCount": 30,
+        "cycleDuration": 2.5,
+        "DifficultyUpdateTiming": "EGymCommonDifficultyUpdateTiming::OnNextGroup",
+        "JudgeZoneWidth": 0.12,
+        "ForwardBufferLength": 0.1,
+        "BackwardBufferLength": 0.1,
+        "BufferMaxLength": 0.4,
+        "MinRangeLength": 0.05,
+        "AnimRatePerCombo": 0.5,
+        "MaxAnimRate": 5.0,
+        "PlayerAttachComponentName": "PlayerSeat",
+        "PlayerAttachRelativeTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "ObserveTime": 3.0,
+        "SuccessScore": 60,
+        "CameraSequence": {
+          "ObjectName": "LevelSequence'LevelSequense_GymSquat'",
+          "ObjectPath": "/Game/Blueprints/Actors/GymCommon/LevelSequense_GymSquat.2"
+        },
+        "CameraSequenceBindingTag": "GymSquat",
+        "Difficulties": [
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyOne",
+            "Speed": 0.6,
+            "ScoreArray": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyTwo",
+            "Speed": 0.75,
+            "ScoreArray": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyThree",
+            "Speed": 0.9,
+            "ScoreArray": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyFour",
+            "Speed": 1.05,
+            "ScoreArray": [
+              4,
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultyFive",
+            "Speed": 1.25,
+            "ScoreArray": [
+              5
+            ]
+          },
+          {
+            "Difficulty": "EGymCommonDifficulty::DifficultySix",
+            "Speed": 1.5,
+            "ScoreArray": [
+              6
+            ]
+          }
+        ],
+        "AnimSet": {
+          "PrepareMontageId": "Female_running_start",
+          "IdleMontageId": "None",
+          "StartMontageId": "None",
+          "SuccessMontageId": "None",
+          "MissMontageId": "HalfHitMontage",
+          "EndMontageId": "None",
+          "EndMontageId2": "None",
+          "LoopMontageId": "furniturerunningmachine"
+        },
+        "FacilityAnimSet": {
+          "PrepareAnim": null,
+          "IdleAnim": {
+            "ObjectName": "AnimMontage'npc_1032_chaofeng_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_chaofeng_start_Montage.0"
+          },
+          "StartAnim": null,
+          "LoopAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Chushihuihe_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Chushihuihe_start_Montage.0"
+          },
+          "SuccessAnim": {
+            "ObjectName": "AnimMontage'npc_1032_jiama_start_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_jiama_start_Montage.0"
+          },
+          "MissAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Yuweiwen_defend_Montage2'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Yuweiwen_defend_Montage2.0"
+          },
+          "EndAnim": {
+            "ObjectName": "AnimMontage'npc_1032_Panghaibao_defend_Montage1'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_1032_fmf/DHanimation/Pokemon/Montage/npc_1032_Panghaibao_defend_Montage1.0"
+          }
+        }
+      }
+    }
+  }
+]

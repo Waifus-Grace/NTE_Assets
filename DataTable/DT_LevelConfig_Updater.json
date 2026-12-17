@@ -14,6 +14,7 @@
     "Rows": {
       "Updater_P": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_UPDATER",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -62,6 +63,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -91,6 +93,7 @@
       },
       "XL_map_bigworld_test": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -143,6 +146,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,

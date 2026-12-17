@@ -8957,6 +8957,77 @@
         "bHasReward": false,
         "RewardId": "None",
         "ExtensionContent": null
+      },
+      "WeeklyClone_Boss39": {
+        "BelongsLevel": "XL_map_bigworld_test",
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0,
+        "AreaId": "None",
+        "Transform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.5,
+            "W": 0.8660254,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -218862.0,
+            "Y": 124028.0,
+            "Z": 10333.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "CameraRotation": {
+          "Pitch": -5.0,
+          "Yaw": 60.0,
+          "Roll": 0.0
+        },
+        "TeleportPointType": "ETeleportPointType::CloneTeleport",
+        "bDefaultActived": false,
+        "bCanRelive": false,
+        "ReliveLocation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "bCanTeleport": true,
+        "bOverrideTeleportTransform": false,
+        "TeleportTransformOverride": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "UnlockFogID": "None",
+        "bHasPreQuestId": false,
+        "QuestId": "None",
+        "QuestValue": "None",
+        "bHasReward": false,
+        "RewardId": "None",
+        "ExtensionContent": null
       }
     }
   }

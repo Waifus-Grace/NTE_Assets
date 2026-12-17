@@ -44,7 +44,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_RT_C1": {
         "MapName": "DLC_RT_C1",
@@ -743,7 +744,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "Racing_LD": {
         "MapName": "DLC_RT_C2_Racing",
@@ -777,7 +779,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "XL_map_bigworld_online": {
         "MapName": "XL_map_bigworld_test",
@@ -799,7 +802,7 @@
         "EnableAutoTravel": true,
         "EnableSupplement": false,
         "AutoTravelTimeOut": 30,
-        "EnableRoomOwner": true,
+        "EnableRoomOwner": false,
         "AutoTravelTime": 10.0,
         "MatchTimeOut": 60,
         "LadderMatchRule": [],
@@ -813,8 +816,9 @@
           "TableId": "/Game/Text/UI/ST_UI_wzj.ST_UI_wzj",
           "Key": "Create_Room_tips_online",
           "SourceString": "正在进入联机世界",
-          "LocalizedString": "Entering the online world…"
-        }
+          "LocalizedString": "正在进入联机世界"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "TestMap_yaoql": {
         "MapName": "TestMap_yaoql",
@@ -836,7 +840,7 @@
         "EnableAutoTravel": true,
         "EnableSupplement": false,
         "AutoTravelTimeOut": 30,
-        "EnableRoomOwner": true,
+        "EnableRoomOwner": false,
         "AutoTravelTime": 10.0,
         "MatchTimeOut": 60,
         "LadderMatchRule": [],
@@ -848,7 +852,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_FilmOrbit_map_WP": {
         "MapName": "DLC_FilmOrbit_map_WP",
@@ -882,7 +887,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "FilmOrbit_map_WP_World": {
         "MapName": "FilmOrbit_map_WP_World",
@@ -916,7 +922,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_hotel": {
         "MapName": "DLC_hotel",
@@ -950,7 +957,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_SpiralDreams": {
         "MapName": "DLC_SpiralDreams",
@@ -984,7 +992,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_DeadNumber": {
         "MapName": "DLC_DeadNumber",
@@ -1018,7 +1027,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_Hockshop": {
         "MapName": "DLC_Hockshop",
@@ -1052,7 +1062,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_Museum_Lamp": {
         "MapName": "DLC_Museum_Lamp",
@@ -1086,7 +1097,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "Zhuqing_level_WP": {
         "MapName": "Zhuqing_level_WP",
@@ -1108,7 +1120,7 @@
         "EnableAutoTravel": true,
         "EnableSupplement": false,
         "AutoTravelTimeOut": 30,
-        "EnableRoomOwner": true,
+        "EnableRoomOwner": false,
         "AutoTravelTime": 10.0,
         "MatchTimeOut": 60,
         "LadderMatchRule": [],
@@ -1120,7 +1132,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_MoonDog": {
         "MapName": "DLC_MoonDog",
@@ -1154,7 +1167,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_TrialCharacter_Rabbit": {
         "MapName": "DLC_TrialCharacter_Rabbit",
@@ -1188,7 +1202,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_DunnerHouse": {
         "MapName": "DLC_DunnerHouse",
@@ -1222,7 +1237,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "TestMap_zhanghao": {
         "MapName": "TestMap_zhanghao",
@@ -1244,7 +1260,7 @@
         "EnableAutoTravel": true,
         "EnableSupplement": false,
         "AutoTravelTimeOut": 30,
-        "EnableRoomOwner": true,
+        "EnableRoomOwner": false,
         "AutoTravelTime": 10.0,
         "MatchTimeOut": 60,
         "LadderMatchRule": [],
@@ -1256,7 +1272,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss05_1": {
         "MapName": "DLC_Hockshop_week",
@@ -1292,8 +1309,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss05_2": {
         "MapName": "DLC_Hockshop_week",
@@ -1329,8 +1347,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss05_3": {
         "MapName": "DLC_Hockshop_week",
@@ -1366,8 +1385,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss05_4": {
         "MapName": "DLC_Hockshop_week",
@@ -1403,8 +1423,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss05_5": {
         "MapName": "DLC_Hockshop_week",
@@ -1440,8 +1461,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss05_6": {
         "MapName": "DLC_Hockshop_week",
@@ -1477,8 +1499,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss05_7": {
         "MapName": "DLC_Hockshop_week",
@@ -1514,8 +1537,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss10_1": {
         "MapName": "DLC_Hotel_Week",
@@ -1551,8 +1575,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss10_2": {
         "MapName": "DLC_Hotel_Week",
@@ -1588,8 +1613,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss10_3": {
         "MapName": "DLC_Hotel_Week",
@@ -1625,8 +1651,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss10_4": {
         "MapName": "DLC_Hotel_Week",
@@ -1662,8 +1689,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss10_5": {
         "MapName": "DLC_Hotel_Week",
@@ -1699,8 +1727,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss10_6": {
         "MapName": "DLC_Hotel_Week",
@@ -1736,8 +1765,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss10_7": {
         "MapName": "DLC_Hotel_Week",
@@ -1773,8 +1803,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss05_Single": {
         "MapName": "DLC_Hockshop_week",
@@ -1808,7 +1839,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss10_Single": {
         "MapName": "DLC_Hotel_Week",
@@ -1842,7 +1874,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "robbank": {
         "MapName": "DLC_Bank_Safety",
@@ -1878,8 +1911,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "robbank_Single": {
         "MapName": "DLC_Bank_Safety",
@@ -1913,7 +1947,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_Museum_Lamp_Story2": {
         "MapName": "DLC_Museum_Lamp_Story2",
@@ -1947,7 +1982,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_Hospital_Single": {
         "MapName": "DLC_Hospital_FB",
@@ -1981,7 +2017,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_Hospital_Multi": {
         "MapName": "DLC_Hospital_FB",
@@ -2015,7 +2052,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "TestMap_Racing_WP": {
         "MapName": "TestMap_Racing_WP",
@@ -2037,7 +2075,7 @@
         "EnableAutoTravel": true,
         "EnableSupplement": false,
         "AutoTravelTimeOut": 30,
-        "EnableRoomOwner": true,
+        "EnableRoomOwner": false,
         "AutoTravelTime": 10.0,
         "MatchTimeOut": 60,
         "LadderMatchRule": [],
@@ -2049,7 +2087,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_Mahjong": {
         "MapName": "DLC_Mahjong",
@@ -2111,8 +2150,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_RiichiMahjong": {
         "MapName": "DLC_RiichiMahjong",
@@ -2174,8 +2214,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss05_TeamSingle": {
         "MapName": "DLC_Hockshop_week",
@@ -2211,8 +2252,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss10_TeamSingle": {
         "MapName": "DLC_Hotel_Week",
@@ -2248,8 +2290,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "Map_MaruiTest": {
         "MapName": "Map_MaruiTest",
@@ -2271,7 +2314,7 @@
         "EnableAutoTravel": true,
         "EnableSupplement": false,
         "AutoTravelTimeOut": 30,
-        "EnableRoomOwner": true,
+        "EnableRoomOwner": false,
         "AutoTravelTime": 10.0,
         "MatchTimeOut": 60,
         "LadderMatchRule": [],
@@ -2283,7 +2326,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "Tetris_Connected": {
         "MapName": "Map_Tetris_Connected",
@@ -2319,8 +2363,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_hotel_Paimaihui": {
         "MapName": "DLC_hotel",
@@ -2354,7 +2399,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "Trinity_AcceptLayer_None": {
         "MapName": "Trinity_AcceptLayer_None",
@@ -2388,7 +2434,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "zhahonb_level": {
         "MapName": "zhahonb_level",
@@ -2410,7 +2457,7 @@
         "EnableAutoTravel": true,
         "EnableSupplement": false,
         "AutoTravelTimeOut": 30,
-        "EnableRoomOwner": true,
+        "EnableRoomOwner": false,
         "AutoTravelTime": 10.0,
         "MatchTimeOut": 60,
         "LadderMatchRule": [],
@@ -2422,7 +2469,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_RT_C1_clone": {
         "MapName": "DLC_RT_C1_clone",
@@ -2456,7 +2504,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_PrisonBoxing": {
         "MapName": "DLC_PrisonBoxing",
@@ -2492,8 +2541,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss26_Single": {
         "MapName": "DLC_DunnerHouse_Week",
@@ -2527,7 +2577,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss26_TeamSingle": {
         "MapName": "DLC_DunnerHouse_Week",
@@ -2563,8 +2614,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss26_1": {
         "MapName": "DLC_DunnerHouse_Week",
@@ -2600,8 +2652,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss26_2": {
         "MapName": "DLC_DunnerHouse_Week",
@@ -2637,8 +2690,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss26_3": {
         "MapName": "DLC_DunnerHouse_Week",
@@ -2674,8 +2728,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss26_4": {
         "MapName": "DLC_DunnerHouse_Week",
@@ -2711,8 +2766,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss26_5": {
         "MapName": "DLC_DunnerHouse_Week",
@@ -2748,8 +2804,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss26_6": {
         "MapName": "DLC_DunnerHouse_Week",
@@ -2785,8 +2842,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss26_7": {
         "MapName": "DLC_DunnerHouse_Week",
@@ -2822,8 +2880,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "BidKing1": {
         "MapName": "DLC_BidKing01",
@@ -2859,8 +2918,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "Maps_4N": {
         "MapName": "Maps_4N",
@@ -2894,7 +2954,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "BidKing2": {
         "MapName": "DLC_BidKing02",
@@ -2930,8 +2991,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "BidKing3": {
         "MapName": "DLC_BidKing03",
@@ -2967,8 +3029,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "PropHunt": {
         "MapName": "DLC_School_HideAndSeek",
@@ -3007,8 +3070,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_WuChao": {
         "MapName": "DLC_WuChao",
@@ -3042,7 +3106,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_Volleyball": {
         "MapName": "DLC_Volleyball",
@@ -3738,7 +3803,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_WaterDrive": {
         "MapName": "DLC_WaterDrive",
@@ -3772,7 +3838,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "PVERoguelike": {
         "MapName": "PVERoguelike",
@@ -3806,7 +3873,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "CanHongDating": {
         "MapName": "DLC_DunnerHouse_canhongdate",
@@ -3840,7 +3908,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_HeiYu": {
         "MapName": "DLC_HeiYu",
@@ -3874,7 +3943,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_Scaled_Single": {
         "MapName": "DLC_Scaled_zx01",
@@ -3908,7 +3978,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_Scaled_Multi": {
         "MapName": "DLC_Scaled_zx01",
@@ -3942,7 +4013,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "GingerbreadDuel": {
         "MapName": "DLC_ShootGingerMan_CH",
@@ -5187,8 +5259,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "GuardianGoddess_Battle": {
         "MapName": "GuardianGoddess_Battle",
@@ -5222,7 +5295,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_SpookHouse_FB": {
         "MapName": "DLC_SpookHouse_FB",
@@ -5256,7 +5330,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_School_boss01_WP": {
         "MapName": "DLC_School_boss01_WP",
@@ -5290,7 +5365,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss36_Single": {
         "MapName": "DLC_WuChao_Week",
@@ -5324,7 +5400,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss36_TeamSingle": {
         "MapName": "DLC_WuChao_Week",
@@ -5360,8 +5437,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss36_1": {
         "MapName": "DLC_WuChao_Week",
@@ -5397,8 +5475,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss36_2": {
         "MapName": "DLC_WuChao_Week",
@@ -5434,8 +5513,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss36_3": {
         "MapName": "DLC_WuChao_Week",
@@ -5471,8 +5551,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss36_4": {
         "MapName": "DLC_WuChao_Week",
@@ -5508,8 +5589,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss36_5": {
         "MapName": "DLC_WuChao_Week",
@@ -5545,8 +5627,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss36_6": {
         "MapName": "DLC_WuChao_Week",
@@ -5582,8 +5665,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "WeeklyClone_Boss36_7": {
         "MapName": "DLC_WuChao_Week",
@@ -5619,8 +5703,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "DLC_UGC_Racing": {
         "MapName": "DLC_UGC_Racing",
@@ -5654,7 +5739,8 @@
         "bPopCreateRoomTips": false,
         "PopCreateRoomTips": {
           "CultureInvariantString": null
-        }
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "TankBattleTest": {
         "MapName": "Map_TankBattleTest",
@@ -5690,8 +5776,9 @@
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "ui_clone_runnig_switch",
           "SourceString": "正在进入异象空间",
-          "LocalizedString": "Entering Anomalous Realm"
-        }
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
       },
       "TankBattle": {
         "MapName": "XL_map_bigworld_test",
@@ -5727,8 +5814,675 @@
           "TableId": "/Game/Text/UI/ST_UI_wzj.ST_UI_wzj",
           "Key": "Create_Room_tips_online",
           "SourceString": "正在进入联机世界",
-          "LocalizedString": "Entering the online world…"
-        }
+          "LocalizedString": "正在进入联机世界"
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "DLC_BossRush_FB": {
+        "MapName": "DLC_BossRush_FB",
+        "MatchMode": "EMatchMode::Default",
+        "RoomMode": "ERoomMode::Single",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 100,
+        "MaxLifetime": 0,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": true,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 30,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 10.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": false,
+        "PopCreateRoomTips": {
+          "CultureInvariantString": null
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "lvqq_level": {
+        "MapName": "lvqq_level",
+        "MatchMode": "EMatchMode::Default",
+        "RoomMode": "ERoomMode::MultipleTest",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 4,
+        "MaxLifetime": 0,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": true,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 30,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 10.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": false,
+        "PopCreateRoomTips": {
+          "CultureInvariantString": null
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "Heist_Single": {
+        "MapName": "TestMassAI_youjf",
+        "MatchMode": "EMatchMode::Default",
+        "RoomMode": "ERoomMode::SingleTest",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 100,
+        "MaxLifetime": 0,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": true,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 30,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 10.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": false,
+        "PopCreateRoomTips": {
+          "CultureInvariantString": null
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "Heist_Online": {
+        "MapName": "TestMassAI_youjf",
+        "MatchMode": "EMatchMode::Normal",
+        "RoomMode": "ERoomMode::MultipleTest",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 2,
+        "MaxLifetime": 7200,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": true,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 30,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 10.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": false,
+        "PopCreateRoomTips": {
+          "CultureInvariantString": null
+        },
+        "bMatchSuccessEntryRoom": true
+      },
+      "DLC_MainQuestPUKA": {
+        "MapName": "DLC_MainQuestPUKA",
+        "MatchMode": "EMatchMode::Default",
+        "RoomMode": "ERoomMode::Single",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 100,
+        "MaxLifetime": 0,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": true,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 30,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 10.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": false,
+        "PopCreateRoomTips": {
+          "CultureInvariantString": null
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "WeeklyClone_Boss39_Single": {
+        "MapName": "DLC_HeiYu_Week",
+        "MatchMode": "EMatchMode::Default",
+        "RoomMode": "ERoomMode::Single",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 100,
+        "MaxLifetime": 0,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": true,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 30,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 10.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": false,
+        "PopCreateRoomTips": {
+          "CultureInvariantString": null
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "WeeklyClone_Boss39_TeamSingle": {
+        "MapName": "DLC_HeiYu_Week",
+        "MatchMode": "EMatchMode::Normal",
+        "RoomMode": "ERoomMode::Multiple",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 4,
+        "MaxLifetime": 3600,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": true,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 30,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 10.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": true,
+        "PopCreateRoomTips": {
+          "TableId": "/Game/Text/ST_Common.ST_Common",
+          "Key": "ui_clone_runnig_switch",
+          "SourceString": "正在进入异象空间",
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "WeeklyClone_Boss39_1": {
+        "MapName": "DLC_HeiYu_Week",
+        "MatchMode": "EMatchMode::Normal",
+        "RoomMode": "ERoomMode::Multiple",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 4,
+        "MaxLifetime": 3600,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": false,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 65,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 63.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": true,
+        "PopCreateRoomTips": {
+          "TableId": "/Game/Text/ST_Common.ST_Common",
+          "Key": "ui_clone_runnig_switch",
+          "SourceString": "正在进入异象空间",
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "WeeklyClone_Boss39_2": {
+        "MapName": "DLC_HeiYu_Week",
+        "MatchMode": "EMatchMode::Normal",
+        "RoomMode": "ERoomMode::Multiple",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 4,
+        "MaxLifetime": 3600,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": false,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 65,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 63.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": true,
+        "PopCreateRoomTips": {
+          "TableId": "/Game/Text/ST_Common.ST_Common",
+          "Key": "ui_clone_runnig_switch",
+          "SourceString": "正在进入异象空间",
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "WeeklyClone_Boss39_3": {
+        "MapName": "DLC_HeiYu_Week",
+        "MatchMode": "EMatchMode::Normal",
+        "RoomMode": "ERoomMode::Multiple",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 4,
+        "MaxLifetime": 3600,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": false,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 65,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 63.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": true,
+        "PopCreateRoomTips": {
+          "TableId": "/Game/Text/ST_Common.ST_Common",
+          "Key": "ui_clone_runnig_switch",
+          "SourceString": "正在进入异象空间",
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "WeeklyClone_Boss39_4": {
+        "MapName": "DLC_HeiYu_Week",
+        "MatchMode": "EMatchMode::Normal",
+        "RoomMode": "ERoomMode::Multiple",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 4,
+        "MaxLifetime": 3600,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": false,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 65,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 63.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": true,
+        "PopCreateRoomTips": {
+          "TableId": "/Game/Text/ST_Common.ST_Common",
+          "Key": "ui_clone_runnig_switch",
+          "SourceString": "正在进入异象空间",
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "WeeklyClone_Boss39_5": {
+        "MapName": "DLC_HeiYu_Week",
+        "MatchMode": "EMatchMode::Normal",
+        "RoomMode": "ERoomMode::Multiple",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 4,
+        "MaxLifetime": 3600,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": false,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 65,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 63.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": true,
+        "PopCreateRoomTips": {
+          "TableId": "/Game/Text/ST_Common.ST_Common",
+          "Key": "ui_clone_runnig_switch",
+          "SourceString": "正在进入异象空间",
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "WeeklyClone_Boss39_6": {
+        "MapName": "DLC_HeiYu_Week",
+        "MatchMode": "EMatchMode::Normal",
+        "RoomMode": "ERoomMode::Multiple",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 4,
+        "MaxLifetime": 3600,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": false,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 65,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 63.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": true,
+        "PopCreateRoomTips": {
+          "TableId": "/Game/Text/ST_Common.ST_Common",
+          "Key": "ui_clone_runnig_switch",
+          "SourceString": "正在进入异象空间",
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "WeeklyClone_Boss39_7": {
+        "MapName": "DLC_HeiYu_Week",
+        "MatchMode": "EMatchMode::Normal",
+        "RoomMode": "ERoomMode::Multiple",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 4,
+        "MaxLifetime": 3600,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": false,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 65,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 63.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": true,
+        "PopCreateRoomTips": {
+          "TableId": "/Game/Text/ST_Common.ST_Common",
+          "Key": "ui_clone_runnig_switch",
+          "SourceString": "正在进入异象空间",
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "DLC_Lamp_Story3": {
+        "MapName": "DLC_Lamp_Story3",
+        "MatchMode": "EMatchMode::Default",
+        "RoomMode": "ERoomMode::Single",
+        "CloneType": "EMatchCloneType::Common",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 100,
+        "MaxLifetime": 0,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": true,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 30,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 10.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": false,
+        "PopCreateRoomTips": {
+          "CultureInvariantString": null
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "StowageTussle": {
+        "MapName": "",
+        "MatchMode": "EMatchMode::Ladder",
+        "RoomMode": "ERoomMode::Multiple",
+        "CloneType": "EMatchCloneType::StowageTussle",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 2,
+        "MaxLifetime": 0,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": false,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 30,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 10.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [
+          {
+            "MinValue": 8,
+            "MaxValue": 9,
+            "ValueRules": [],
+            "RobotRule": {
+              "RobotMinTime": 30,
+              "RobotMaxTime": 60,
+              "RobotProbability": 0
+            }
+          },
+          {
+            "MinValue": 9,
+            "MaxValue": 10,
+            "ValueRules": [],
+            "RobotRule": {
+              "RobotMinTime": 30,
+              "RobotMaxTime": 60,
+              "RobotProbability": 0
+            }
+          },
+          {
+            "MinValue": 10,
+            "MaxValue": 11,
+            "ValueRules": [],
+            "RobotRule": {
+              "RobotMinTime": 30,
+              "RobotMaxTime": 60,
+              "RobotProbability": 0
+            }
+          },
+          {
+            "MinValue": 11,
+            "MaxValue": 12,
+            "ValueRules": [],
+            "RobotRule": {
+              "RobotMinTime": 30,
+              "RobotMaxTime": 60,
+              "RobotProbability": 0
+            }
+          }
+        ],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": false,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": false,
+        "PopCreateRoomTips": {
+          "TableId": "/Game/Text/ST_Common.ST_Common",
+          "Key": "ui_clone_runnig_switch",
+          "SourceString": "正在进入异象空间",
+          "LocalizedString": "正在进入异象空间"
+        },
+        "bMatchSuccessEntryRoom": false
+      },
+      "Map_BigWorld2_island_online": {
+        "MapName": "Map_BigWorld2_island",
+        "MatchMode": "EMatchMode::Default",
+        "RoomMode": "ERoomMode::Multiple",
+        "CloneType": "EMatchCloneType::OnlineBigWorld",
+        "EnableIncreaseFPS": false,
+        "SwitchType": "ESwitchType::None",
+        "FunctionName": "None",
+        "ActivityId": "None",
+        "MinEnterLevel": 1,
+        "MaxEnterLevel": 100,
+        "LevelNum": 1,
+        "LevelRoleNum": 4,
+        "MaxLifetime": 0,
+        "SpawnBronPoints": [],
+        "RandomMapNames": [],
+        "ReconnectWaitTime": 300,
+        "EnableAutoTravel": true,
+        "EnableSupplement": false,
+        "AutoTravelTimeOut": 30,
+        "EnableRoomOwner": false,
+        "AutoTravelTime": 10.0,
+        "MatchTimeOut": 60,
+        "LadderMatchRule": [],
+        "RobotProbability": 0,
+        "EnableDistinguishPlatform": false,
+        "EnableAllocateRoom": true,
+        "OnlineEffectID": "Default",
+        "bSceneResetBufferData": false,
+        "bPopCreateRoomTips": true,
+        "PopCreateRoomTips": {
+          "TableId": "/Game/Text/UI/ST_UI_wzj.ST_UI_wzj",
+          "Key": "Create_Room_tips_online",
+          "SourceString": "正在进入联机世界",
+          "LocalizedString": "正在进入联机世界"
+        },
+        "bMatchSuccessEntryRoom": false
       }
     }
   }

@@ -1,0 +1,125 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_VolleySuperpowerPVELevel",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Volleyball/DT_VolleySuperpowerPVELevel",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'VolleySuperpowerPVELevel'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "SuperpowerPVE_1": {
+        "PassCondition": {
+          "CultureInvariantString": null
+        },
+        "OpponentAIID1": "NPC_12600",
+        "OpponentAIID2": "PVE_Level0_0",
+        "WinCostStam": 2,
+        "WinChaExp": 100,
+        "LoseChaExp": 50,
+        "TrainingMode": "EVolleySuperpowerTrainingMode::ServePractice",
+        "TargetCount": 3
+      },
+      "SuperpowerPVE_2": {
+        "PassCondition": {
+          "CultureInvariantString": null
+        },
+        "OpponentAIID1": "PVE_Level1_1",
+        "OpponentAIID2": "PVE_Level1_2",
+        "WinCostStam": 2,
+        "WinChaExp": 100,
+        "LoseChaExp": 50,
+        "TrainingMode": "EVolleySuperpowerTrainingMode::MoveReceive",
+        "TargetCount": 3
+      },
+      "SuperpowerPVE_3": {
+        "PassCondition": {
+          "CultureInvariantString": null
+        },
+        "OpponentAIID1": "PVE_Level1_3",
+        "OpponentAIID2": "PVE_Level1_4",
+        "WinCostStam": 2,
+        "WinChaExp": 100,
+        "LoseChaExp": 50,
+        "TrainingMode": "EVolleySuperpowerTrainingMode::SetCooperation",
+        "TargetCount": 3
+      },
+      "SuperpowerPVE_4": {
+        "PassCondition": {
+          "CultureInvariantString": null
+        },
+        "OpponentAIID1": "PVE_Level1_5",
+        "OpponentAIID2": "PVE_Level1_6",
+        "WinCostStam": 2,
+        "WinChaExp": 100,
+        "LoseChaExp": 50,
+        "TrainingMode": "EVolleySuperpowerTrainingMode::SpikeAttack",
+        "TargetCount": 3
+      },
+      "SuperpowerPVE_5": {
+        "PassCondition": {
+          "CultureInvariantString": null
+        },
+        "OpponentAIID1": "NPC_12601",
+        "OpponentAIID2": "NPC_12701",
+        "WinCostStam": 2,
+        "WinChaExp": 100,
+        "LoseChaExp": 50,
+        "TrainingMode": "EVolleySuperpowerTrainingMode::BlockPractice",
+        "TargetCount": 3
+      },
+      "SuperpowerPVE_6": {
+        "PassCondition": {
+          "CultureInvariantString": null
+        },
+        "OpponentAIID1": "PVE_Level2_1",
+        "OpponentAIID2": "PVE_Level2_2",
+        "WinCostStam": 2,
+        "WinChaExp": 100,
+        "LoseChaExp": 50,
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default",
+        "TargetCount": 1
+      },
+      "SuperpowerPVE_7": {
+        "PassCondition": {
+          "CultureInvariantString": null
+        },
+        "OpponentAIID1": "PVE_Level2_3",
+        "OpponentAIID2": "PVE_Level2_4",
+        "WinCostStam": 2,
+        "WinChaExp": 100,
+        "LoseChaExp": 50,
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default",
+        "TargetCount": 1
+      },
+      "SuperpowerPVE_8": {
+        "PassCondition": {
+          "CultureInvariantString": null
+        },
+        "OpponentAIID1": "PVE_Level2_5",
+        "OpponentAIID2": "PVE_Level2_6",
+        "WinCostStam": 2,
+        "WinChaExp": 100,
+        "LoseChaExp": 50,
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default",
+        "TargetCount": 1
+      },
+      "SuperpowerPVE_9": {
+        "PassCondition": {
+          "CultureInvariantString": null
+        },
+        "OpponentAIID1": "PVE_Level2_7",
+        "OpponentAIID2": "PVE_Level2_8",
+        "WinCostStam": 2,
+        "WinChaExp": 100,
+        "LoseChaExp": 50,
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default",
+        "TargetCount": 1
+      }
+    }
+  }
+]

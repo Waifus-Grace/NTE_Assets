@@ -18,7 +18,101 @@
           "SubPathString": ""
         },
         "TrackModuleType": "EUGCTrackModuleType::Start",
-        "Length": 0.0
+        "Length": 0.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Test",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 1,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.0,
+                "Y": 100.0,
+                "Z": 5.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 800.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
       },
       "Module02": {
         "TrackModuleActor": {
@@ -26,7 +120,101 @@
           "SubPathString": ""
         },
         "TrackModuleType": "EUGCTrackModuleType::Common",
-        "Length": 0.0
+        "Length": 1000.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Test",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.0,
+                "Y": 100.0,
+                "Z": 5.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -500.0,
+              "Y": 0.0,
+              "Z": -45.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 500.0,
+              "Y": 0.0,
+              "Z": -45.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 800.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
       },
       "Module03": {
         "TrackModuleActor": {
@@ -34,7 +222,5943 @@
           "SubPathString": ""
         },
         "TrackModuleType": "EUGCTrackModuleType::End",
-        "Length": 0.0
+        "Length": 0.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Test",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 1,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.0,
+                "Y": 100.0,
+                "Z": 5.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 800.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "UGC_Test_Road": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/TestMaps/UGCPlacementTest/BP_UGC_Test_Road.BP_UGC_Test_Road_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 1000.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Test",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.0,
+                "Y": 300.0,
+                "Z": 50.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 800.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "UGC_Test_Block": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/TestMaps/UGCPlacementTest/BP_UGC_Test_Block.BP_UGC_Test_Block_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 0.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Test",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 8,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 200.0,
+                "Y": 200.0,
+                "Z": 200.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": false,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 600.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "SupportTags": [],
+          "RequiredSupportTags": []
+        }
+      },
+      "UGC_Test_Attachment": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/TestMaps/UGCPlacementTest/BP_UGC_Test_Attachment.BP_UGC_Test_Attachment_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 0.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Test",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 8,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 100.0,
+                "Y": 100.0,
+                "Z": 50.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": false,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 300.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "SupportTags": [],
+          "RequiredSupportTags": [
+            "Road"
+          ]
+        }
+      },
+      "UGC_Test_Checkpoint": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/Module02.Module02_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Checkpoint",
+        "Length": 1000.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Test",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 8,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.0,
+                "Y": 100.0,
+                "Z": 5.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 800.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Cross_01_75m": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Cross_01_75m.module_ugc_Cross_01_75m_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 7500.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 3750.0,
+                "Y": 1250.0,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 1250.0,
+                "Y": 3750.0,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -3750.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 3750.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Cross_02_75m": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Cross_02_75m.module_ugc_Cross_02_75m_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 7500.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 490.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 3750.0,
+                "Y": 1250.0,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 1250.0,
+                "Y": 3750.0,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -3750.0,
+              "Y": 0.0,
+              "Z": 450.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 3750.0,
+              "Y": 0.0,
+              "Z": 450.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Cross_03_75m": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Cross_03_75m.module_ugc_Cross_03_75m_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 7500.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 3750.0,
+                "Y": 1250.0,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 1250.0,
+                "Y": 3750.0,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -2157.0398,
+                  "Y": -2157.04,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 907.0398,
+                "Y": 907.04004,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -2157.0403,
+                  "Y": 2157.039,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 907.0404,
+                "Y": 907.03906,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 2157.038,
+                  "Y": -2157.039,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 907.0381,
+                "Y": 907.03906,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 2157.0403,
+                  "Y": 2157.0398,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 907.0403,
+                "Y": 907.0398,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -3750.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 3750.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Cross_04_75m": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Cross_04_75m.module_ugc_Cross_04_75m_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 7500.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 3750.0,
+                "Y": 1250.0,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 2500.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 1250.0,
+                "Y": 1250.0,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -3750.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 3750.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Cross_05_75m": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Cross_05_75m.module_ugc_Cross_05_75m_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 13333.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.25881898,
+                  "W": 0.9659258,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -2886.752,
+                  "Y": -1666.6665,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 3333.3337,
+                "Y": 1250.0,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.25881898,
+                  "W": 0.9659258,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -2886.752,
+                  "Y": 1666.6665,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 3333.3337,
+                "Y": 1250.0,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 3333.335,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 3333.335,
+                "Y": 1250.0,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.25881904,
+              "W": 0.9659258,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": -5773.504,
+              "Y": -3333.333,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 6666.67,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_01": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_01.module_ugc_Road_01_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 400.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -200.0,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 200.0,
+                "Y": 200.0,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -400.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_02": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_02.module_ugc_Road_02_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 1411.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.25881895,
+                  "Z": 0.0,
+                  "W": 0.9659259,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -835.692,
+                  "Y": 0.0,
+                  "Z": -259.99976
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 502.6792,
+                "Y": 200.0,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -202.6795,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 202.6795,
+                "Y": 200.0,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": -0.25881904,
+              "Z": 0.0,
+              "W": 0.9659258,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": -1251.025,
+              "Y": 0.0,
+              "Z": -545.9803
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_03_100m": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_03_100m.module_ugc_Road_03_100m_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 10000.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Test",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -5000.0,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 5000.0,
+                "Y": 1250.0,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -10000.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_04_100m45o": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_04_100m45o.module_ugc_Road_04_100m45o_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 10000.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.38268343,
+                  "W": 0.9238795,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -4459.0625,
+                  "Y": -1822.544,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 59.815224,
+                "Y": 1250.3158,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.33873823,
+                  "W": 0.94088066,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -4008.473,
+                  "Y": -1430.2477,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 539.84875,
+                "Y": 1257.8857,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.26387313,
+                  "W": 0.9645574,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -3236.6443,
+                  "Y": -893.3313,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 597.5601,
+                "Y": 1257.8857,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.19123708,
+                  "W": 0.9815439,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -2387.5278,
+                  "Y": -471.67532,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 537.9095,
+                "Y": 1256.2708,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.11753749,
+                  "W": 0.99306846,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -1484.318,
+                  "Y": -183.56645,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 597.55963,
+                "Y": 1257.886,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.03925983,
+                  "W": 0.999229,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -498.86746,
+                  "Y": -27.486265,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 597.56006,
+                "Y": 1257.8859,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.03925983,
+                  "W": 0.999229,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 498.86746,
+                  "Y": -27.486265,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 597.56006,
+                "Y": 1257.8859,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.11753749,
+                  "W": 0.99306846,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 1484.318,
+                  "Y": -183.56645,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 597.55963,
+                "Y": 1257.886,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.19123708,
+                  "W": 0.9815439,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 2387.5278,
+                  "Y": -471.67532,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 537.9095,
+                "Y": 1256.2708,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.26387313,
+                  "W": 0.9645574,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 3236.6443,
+                  "Y": -893.3313,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 597.5601,
+                "Y": 1257.8857,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.33873823,
+                  "W": 0.94088066,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 4008.473,
+                  "Y": -1430.2477,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 539.84875,
+                "Y": 1257.8857,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.38268343,
+                  "W": 0.9238795,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 4459.0625,
+                  "Y": -1822.544,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 59.815224,
+                "Y": 1250.3158,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.38268343,
+              "W": 0.9238795,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": -4501.5815,
+              "Y": -1864.6165,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": -0.38268343,
+              "W": 0.9238795,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": 4501.5815,
+              "Y": -1864.6165,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_05_100m90o": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_05_100m90o.module_ugc_Road_05_100m90o_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 10000.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.70710677,
+                  "W": 0.70710677,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -3182.622,
+                  "Y": -3113.4756,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 69.6235,
+                "Y": 1250.477,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.63742405,
+                  "W": 0.7705132,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -3084.1794,
+                  "Y": -2427.158,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 528.8563,
+                "Y": 1261.9,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.50904125,
+                  "W": 0.86074215,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -2778.943,
+                  "Y": -1655.3623,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 693.4897,
+                "Y": 1261.8997,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.37541544,
+                  "W": 0.92685664,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -2208.2588,
+                  "Y": -904.353,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 624.6288,
+                "Y": 1259.3691,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.23344542,
+                  "W": 0.9723699,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -1439.694,
+                  "Y": -357.54004,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 693.4895,
+                "Y": 1261.9001,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.07845913,
+                  "W": 0.9969173,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -496.08472,
+                  "Y": -50.94289,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 693.4895,
+                "Y": 1261.8999,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.07845913,
+                  "W": 0.9969173,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 496.08472,
+                  "Y": -50.94289,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 693.4895,
+                "Y": 1261.8999,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.23344542,
+                  "W": 0.9723699,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 1439.694,
+                  "Y": -357.54004,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 693.4895,
+                "Y": 1261.9001,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.37541544,
+                  "W": 0.92685664,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 2208.2588,
+                  "Y": -904.353,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 624.6288,
+                "Y": 1259.3691,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.50904125,
+                  "W": 0.86074215,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 2778.943,
+                  "Y": -1655.3623,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 693.4897,
+                "Y": 1261.8997,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.63742405,
+                  "W": 0.7705132,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 3084.1794,
+                  "Y": -2427.158,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 528.8563,
+                "Y": 1261.9,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.70710677,
+                  "W": 0.70710677,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 3182.622,
+                  "Y": -3113.4756,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 69.6235,
+                "Y": 1250.477,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.70710677,
+              "W": 0.70710677,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": -3183.099,
+              "Y": -3183.099,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": -0.70710677,
+              "W": 0.70710677,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": 3183.099,
+              "Y": -3183.099,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_06_25m": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_06_25m.module_ugc_Road_06_25m_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 2500.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -1250.0,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 1250.0,
+                "Y": 1250.0,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -2500.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_07_50m": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_07_50m.module_ugc_Road_07_50m_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 5000.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -2500.0,
+                  "Y": 0.0,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 2500.0,
+                "Y": 1250.0,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -5000.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_08_50m45o": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_08_50m45o.module_ugc_Road_08_50m45o_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 5000.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.19509032,
+                  "W": 0.98078525,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -2380.8557,
+                  "Y": -461.9993,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 59.81546,
+                "Y": 1250.3153,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.16805889,
+                  "W": 0.98577696,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -2100.3376,
+                  "Y": -358.6585,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 290.17862,
+                "Y": 1251.8547,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.12922813,
+                  "W": 0.9916149,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -1631.0535,
+                  "Y": -214.65062,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 299.01038,
+                "Y": 1251.8549,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.09410875,
+                  "W": 0.9955619,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -1192.669,
+                  "Y": -114.00281,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 239.23047,
+                "Y": 1251.2623,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.05887116,
+                  "W": 0.99826556,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -748.0199,
+                  "Y": -46.202576,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 299.01062,
+                "Y": 1251.8547,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.01963333,
+                  "W": 0.99980724,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -249.85461,
+                  "Y": -6.996015,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 299.01053,
+                "Y": 1251.8547,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.01963333,
+                  "W": 0.99980724,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 249.85461,
+                  "Y": -6.996015,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 299.01053,
+                "Y": 1251.8547,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.05887116,
+                  "W": 0.99826556,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 748.0199,
+                  "Y": -46.202576,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 299.01062,
+                "Y": 1251.8547,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.09410875,
+                  "W": 0.9955619,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 1192.669,
+                  "Y": -114.00281,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 239.23047,
+                "Y": 1251.2623,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.12922813,
+                  "W": 0.9916149,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 1631.0535,
+                  "Y": -214.65062,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 299.01038,
+                "Y": 1251.8549,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.16805889,
+                  "W": 0.98577696,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 2100.3376,
+                  "Y": -358.6585,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 290.17862,
+                "Y": 1251.8547,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.19509032,
+                  "W": 0.98078525,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 2380.8557,
+                  "Y": -461.9993,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 59.81546,
+                "Y": 1250.3153,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.19509032,
+              "W": 0.98078525,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": -2436.2385,
+              "Y": -484.598,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": -0.19509032,
+              "W": 0.98078525,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": 2436.2385,
+              "Y": -484.598,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_09_50m90o": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_09_50m90o.module_ugc_Road_09_50m90o_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 5000.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.38268343,
+                  "W": 0.9238795,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -2201.2222,
+                  "Y": -883.41425,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 69.623505,
+                "Y": 1250.4766,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.33133796,
+                  "W": 0.94351214,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -1935.4752,
+                  "Y": -659.2291,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 280.2899,
+                "Y": 1252.7063,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.25628912,
+                  "W": 0.9666002,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -1575.4828,
+                  "Y": -420.98492,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 347.81677,
+                "Y": 1252.7064,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.18738134,
+                  "W": 0.9822872,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -1171.0746,
+                  "Y": -225.30217,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 278.35672,
+                "Y": 1251.9073,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.11753713,
+                  "W": 0.9930685,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -742.32074,
+                  "Y": -91.11254,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 347.81714,
+                "Y": 1252.7067,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.03926011,
+                  "W": 0.999229,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -249.48688,
+                  "Y": -13.055339,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 347.8167,
+                "Y": 1252.7064,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.03926011,
+                  "W": 0.999229,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 249.48688,
+                  "Y": -13.055339,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 347.8167,
+                "Y": 1252.7064,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.11753713,
+                  "W": 0.9930685,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 742.32074,
+                  "Y": -91.11254,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 347.81714,
+                "Y": 1252.7067,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.18738134,
+                  "W": 0.9822872,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 1171.0746,
+                  "Y": -225.30217,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 278.35672,
+                "Y": 1251.9073,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.25628912,
+                  "W": 0.9666002,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 1575.4828,
+                  "Y": -420.98492,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 347.81677,
+                "Y": 1252.7064,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.33133796,
+                  "W": 0.94351214,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 1935.4752,
+                  "Y": -659.2291,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 280.2899,
+                "Y": 1252.7063,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.38268343,
+                  "W": 0.9238795,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 2201.2222,
+                  "Y": -883.41425,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 69.623505,
+                "Y": 1250.4766,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.38268343,
+              "W": 0.9238795,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": -2250.7905,
+              "Y": -932.3085,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": -0.38268343,
+              "W": 0.9238795,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": 2250.7905,
+              "Y": -932.3085,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_10_Curve": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_10_Curve.module_ugc_Road_10_Curve_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 7853.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.01227154,
+                  "Z": 0.0,
+                  "W": 0.9999247,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 122.91541,
+                  "Y": 0.0,
+                  "Z": -6.9854884
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 122.70596,
+                "Y": 1250.0,
+                "Z": 10.000145
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.06132084,
+                  "Z": 0.0,
+                  "W": 0.9981181,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 612.3566,
+                  "Y": 0.0,
+                  "Z": 35.148163
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 367.8227,
+                "Y": 1250.0,
+                "Z": 16.02082
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.13458161,
+                  "Z": 0.0,
+                  "W": 0.9909025,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 1334.223,
+                  "Y": 0.0,
+                  "Z": 178.73674
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 367.82214,
+                "Y": 1250.0,
+                "Z": 16.021112
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.2071115,
+                  "Z": 0.0,
+                  "W": 0.9783173,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 2027.2073,
+                  "Y": 0.0,
+                  "Z": 426.6916
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 367.82263,
+                "Y": 1250.0,
+                "Z": 16.020855
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.27851963,
+                  "Z": 0.0,
+                  "W": 0.96043056,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0000001
+                },
+                "Translation": {
+                  "X": 2676.309,
+                  "Y": 0.0,
+                  "Z": 773.6436
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 367.8223,
+                "Y": 1250.0,
+                "Z": 16.02099
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.34841937,
+                  "Z": 0.0,
+                  "W": 0.93733877,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 3267.4766,
+                  "Y": 0.0,
+                  "Z": 1212.0839
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 367.8224,
+                "Y": 1250.0,
+                "Z": 16.02094
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.41642934,
+                  "Z": 0.0,
+                  "W": 0.90916806,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 3787.9126,
+                  "Y": 0.0,
+                  "Z": 1732.5206
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 367.82205,
+                "Y": 1250.0,
+                "Z": 16.020815
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.48218384,
+                  "Z": 0.0,
+                  "W": 0.8760701,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 4226.352,
+                  "Y": 0.0,
+                  "Z": 2323.688
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 367.8223,
+                "Y": 1250.0,
+                "Z": 16.02085
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.5453254,
+                  "Z": 0.0,
+                  "W": 0.8382244,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 4573.3037,
+                  "Y": 0.0,
+                  "Z": 2972.7898
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 367.82242,
+                "Y": 1250.0,
+                "Z": 16.020647
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.60551137,
+                  "Z": 0.0,
+                  "W": 0.7958367,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 4821.2573,
+                  "Y": 0.0,
+                  "Z": 3665.774
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 367.82187,
+                "Y": 1250.0,
+                "Z": 16.020952
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.66241616,
+                  "Z": 0.0,
+                  "W": 0.7491361,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0000001
+                },
+                "Translation": {
+                  "X": 4964.8447,
+                  "Y": 0.0,
+                  "Z": 4387.6396
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 367.82214,
+                "Y": 1250.0,
+                "Z": 16.021025
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.69837624,
+                  "Z": 0.0,
+                  "W": 0.71573085,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 5006.9814,
+                  "Y": 0.0,
+                  "Z": 4877.08
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 122.70556,
+                "Y": 1250.0,
+                "Z": 10.004156
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": -0.01227154,
+              "Z": 0.0,
+              "W": 0.9999247,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 1.2280614,
+              "Y": 0.0,
+              "Z": -49.98494
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": -0.69837624,
+              "Z": 0.0,
+              "W": 0.71573085,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 5049.985,
+              "Y": 0.0,
+              "Z": 4998.767
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_11_Curve": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_11_Curve.module_ugc_Road_11_Curve_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 10414.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": -0.38268343,
+                  "W": 0.9238795,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -4459.0625,
+                  "Y": 1822.544,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 59.815224,
+                "Y": 1250.3158,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.00235495,
+                  "Y": -0.00654114,
+                  "Z": -0.33873004,
+                  "W": 0.94085795,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -4008.316,
+                  "Y": 1430.1178,
+                  "Z": -6.900432
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 539.882,
+                "Y": 1257.8857,
+                "Z": 16.013462
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.03179754,
+                  "Y": -0.1162322,
+                  "Z": -0.26195028,
+                  "W": 0.9575286,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -3233.0156,
+                  "Y": 891.1854,
+                  "Z": 119.85916
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 609.6518,
+                "Y": 1257.8857,
+                "Z": 41.084335
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.0399602,
+                  "Y": -0.1971712,
+                  "Z": -0.18763274,
+                  "W": 0.96141595,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -2383.874,
+                  "Y": 470.22806,
+                  "Z": 443.69437
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 570.3625,
+                "Y": 1256.311,
+                "Z": 48.65443
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.02220785,
+                  "Y": -0.18763357,
+                  "Z": -0.1154204,
+                  "W": 0.9751813,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -1480.7098,
+                  "Y": 182.7002,
+                  "Z": 835.9877
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 628.96216,
+                "Y": 1257.886,
+                "Z": 46.393215
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.00315421,
+                  "Y": -0.08027979,
+                  "Z": -0.03913291,
+                  "W": 0.9959989,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -499.24957,
+                  "Y": 27.516338,
+                  "Z": 1128.2822
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 602.8265,
+                "Y": 1257.8859,
+                "Z": 38.100994
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.00315421,
+                  "Y": 0.08027979,
+                  "Z": 0.03913291,
+                  "W": 0.9959989,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 499.24957,
+                  "Y": 27.516338,
+                  "Z": 1128.2822
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 602.8265,
+                "Y": 1257.8859,
+                "Z": 38.100994
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.02220785,
+                  "Y": 0.18763357,
+                  "Z": 0.1154204,
+                  "W": 0.9751813,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 1480.7098,
+                  "Y": 182.7002,
+                  "Z": 835.9877
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 628.96216,
+                "Y": 1257.886,
+                "Z": 46.393215
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.03698388,
+                  "Y": 0.19775108,
+                  "Z": 0.1870215,
+                  "W": 0.96153504,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 2383.839,
+                  "Y": 470.25336,
+                  "Z": 443.6412
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 570.3625,
+                "Y": 1256.3368,
+                "Z": 48.654217
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.03179754,
+                  "Y": 0.1162322,
+                  "Z": 0.26195028,
+                  "W": 0.9575286,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 3233.0156,
+                  "Y": 891.1854,
+                  "Z": 119.85916
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 609.6518,
+                "Y": 1257.8857,
+                "Z": 41.084335
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.00235495,
+                  "Y": 0.00654114,
+                  "Z": 0.33873004,
+                  "W": 0.94085795,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 4008.316,
+                  "Y": 1430.1178,
+                  "Z": -6.900432
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 539.882,
+                "Y": 1257.8857,
+                "Z": 16.013462
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.38268343,
+                  "W": 0.9238795,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": 4459.0625,
+                  "Y": 1822.544,
+                  "Z": -10.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 59.815224,
+                "Y": 1250.3158,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": -0.38268343,
+              "W": 0.9238795,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": -4501.5815,
+              "Y": 1864.6165,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.38268343,
+              "W": 0.9238795,
+              "IsNormalized": true,
+              "Size": 0.99999994,
+              "SizeSquared": 0.99999994
+            },
+            "Translation": {
+              "X": 4501.5815,
+              "Y": 1864.6165,
+              "Z": -50.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_12_Curve": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_12_Curve.module_ugc_Road_12_Curve_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 7878.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.01227154,
+                  "Z": 0.0,
+                  "W": 0.9999247,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 122.91441,
+                  "Y": 9.7655,
+                  "Z": -6.9854884
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 122.70596,
+                "Y": 1259.7655,
+                "Z": 10.000145
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.00243634,
+                  "Y": -0.06127318,
+                  "Z": 0.03965581,
+                  "W": 0.99732995,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 612.3551,
+                  "Y": 48.8285,
+                  "Z": 35.148563
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 468.2352,
+                "Y": 1246.0616,
+                "Z": 16.02092
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.005347,
+                  "Y": -0.13447487,
+                  "Z": 0.03936921,
+                  "W": 0.9901202,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 1334.2205,
+                  "Y": 107.422005,
+                  "Z": 178.7376
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 468.23465,
+                "Y": 1246.0612,
+                "Z": 16.020746
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.00822855,
+                  "Y": -0.20694885,
+                  "Z": 0.03886844,
+                  "W": 0.9775447,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 2027.2039,
+                  "Y": 166.01544,
+                  "Z": 426.69196
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 468.23355,
+                "Y": 1246.0616,
+                "Z": 16.021019
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.01106575,
+                  "Y": -0.2782997,
+                  "Z": 0.03815846,
+                  "W": 0.9596722,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 2676.3054,
+                  "Y": 224.6095,
+                  "Z": 773.6442
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 468.23523,
+                "Y": 1246.0618,
+                "Z": 16.021414
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.01384289,
+                  "Y": -0.3481438,
+                  "Z": 0.03724104,
+                  "W": 0.93659884,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 3267.4724,
+                  "Y": 283.20352,
+                  "Z": 1212.0844
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 468.23505,
+                "Y": 1246.0616,
+                "Z": 16.020815
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.01654499,
+                  "Y": -0.41610056,
+                  "Z": 0.0361218,
+                  "W": 0.90845025,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 3787.9084,
+                  "Y": 341.7965,
+                  "Z": 1732.5208
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 468.23505,
+                "Y": 1246.0616,
+                "Z": 16.020618
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.01915715,
+                  "Y": -0.48180363,
+                  "Z": 0.03480619,
+                  "W": 0.8753781,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 4226.3477,
+                  "Y": 400.39053,
+                  "Z": 2323.688
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 468.2333,
+                "Y": 1246.0616,
+                "Z": 16.020851
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.02166607,
+                  "Y": -0.5448941,
+                  "Z": 0.03330317,
+                  "W": 0.8375631,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 4573.2993,
+                  "Y": 458.98453,
+                  "Z": 2972.789
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 468.23514,
+                "Y": 1246.0616,
+                "Z": 16.020868
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.02405723,
+                  "Y": -0.6050325,
+                  "Z": 0.031619,
+                  "W": 0.7952089,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 4821.254,
+                  "Y": 517.578,
+                  "Z": 3665.7742
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 468.2358,
+                "Y": 1246.0613,
+                "Z": 16.020586
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": -0.0263181,
+                  "Y": -0.6618927,
+                  "Z": 0.02976355,
+                  "W": 0.74854493,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 4964.843,
+                  "Y": 576.1716,
+                  "Z": 4387.642
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 468.2359,
+                "Y": 1246.0618,
+                "Z": 16.020842
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": -0.69837624,
+                  "Z": 0.0,
+                  "W": 0.71573085,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 5006.9766,
+                  "Y": 615.2345,
+                  "Z": 4877.0835
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 122.70596,
+                "Y": 1259.7655,
+                "Z": 10.000145
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": -0.01227154,
+              "Z": 0.0,
+              "W": 0.9999247,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 1.2270614,
+              "Y": 0.0,
+              "Z": -49.98494
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": -0.69837624,
+              "Z": 0.0,
+              "W": 0.71573085,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 5049.976,
+              "Y": 625.0,
+              "Z": 4998.771
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_13_U50m": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_13_U50m.module_ugc_Road_13_U50m_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 13781.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 1.0,
+                  "W": 0.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 500.002,
+                  "Y": -3749.6206,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.001,
+                "Y": 1249.6235,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.998143,
+                  "W": 0.06091418,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -458.91086,
+                  "Y": -3711.8853,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 612.0538,
+                "Y": 1259.1982,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.9807853,
+                  "W": 0.19509006,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -1430.0297,
+                  "Y": -3452.3933,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 733.7656,
+                "Y": 1263.9061,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.9456073,
+                  "W": 0.32531044,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -2301.1033,
+                  "Y": -2948.5881,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 612.1437,
+                "Y": 1259.0239,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.8986745,
+                  "W": 0.43861625,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -2948.5913,
+                  "Y": -2301.0996,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 612.1473,
+                "Y": 1259.0243,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.83146936,
+                  "W": 0.5555706,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -3452.3958,
+                  "Y": -1430.0244,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 733.7634,
+                "Y": 1263.9061,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.7491364,
+                  "W": 0.6624158,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -3712.093,
+                  "Y": -457.83984,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 612.1421,
+                "Y": 1259.0243,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.66241586,
+                  "W": 0.7491363,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -3712.093,
+                  "Y": 457.84406,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 612.1461,
+                "Y": 1259.0248,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.55557036,
+                  "W": 0.83146954,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -3452.394,
+                  "Y": 1430.0308,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 733.76294,
+                "Y": 1263.9061,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.43861574,
+                  "W": 0.8986747,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -2948.589,
+                  "Y": 2301.1038,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 612.1465,
+                "Y": 1259.0244,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.3253106,
+                  "W": 0.94560724,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0000001
+                },
+                "Translation": {
+                  "X": -2301.1003,
+                  "Y": 2948.592,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 612.143,
+                "Y": 1259.0247,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.19509079,
+                  "W": 0.9807852,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -1430.0305,
+                  "Y": 3452.3945,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 733.76044,
+                "Y": 1263.9058,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.06091462,
+                  "W": 0.99814296,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -458.91684,
+                  "Y": 3711.887,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 612.0549,
+                "Y": 1259.198,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 499.9985,
+                  "Y": 3749.6226,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.0015,
+                "Y": 1249.6235,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 1.0,
+              "W": 0.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 1000.002,
+              "Y": -3749.6206,
+              "Z": -40.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 999.9985,
+              "Y": 3749.6226,
+              "Z": -40.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "module_ugc_Road_14_U75m": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/module_ugc_Road_14_U75m.module_ugc_Road_14_U75m_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Common",
+        "Length": 17708.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Road",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 16,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 1.0,
+                  "W": 0.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 500.0,
+                  "Y": -4999.6187,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.0,
+                "Y": 1249.6235,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.9981368,
+                  "W": 0.06101563,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -611.07355,
+                  "Y": -4947.6436,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 765.06335,
+                "Y": 1263.7228,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.9807854,
+                  "W": 0.19508968,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -1905.7839,
+                  "Y": -4600.996,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 917.1697,
+                "Y": 1270.671,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.94560754,
+                  "W": 0.32530963,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -3067.1284,
+                  "Y": -3930.171,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 765.1685,
+                "Y": 1263.5361,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.89867455,
+                  "W": 0.43861604,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -3930.1672,
+                  "Y": -3067.1335,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 765.1544,
+                "Y": 1263.536,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.8314699,
+                  "W": 0.55556977,
+                  "IsNormalized": true,
+                  "Size": 0.99999994,
+                  "SizeSquared": 0.99999994
+                },
+                "Translation": {
+                  "X": -4600.99,
+                  "Y": -1905.801,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 917.1715,
+                "Y": 1270.6708,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.7491368,
+                  "W": 0.6624153,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -4947.8384,
+                  "Y": -610.2642,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 765.1636,
+                "Y": 1263.5364,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.6624162,
+                  "W": 0.749136,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -4947.8403,
+                  "Y": 610.25305,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 765.15515,
+                "Y": 1263.5364,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.55557024,
+                  "W": 0.8314696,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -4600.9937,
+                  "Y": 1905.7955,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 917.1868,
+                "Y": 1270.6709,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.43861607,
+                  "W": 0.89867455,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -3930.1655,
+                  "Y": 3067.1375,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 765.15125,
+                "Y": 1263.5363,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.32531044,
+                  "W": 0.94560724,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -3067.134,
+                  "Y": 3930.1685,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 765.1598,
+                "Y": 1263.5364,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.1950905,
+                  "W": 0.98078525,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -1905.7943,
+                  "Y": 4600.994,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 917.1749,
+                "Y": 1270.6707,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.06101644,
+                  "W": 0.99813676,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": -611.07556,
+                  "Y": 4947.6465,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 765.0675,
+                "Y": 1263.7229,
+                "Z": 10.0
+              }
+            },
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 499.999,
+                  "Y": 4999.6226,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.0,
+                "Y": 1249.6235,
+                "Z": 10.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": true,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 1.0,
+              "W": 0.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 999.9995,
+              "Y": -4999.6187,
+              "Z": -40.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 999.999,
+              "Y": 4999.6226,
+              "Z": -40.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 3000.0,
+            "Z": 0.0
+          },
+          "SupportTags": [
+            "Road"
+          ],
+          "RequiredSupportTags": []
+        }
+      },
+      "UGC_Test_Start_Attached": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/Module01.Module01_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Start",
+        "Length": 0.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Test",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 1,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.0,
+                "Y": 100.0,
+                "Z": 5.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": false,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 800.0,
+            "Z": 0.0
+          },
+          "SupportTags": [],
+          "RequiredSupportTags": [
+            "Road"
+          ]
+        }
+      },
+      "UGC_Test_End_Attached": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/Module03.Module03_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::End",
+        "Length": 0.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Test",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 1,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.0,
+                "Y": 100.0,
+                "Z": 5.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": false,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 800.0,
+            "Z": 0.0
+          },
+          "SupportTags": [],
+          "RequiredSupportTags": [
+            "Road"
+          ]
+        }
+      },
+      "UGC_Test_Checkpoint_Attached": {
+        "TrackModuleActor": {
+          "AssetPathName": "/Game/Blueprints/UGC/UGCTrackModules/Module02.Module02_C",
+          "SubPathString": ""
+        },
+        "TrackModuleType": "EUGCTrackModuleType::Checkpoint",
+        "Length": 1000.0,
+        "Placement": {
+          "bEnabled": true,
+          "Category": "UGC_Placement_Test",
+          "InventoryItemID": "None",
+          "MaxPlacedCount": 8,
+          "Boxes": [
+            {
+              "LocalTransform": {
+                "Rotation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0,
+                  "W": 1.0,
+                  "IsNormalized": true,
+                  "Size": 1.0,
+                  "SizeSquared": 1.0
+                },
+                "Translation": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Scale3D": {
+                  "X": 1.0,
+                  "Y": 1.0,
+                  "Z": 1.0
+                }
+              },
+              "Extent": {
+                "X": 500.0,
+                "Y": 100.0,
+                "Z": 5.0
+              }
+            }
+          ],
+          "bOverrideFocus": false,
+          "FocusOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "bHasDefaultPorts": false,
+          "Entrance": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": -500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Exit": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 500.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "DuplicateOffset": {
+            "X": 0.0,
+            "Y": 800.0,
+            "Z": 0.0
+          },
+          "SupportTags": [],
+          "RequiredSupportTags": [
+            "Road"
+          ]
+        }
       }
     }
   }

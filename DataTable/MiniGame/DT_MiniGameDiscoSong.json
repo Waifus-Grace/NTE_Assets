@@ -1,0 +1,609 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_MiniGameDiscoSong",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/MiniGame/DT_MiniGameDiscoSong",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'HTDiscoSongConfig'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "DiscoPractice_1": {
+        "SongId": "DiscoPractice_1",
+        "DurationSeconds": 40.0,
+        "SettlementDelaySeconds": 1.0,
+        "Rows": 5,
+        "Columns": 4,
+        "InitialCell": 12,
+        "BeatSections": [
+          {
+            "FirstBeatSeconds": 0.0,
+            "SecondsPerBeat": 0.5,
+            "Notes": [
+              {
+                "SpawnBeat": 0,
+                "CountdownBeats": 3,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 1,
+                "CountdownBeats": 7,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 2,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 5,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 9,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 13,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 17,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 21,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 25,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 29,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 33,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 37,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 41,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 45,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 49,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 53,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 57,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 61,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 65,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              }
+            ]
+          }
+        ],
+        "CountdownSeconds": 3.0,
+        "HitToleranceSeconds": 0.3,
+        "MaxInputLatencySeconds": 0.25,
+        "MoveIntervalSeconds": 0.08,
+        "BaseScore": 100,
+        "StepScore": 10,
+        "ComboScore": 5,
+        "ScoringComboLimit": 20,
+        "SmallClimaxCombo": 3,
+        "FeverScoreRequired": 700,
+        "LoopBoundarySeconds": 2.0,
+        "FeverCues": [
+          {
+            "Direction": "EHTDiscoDirection::Up",
+            "SpawnBeat": 1,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Right",
+            "SpawnBeat": 3,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Down",
+            "SpawnBeat": 5,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Left",
+            "SpawnBeat": 7,
+            "CountdownBeats": 2,
+            "SuccessScore": 1100
+          }
+        ]
+      },
+      "DiscoPractice_2": {
+        "SongId": "DiscoPractice_2",
+        "DurationSeconds": 40.0,
+        "SettlementDelaySeconds": 1.0,
+        "Rows": 5,
+        "Columns": 4,
+        "InitialCell": 12,
+        "BeatSections": [
+          {
+            "FirstBeatSeconds": 0.0,
+            "SecondsPerBeat": 0.5,
+            "Notes": [
+              {
+                "SpawnBeat": 0,
+                "CountdownBeats": 3,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 0,
+                "CountdownBeats": 7,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 1,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 5,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 9,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 13,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 17,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 21,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 25,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 29,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 33,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 37,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 41,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 45,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 49,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 53,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 57,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 61,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 65,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              }
+            ]
+          }
+        ],
+        "CountdownSeconds": 3.0,
+        "HitToleranceSeconds": 0.3,
+        "MaxInputLatencySeconds": 0.25,
+        "MoveIntervalSeconds": 0.08,
+        "BaseScore": 100,
+        "StepScore": 10,
+        "ComboScore": 5,
+        "ScoringComboLimit": 20,
+        "SmallClimaxCombo": 3,
+        "FeverScoreRequired": 700,
+        "LoopBoundarySeconds": 2.0,
+        "FeverCues": [
+          {
+            "Direction": "EHTDiscoDirection::Up",
+            "SpawnBeat": 1,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Right",
+            "SpawnBeat": 3,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Down",
+            "SpawnBeat": 5,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Left",
+            "SpawnBeat": 7,
+            "CountdownBeats": 2,
+            "SuccessScore": 1100
+          }
+        ]
+      },
+      "DiscoPractice_3": {
+        "SongId": "DiscoPractice_3",
+        "DurationSeconds": 40.0,
+        "SettlementDelaySeconds": 1.0,
+        "Rows": 5,
+        "Columns": 4,
+        "InitialCell": 12,
+        "BeatSections": [
+          {
+            "FirstBeatSeconds": 0.0,
+            "SecondsPerBeat": 0.5,
+            "Notes": [
+              {
+                "SpawnBeat": 0,
+                "CountdownBeats": 3,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 0,
+                "CountdownBeats": 7,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 1,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 5,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 9,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 13,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 17,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 21,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 25,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 29,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 33,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 37,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 41,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 45,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 49,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 53,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 57,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 61,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 65,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              }
+            ]
+          }
+        ],
+        "CountdownSeconds": 3.0,
+        "HitToleranceSeconds": 0.3,
+        "MaxInputLatencySeconds": 0.25,
+        "MoveIntervalSeconds": 0.08,
+        "BaseScore": 100,
+        "StepScore": 10,
+        "ComboScore": 5,
+        "ScoringComboLimit": 20,
+        "SmallClimaxCombo": 3,
+        "FeverScoreRequired": 700,
+        "LoopBoundarySeconds": 2.0,
+        "FeverCues": [
+          {
+            "Direction": "EHTDiscoDirection::Up",
+            "SpawnBeat": 1,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Right",
+            "SpawnBeat": 3,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Down",
+            "SpawnBeat": 5,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Left",
+            "SpawnBeat": 7,
+            "CountdownBeats": 2,
+            "SuccessScore": 1100
+          }
+        ]
+      },
+      "DiscoPractice_4": {
+        "SongId": "DiscoPractice_4",
+        "DurationSeconds": 40.0,
+        "SettlementDelaySeconds": 1.0,
+        "Rows": 5,
+        "Columns": 4,
+        "InitialCell": 12,
+        "BeatSections": [
+          {
+            "FirstBeatSeconds": 0.0,
+            "SecondsPerBeat": 0.5,
+            "Notes": [
+              {
+                "SpawnBeat": 0,
+                "CountdownBeats": 3,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 0,
+                "CountdownBeats": 7,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 1,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 5,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 9,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 13,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 17,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 21,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 25,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 29,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 33,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 37,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 41,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 45,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 49,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 53,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 57,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 61,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              },
+              {
+                "SpawnBeat": 65,
+                "CountdownBeats": 10,
+                "DistanceFromPrevious": 2
+              }
+            ]
+          }
+        ],
+        "CountdownSeconds": 3.0,
+        "HitToleranceSeconds": 0.3,
+        "MaxInputLatencySeconds": 0.25,
+        "MoveIntervalSeconds": 0.08,
+        "BaseScore": 100,
+        "StepScore": 10,
+        "ComboScore": 5,
+        "ScoringComboLimit": 20,
+        "SmallClimaxCombo": 3,
+        "FeverScoreRequired": 700,
+        "LoopBoundarySeconds": 2.0,
+        "FeverCues": [
+          {
+            "Direction": "EHTDiscoDirection::Up",
+            "SpawnBeat": 1,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Right",
+            "SpawnBeat": 3,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Down",
+            "SpawnBeat": 5,
+            "CountdownBeats": 2,
+            "SuccessScore": 100
+          },
+          {
+            "Direction": "EHTDiscoDirection::Left",
+            "SpawnBeat": 7,
+            "CountdownBeats": 2,
+            "SuccessScore": 1100
+          }
+        ]
+      }
+    }
+  }
+]

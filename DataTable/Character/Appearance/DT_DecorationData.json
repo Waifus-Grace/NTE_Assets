@@ -19,17 +19,21 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_8_Name",
           "SourceString": "小小的朋友",
-          "LocalizedString": "Tiny Friend"
+          "LocalizedString": "小小的朋友"
         },
         "Quality": "EItemQuality::ITEM_QUALITY_PURPLE",
         "Desc": {
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_8_Desc",
           "SourceString": "一个人出门太寂寞了，带上这个吧！",
-          "LocalizedString": "Going out on your own sounds lonely. Take this with you!"
+          "LocalizedString": "一个人出门太寂寞了，带上这个吧！"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_8.432_Pendant_8",
+          "SubPathString": ""
+        },
+        "NameBg": {
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "PreviewActor": {
@@ -595,6 +599,43 @@
               "FashionReplacementRuleSetMap": [],
               "ForbidFashions": []
             }
+          },
+          {
+            "Key": "1078",
+            "Value": {
+              "TransformData": {
+                "MeshTransformMap": [
+                  {
+                    "Key": "bodyfront",
+                    "Value": {
+                      "Rotation": {
+                        "X": 0.6653265,
+                        "Y": -0.11731501,
+                        "Z": 0.7260764,
+                        "W": 0.12802687,
+                        "IsNormalized": true,
+                        "Size": 0.99999994,
+                        "SizeSquared": 0.99999994
+                      },
+                      "Translation": {
+                        "X": -6.0,
+                        "Y": 8.881784E-15,
+                        "Z": -38.0
+                      },
+                      "Scale3D": {
+                        "X": 1.5,
+                        "Y": 1.5,
+                        "Z": 1.5
+                      }
+                    }
+                  }
+                ],
+                "SocketNameMap": []
+              },
+              "FashionMap": [],
+              "FashionReplacementRuleSetMap": [],
+              "ForbidFashions": []
+            }
           }
         ],
         "ReplacementRuleSet": {
@@ -610,12 +651,14 @@
           },
           "MeshMaterials": []
         },
+        "ColorDatas": [],
+        "EmojiIds": [],
         "SourceID": "None",
         "SourceText": {
           "TableId": "/Game/Text/ST_Output.ST_Output",
           "Key": "CumLottery_name",
           "SourceString": "「集市分福」活动获得",
-          "LocalizedString": "Fortune's Bounty Event Reward"
+          "LocalizedString": "「集市分福」活动获得"
         },
         "SourceLockText": {
           "CultureInvariantString": null
@@ -630,17 +673,21 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_9_Name",
           "SourceString": "射手之眼",
-          "LocalizedString": "Eagle Eye"
+          "LocalizedString": "射手之眼"
         },
         "Quality": "EItemQuality::ITEM_QUALITY_PURPLE",
         "Desc": {
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_9_Desc",
           "SourceString": "某个电子游戏中提高命中率的酷炫装备。",
-          "LocalizedString": "A cool piece of gear from some video game that boosts accuracy."
+          "LocalizedString": "某个电子游戏中提高命中率的酷炫装备。"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_9.432_Pendant_9",
+          "SubPathString": ""
+        },
+        "NameBg": {
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "PreviewActor": {
@@ -713,7 +760,8 @@
                 "Effect": {
                   "AssetPathName": "/Game/FX/Nia/Scene/DeadNumber/NS_Pendant_01.NS_Pendant_01",
                   "SubPathString": ""
-                }
+                },
+                "EffectComponentTags": []
               }
             ]
           }
@@ -1103,18 +1151,20 @@
           },
           "MeshMaterials": []
         },
+        "ColorDatas": [],
+        "EmojiIds": [],
         "SourceID": "None",
         "SourceText": {
           "TableId": "/Game/Text/ST_Output.ST_Output",
           "Key": "Giftpackage_RMB",
           "SourceString": "商城礼包获取",
-          "LocalizedString": "Via Mall - Bundles"
+          "LocalizedString": "商城礼包获取"
         },
         "SourceLockText": {
           "TableId": "/Game/Text/ST_Output.ST_Output",
           "Key": "Giftpackage_RMB",
           "SourceString": "商城礼包获取",
-          "LocalizedString": "Via Mall - Bundles"
+          "LocalizedString": "商城礼包获取"
         },
         "IsCharacterShow": true,
         "IsCheckLimitTime": true
@@ -1126,17 +1176,21 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_1_Name",
           "SourceString": "明日之星",
-          "LocalizedString": "Tomorrow's Star"
+          "LocalizedString": "明日之星"
         },
         "Quality": "EItemQuality::ITEM_QUALITY_PURPLE",
         "Desc": {
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_1_Desc",
           "SourceString": "此刻，站在聚光灯的中心，光环为你加冕。",
-          "LocalizedString": "Standing in the center of the spotlight, a halo crowns you."
+          "LocalizedString": "此刻，站在聚光灯的中心，光环为你加冕。"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_1.432_Pendant_1",
+          "SubPathString": ""
+        },
+        "NameBg": {
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "PreviewActor": {
@@ -2006,6 +2060,80 @@
               "FashionReplacementRuleSetMap": [],
               "ForbidFashions": []
             }
+          },
+          {
+            "Key": "1078",
+            "Value": {
+              "TransformData": {
+                "MeshTransformMap": [
+                  {
+                    "Key": "head",
+                    "Value": {
+                      "Rotation": {
+                        "X": -0.6963642,
+                        "Y": -0.1227878,
+                        "Z": -0.6963642,
+                        "W": 0.1227878,
+                        "IsNormalized": true,
+                        "Size": 0.99999994,
+                        "SizeSquared": 0.99999994
+                      },
+                      "Translation": {
+                        "X": 8.0,
+                        "Y": -2.0,
+                        "Z": -4.1744386E-14
+                      },
+                      "Scale3D": {
+                        "X": 0.9,
+                        "Y": 0.9,
+                        "Z": 0.9
+                      }
+                    }
+                  }
+                ],
+                "SocketNameMap": []
+              },
+              "FashionMap": [],
+              "FashionReplacementRuleSetMap": [],
+              "ForbidFashions": []
+            }
+          },
+          {
+            "Key": "1044",
+            "Value": {
+              "TransformData": {
+                "MeshTransformMap": [
+                  {
+                    "Key": "head",
+                    "Value": {
+                      "Rotation": {
+                        "X": -0.6903455,
+                        "Y": -0.15304592,
+                        "Z": -0.6903455,
+                        "W": 0.15304592,
+                        "IsNormalized": true,
+                        "Size": 1.0,
+                        "SizeSquared": 1.0
+                      },
+                      "Translation": {
+                        "X": 4.0,
+                        "Y": 0.0,
+                        "Z": 0.0
+                      },
+                      "Scale3D": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                      }
+                    }
+                  }
+                ],
+                "SocketNameMap": []
+              },
+              "FashionMap": [],
+              "FashionReplacementRuleSetMap": [],
+              "ForbidFashions": []
+            }
           }
         ],
         "ReplacementRuleSet": {
@@ -2021,12 +2149,14 @@
           },
           "MeshMaterials": []
         },
+        "ColorDatas": [],
+        "EmojiIds": [],
         "SourceID": "DecorationShop",
         "SourceText": {
           "TableId": "/Game/Text/ST_Output.ST_Output",
           "Key": "FashionShop",
           "SourceString": "商城购买获取",
-          "LocalizedString": "Purchase from Mall"
+          "LocalizedString": "商城购买获取"
         },
         "SourceLockText": {
           "CultureInvariantString": null
@@ -2041,17 +2171,21 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_2_Name",
           "SourceString": "舞台中心",
-          "LocalizedString": "Position Zero"
+          "LocalizedString": "舞台中心"
         },
         "Quality": "EItemQuality::ITEM_QUALITY_PURPLE",
         "Desc": {
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_2_Desc",
           "SourceString": "今夜的灯多亮了一个像素点。",
-          "LocalizedString": "Tonight, the lights shine one pixel brighter."
+          "LocalizedString": "今夜的灯多亮了一个像素点。"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_2.432_Pendant_2",
+          "SubPathString": ""
+        },
+        "NameBg": {
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "PreviewActor": {
@@ -2925,6 +3059,80 @@
               ],
               "ForbidFashions": []
             }
+          },
+          {
+            "Key": "1078",
+            "Value": {
+              "TransformData": {
+                "MeshTransformMap": [
+                  {
+                    "Key": "head",
+                    "Value": {
+                      "Rotation": {
+                        "X": 0.70710677,
+                        "Y": -4.3297803E-17,
+                        "Z": 0.70710677,
+                        "W": 4.3297803E-17,
+                        "IsNormalized": true,
+                        "Size": 0.99999994,
+                        "SizeSquared": 0.99999994
+                      },
+                      "Translation": {
+                        "X": 1.5,
+                        "Y": 1.3,
+                        "Z": -1.3322676E-15
+                      },
+                      "Scale3D": {
+                        "X": 1.05,
+                        "Y": 1.05,
+                        "Z": 1.05
+                      }
+                    }
+                  }
+                ],
+                "SocketNameMap": []
+              },
+              "FashionMap": [],
+              "FashionReplacementRuleSetMap": [],
+              "ForbidFashions": []
+            }
+          },
+          {
+            "Key": "1044",
+            "Value": {
+              "TransformData": {
+                "MeshTransformMap": [
+                  {
+                    "Key": "head",
+                    "Value": {
+                      "Rotation": {
+                        "X": 0.70710677,
+                        "Y": -4.3297803E-17,
+                        "Z": 0.70710677,
+                        "W": 4.3297803E-17,
+                        "IsNormalized": true,
+                        "Size": 0.99999994,
+                        "SizeSquared": 0.99999994
+                      },
+                      "Translation": {
+                        "X": -1.5,
+                        "Y": 0.5,
+                        "Z": 0.0
+                      },
+                      "Scale3D": {
+                        "X": 1.1,
+                        "Y": 1.1,
+                        "Z": 1.1
+                      }
+                    }
+                  }
+                ],
+                "SocketNameMap": []
+              },
+              "FashionMap": [],
+              "FashionReplacementRuleSetMap": [],
+              "ForbidFashions": []
+            }
           }
         ],
         "ReplacementRuleSet": {
@@ -2940,12 +3148,14 @@
           },
           "MeshMaterials": []
         },
+        "ColorDatas": [],
+        "EmojiIds": [],
         "SourceID": "DecorationShop",
         "SourceText": {
           "TableId": "/Game/Text/ST_Output.ST_Output",
           "Key": "FashionShop",
           "SourceString": "商城购买获取",
-          "LocalizedString": "Purchase from Mall"
+          "LocalizedString": "商城购买获取"
         },
         "SourceLockText": {
           "CultureInvariantString": null
@@ -2960,17 +3170,21 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_3_Name",
           "SourceString": "晦夜",
-          "LocalizedString": "Moonless Night"
+          "LocalizedString": "晦夜"
         },
         "Quality": "EItemQuality::ITEM_QUALITY_PURPLE",
         "Desc": {
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_3_Desc",
           "SourceString": "夜色沉沉如水。",
-          "LocalizedString": "Night, murky and still as water."
+          "LocalizedString": "夜色沉沉如水。"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_3.432_Pendant_3",
+          "SubPathString": ""
+        },
+        "NameBg": {
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "PreviewActor": {
@@ -3670,12 +3884,14 @@
           },
           "MeshMaterials": []
         },
+        "ColorDatas": [],
+        "EmojiIds": [],
         "SourceID": "Tycoon_Pukaland",
         "SourceText": {
           "TableId": "/Game/Text/ST_Output.ST_Output",
           "Key": "Tycoon_Pukaland",
           "SourceString": "噗卡计划等级奖励",
-          "LocalizedString": "Puka Membership Program Level Rewards"
+          "LocalizedString": "噗卡计划等级奖励"
         },
         "SourceLockText": {
           "CultureInvariantString": null
@@ -3690,17 +3906,21 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_4_Name",
           "SourceString": "头等奖",
-          "LocalizedString": "Grand Prize"
+          "LocalizedString": "头等奖"
         },
         "Quality": "EItemQuality::ITEM_QUALITY_PURPLE",
         "Desc": {
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_4_Desc",
           "SourceString": "欢迎光临「午夜」猫……人……猫……报刊亭！",
-          "LocalizedString": "Welcome to \"The Midnight\" Cat… Er, human… N-no, cat… newsstand!"
+          "LocalizedString": "欢迎光临「午夜」猫……人……猫……报刊亭！"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_4.432_Pendant_4",
+          "SubPathString": ""
+        },
+        "NameBg": {
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "PreviewActor": {
@@ -5348,12 +5568,14 @@
           },
           "MeshMaterials": []
         },
+        "ColorDatas": [],
+        "EmojiIds": [],
         "SourceID": "Tycoon_Pukaland",
         "SourceText": {
           "TableId": "/Game/Text/ST_Output.ST_Output",
           "Key": "Tycoon_Pukaland",
           "SourceString": "噗卡计划等级奖励",
-          "LocalizedString": "Puka Membership Program Level Rewards"
+          "LocalizedString": "噗卡计划等级奖励"
         },
         "SourceLockText": {
           "CultureInvariantString": null
@@ -5368,17 +5590,21 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_5_Name",
           "SourceString": "大智慧",
-          "LocalizedString": "Big Brains"
+          "LocalizedString": "大智慧"
         },
         "Quality": "EItemQuality::ITEM_QUALITY_PURPLE",
         "Desc": {
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_5_Desc",
           "SourceString": "这也是计划的一环。",
-          "LocalizedString": "All a part of the plan."
+          "LocalizedString": "这也是计划的一环。"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_5.432_Pendant_5",
+          "SubPathString": ""
+        },
+        "NameBg": {
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "PreviewActor": {
@@ -6120,12 +6346,14 @@
           },
           "MeshMaterials": []
         },
+        "ColorDatas": [],
+        "EmojiIds": [],
         "SourceID": "PukalandTicketShop",
         "SourceText": {
           "TableId": "/Game/Text/ST_Output.ST_Output",
           "Key": "PukalandTicketShop",
           "SourceString": "奇遇补给站（噗卡乐园）",
-          "LocalizedString": "Journey Savepoint (Pukaland)"
+          "LocalizedString": "奇遇补给站（噗卡乐园）"
         },
         "SourceLockText": {
           "CultureInvariantString": null
@@ -6140,17 +6368,21 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_6_Name",
           "SourceString": "夜色斑斓",
-          "LocalizedString": "Neon Nights"
+          "LocalizedString": "夜色斑斓"
         },
         "Quality": "EItemQuality::ITEM_QUALITY_PURPLE",
         "Desc": {
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_6_Desc",
           "SourceString": "月亮是最闪耀的灯球。",
-          "LocalizedString": "The moon: the brightest disco ball of all."
+          "LocalizedString": "月亮是最闪耀的灯球。"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_6.432_Pendant_6",
+          "SubPathString": ""
+        },
+        "NameBg": {
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "PreviewActor": {
@@ -7136,6 +7368,43 @@
               "FashionReplacementRuleSetMap": [],
               "ForbidFashions": []
             }
+          },
+          {
+            "Key": "1044",
+            "Value": {
+              "TransformData": {
+                "MeshTransformMap": [
+                  {
+                    "Key": "head",
+                    "Value": {
+                      "Rotation": {
+                        "X": 0.70710677,
+                        "Y": -4.3297803E-17,
+                        "Z": 0.70710677,
+                        "W": 4.3297803E-17,
+                        "IsNormalized": true,
+                        "Size": 0.99999994,
+                        "SizeSquared": 0.99999994
+                      },
+                      "Translation": {
+                        "X": -2.0,
+                        "Y": 0.0,
+                        "Z": 0.0
+                      },
+                      "Scale3D": {
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                      }
+                    }
+                  }
+                ],
+                "SocketNameMap": []
+              },
+              "FashionMap": [],
+              "FashionReplacementRuleSetMap": [],
+              "ForbidFashions": []
+            }
           }
         ],
         "ReplacementRuleSet": {
@@ -7151,12 +7420,14 @@
           },
           "MeshMaterials": []
         },
+        "ColorDatas": [],
+        "EmojiIds": [],
         "SourceID": "DecorationShop",
         "SourceText": {
           "TableId": "/Game/Text/ST_Output.ST_Output",
           "Key": "FashionShop",
           "SourceString": "商城购买获取",
-          "LocalizedString": "Purchase from Mall"
+          "LocalizedString": "商城购买获取"
         },
         "SourceLockText": {
           "CultureInvariantString": null
@@ -7171,17 +7442,21 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_7_Name",
           "SourceString": "鸫鸫鸫",
-          "LocalizedString": "Knockingbird"
+          "LocalizedString": "鸫鸫鸫"
         },
         "Quality": "EItemQuality::ITEM_QUALITY_PURPLE",
         "Desc": {
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Pendant_7_Desc",
           "SourceString": "乌鸫抓到了超级大的谕石！",
-          "LocalizedString": "Blackbird just snagged a huge Oracle Stone!"
+          "LocalizedString": "乌鸫抓到了超级大的谕石！"
         },
         "icon": {
           "AssetPathName": "/Game/UI/UI/Appearance/Pendant/432_Pendant_7.432_Pendant_7",
+          "SubPathString": ""
+        },
+        "NameBg": {
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "PreviewActor": {
@@ -7956,12 +8231,14 @@
           },
           "MeshMaterials": []
         },
+        "ColorDatas": [],
+        "EmojiIds": [],
         "SourceID": "None",
         "SourceText": {
           "TableId": "/Game/Text/ST_Output.ST_Output",
           "Key": "Pendant_7_route",
           "SourceString": "「命运的第三条岸」成就获得",
-          "LocalizedString": "Beyond the Forks of Fate Achievement Reward"
+          "LocalizedString": "「命运的第三条岸」成就获得"
         },
         "SourceLockText": {
           "CultureInvariantString": null

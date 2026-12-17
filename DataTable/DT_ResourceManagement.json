@@ -1,0 +1,129 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_ResourceManagement",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/DT_ResourceManagement",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'HTManagedResourceRow'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "Resource_6": {
+        "UnlockQuestID": "L110355",
+        "ResourceName": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Scene_102_120",
+          "SourceString": "1.2「勇者斗赤龙」版本场景资源",
+          "LocalizedString": "1.2「勇者斗赤龙」版本场景资源"
+        },
+        "ResourceType": "EHTManagedResourceType::Scene",
+        "RequiredByScenes": [
+          "EHTManagedResourceScene::Scene999"
+        ]
+      },
+      "Resource_8": {
+        "UnlockQuestID": "q110901",
+        "ResourceName": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Scene_102_130",
+          "SourceString": "1.3「雾巢游戏」版本场景资源",
+          "LocalizedString": "1.3「雾巢游戏」版本场景资源"
+        },
+        "ResourceType": "EHTManagedResourceType::Scene",
+        "RequiredByScenes": []
+      },
+      "Resource_10": {
+        "UnlockQuestID": "q110601",
+        "ResourceName": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Scene_102_110",
+          "SourceString": "1.1「游梦洄廊」版本场景资源",
+          "LocalizedString": "1.1「游梦洄廊」版本场景资源"
+        },
+        "ResourceType": "EHTManagedResourceType::Scene",
+        "RequiredByScenes": []
+      },
+      "Resource_11": {
+        "UnlockQuestID": "q110137",
+        "ResourceName": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Scene_102_101",
+          "SourceString": "1.0「月光当铺」场景资源",
+          "LocalizedString": "1.0「月光当铺」场景资源"
+        },
+        "ResourceType": "EHTManagedResourceType::Scene",
+        "RequiredByScenes": []
+      },
+      "Sound_102_110": {
+        "UnlockQuestID": "q110601",
+        "ResourceName": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Sound_102_110",
+          "SourceString": "1.1版本「游梦洄廊」正篇剧情语音资源",
+          "LocalizedString": "1.1版本「游梦洄廊」正篇剧情语音资源"
+        },
+        "ResourceType": "EHTManagedResourceType::Voice",
+        "RequiredByScenes": []
+      },
+      "Sound_102_120": {
+        "UnlockQuestID": "L110355",
+        "ResourceName": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Sound_102_120",
+          "SourceString": "1.2版本「勇者斗赤龙」正篇剧情语音资源",
+          "LocalizedString": "1.2版本「勇者斗赤龙」正篇剧情语音资源"
+        },
+        "ResourceType": "EHTManagedResourceType::Voice",
+        "RequiredByScenes": []
+      },
+      "Sound_102_130": {
+        "UnlockQuestID": "q110901",
+        "ResourceName": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Sound_102_130",
+          "SourceString": "1.3版本「雾巢游戏」正篇剧情语音资源",
+          "LocalizedString": "1.3版本「雾巢游戏」正篇剧情语音资源"
+        },
+        "ResourceType": "EHTManagedResourceType::Voice",
+        "RequiredByScenes": []
+      },
+      "Sound_102_140": {
+        "UnlockQuestID": "q111001",
+        "ResourceName": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Sound_102_140",
+          "SourceString": "1.4版本「魔女版本」正篇剧情语音资源",
+          "LocalizedString": "1.4版本「魔女版本」正篇剧情语音资源"
+        },
+        "ResourceType": "EHTManagedResourceType::Voice",
+        "RequiredByScenes": []
+      },
+      "Sound_102_145": {
+        "UnlockQuestID": "L110448_h1",
+        "ResourceName": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Sound_102_145",
+          "SourceString": "1.45版本「致那一天的我们」番外剧情语音资源",
+          "LocalizedString": "1.45版本「致那一天的我们」番外剧情语音资源"
+        },
+        "ResourceType": "EHTManagedResourceType::Voice",
+        "RequiredByScenes": []
+      },
+      "Sound_102_150": {
+        "UnlockQuestID": "q111088",
+        "ResourceName": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Sound_102_150",
+          "SourceString": "1.5版本「再会于数海」版本语音资源",
+          "LocalizedString": "1.5版本「再会于数海」版本语音资源"
+        },
+        "ResourceType": "EHTManagedResourceType::Voice",
+        "RequiredByScenes": []
+      }
+    }
+  }
+]

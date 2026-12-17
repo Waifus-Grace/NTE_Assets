@@ -7,145 +7,249 @@
     "Package": "/Game/DataTable/NoteBook/DT_NoteBookStaticArticle_DisplayOnly",
     "Properties": {
       "RowStruct": {
-        "ObjectName": "Class'NoteBookStaticArticle'",
+        "ObjectName": "Class'NoteBookStaticArticleDisplayOnly'",
         "ObjectPath": "/Script/HTGame"
-      }
+      },
+      "ImportKeyField": "RowName"
     },
     "Rows": {
       "TestArticle": {
         "NPCID": "TestArticleNPC",
         "ArticleType": "EHTNoteBookPostListType::Created",
-        "StartDateTime": {
-          "MainlandTime": {
-            "Year": 1,
-            "Month": 1,
-            "Day": 1,
-            "Hour": 0,
-            "minute": 0,
-            "Second": 0
-          },
-          "OverseaTime": {
-            "Year": 1,
-            "Month": 1,
-            "Day": 1,
-            "Hour": 0,
-            "minute": 0,
-            "Second": 0
-          },
-          "OverseaUseUTCTime": true
-        },
-        "EndDateTime": {
-          "MainlandTime": {
-            "Year": 1,
-            "Month": 1,
-            "Day": 1,
-            "Hour": 0,
-            "minute": 0,
-            "Second": 0
-          },
-          "OverseaTime": {
-            "Year": 1,
-            "Month": 1,
-            "Day": 1,
-            "Hour": 0,
-            "minute": 0,
-            "Second": 0
-          },
-          "OverseaUseUTCTime": true
-        },
-        "UnlockQuestID": "None",
         "ArticleInfo": {
-          "feedType": 0,
           "articleItem": {
             "articleId": 0,
-            "uid": 0,
-            "UserId": "123_119592",
-            "RoleId": "122500",
-            "Type": 1,
-            "Title": "呗果是啥  111",
             "staticTitle": {
               "TableId": "/Game/Text/Bagel/ST_Bagel_TitleContent.ST_Bagel_TitleContent",
               "Key": "Bagel_T016_001",
               "SourceString": "这是一个女仆咖啡厅的repo",
-              "LocalizedString": "Maid Cafe Review"
+              "LocalizedString": "这是一个女仆咖啡厅的repo"
             },
-            "Content": "万字长文  111",
             "staticContent": {
               "TableId": "/Game/Text/Bagel/ST_Bagel_TitleContent.ST_Bagel_TitleContent",
               "Key": "Bagel_NPCB016_001",
               "SourceString": "更确切地说应该是咖啡厅＋棋牌室的结合吧……？不管了先上结论：本宅这辈子花的最值的一笔方斯！\n一进门就有超可爱的女仆姐姐摇铃欢迎，瞬间被治愈到了(*////▽////*)社恐也完全不用担心会找不到话题，她们会主动带动气氛的，绝对不会冷场。\n餐饮可以打五星！据说这里的咖啡和甜品都施了爱心魔法，所以都变得超美味！还可以边吃边欣赏店里的舞台演出，我们阿宅有自己的驻唱场！\n不过特色果然还是麻将环节！堪称本店的灵魂所在！非常推荐想认真较量的朋友来上两局，我自认牌技挺不错，拼尽全力也没能赢过女仆长大人qwq不过输了也会有温柔的女仆姐姐送上鼓励，不用担心被嘲笑，所以对新手也很友好。总而言之，无论输赢都能玩得超开心~\n\n唯一有点意外的是，打麻将时大家一认真起来，表情就会变得莫名的可怕……果然真正想赢的人脸上是不会有笑容的！",
-              "LocalizedString": "Well, it's more like a café + game room combo…? Anyway, I'll cut to the chase: it was the best spent Fons in my life!\nThe moment I walked in, a super cute maid sister greeted me ringing a bell, and I was instantly healed (*////▽////*) Even if you're super shy, you don't have to worry about running out of things to say—they'll take the lead and keep the convo going so it never gets awkward.\nThe food gets five stars too! I heard the coffee and desserts here are all blessed with heart magic, which is why they're ridiculously delicious! You can eat as you watch live stage performances too—us otaku finally have our own live spot!\nBut the real highlight is definitely the mahjong! It's the heart and soul of this place! I'd seriously recommend coming by if you want a real match or two. I'd say I'm pretty good at mahjong, but even giving it my all, I still couldn't beat the Head Maid qwq. Still, even if you lose, a gentle maid sister will cheer you up, so you don't have to worry about being laughed at—it's really newbie-friendly too. Long story short, win or lose, you'll have an absolute blast~\n\nThe only thing that caught me off guard was that once everyone gets serious about mahjong, their expressions look terrifying... As expected, people who really want to win don't have smiles on their faces!"
+              "LocalizedString": "更确切地说应该是咖啡厅＋棋牌室的结合吧……？不管了先上结论：本宅这辈子花的最值的一笔方斯！\n一进门就有超可爱的女仆姐姐摇铃欢迎，瞬间被治愈到了(*////▽////*)社恐也完全不用担心会找不到话题，她们会主动带动气氛的，绝对不会冷场。\n餐饮可以打五星！据说这里的咖啡和甜品都施了爱心魔法，所以都变得超美味！还可以边吃边欣赏店里的舞台演出，我们阿宅有自己的驻唱场！\n不过特色果然还是麻将环节！堪称本店的灵魂所在！非常推荐想认真较量的朋友来上两局，我自认牌技挺不错，拼尽全力也没能赢过女仆长大人qwq不过输了也会有温柔的女仆姐姐送上鼓励，不用担心被嘲笑，所以对新手也很友好。总而言之，无论输赢都能玩得超开心~\n\n唯一有点意外的是，打麻将时大家一认真起来，表情就会变得莫名的可怕……果然真正想赢的人脸上是不会有笑容的！"
             },
             "imgItems": [
               {
                 "URL": "",
-                "Width": 1024,
-                "Height": 1024,
+                "Width": 1920,
+                "Height": 1080,
                 "StaticImage": {
-                  "AssetPathName": "/Game/Maps_4N/Characters/Monster/mon_65/ter/T_mon_65_d.T_mon_65_d",
+                  "AssetPathName": "/Game/UI/UI/NoteBook/NoteImage/YH_UI_bagel_picture_03.YH_UI_bagel_picture_03",
+                  "SubPathString": ""
+                },
+                "StaticMaleImage": {
+                  "AssetPathName": "",
                   "SubPathString": ""
                 }
               }
             ],
-            "likeCount": 9999,
-            "commentCount": 0,
-            "viewCount": 0,
-            "collectCount": 432,
-            "isLiked": true,
-            "isCollected": false,
-            "showStatus": 0,
-            "visibleScope": 0,
-            "tagItems": [],
-            "Snapshot": {
-              "URL": "",
-              "Width": 1920,
-              "Height": 1080,
-              "StaticImage": {
-                "AssetPathName": "",
-                "SubPathString": ""
-              }
-            },
-            "Video": "",
-            "staticVideoPath": "",
-            "bIsStaticVideo": false,
             "CreateTime": 0
-          },
-          "staticArticle": true
+          }
         },
         "CommentData": [
           {
-            "uid": 0,
-            "UserId": "",
             "RoleId": "TestArticleNPC2",
-            "articleId": 0,
-            "commentId": 1,
-            "TargetType": 0,
-            "userIpAttribution": "",
-            "Content": "",
             "staticContent": {
               "TableId": "/Game/Text/Bagel/ST_Bagel_Reply.ST_Bagel_Reply",
               "Key": "Bagel_NPCB016_001_001",
               "SourceString": "码住了，等休息日我也要去玩。",
-              "LocalizedString": "Saved. I'll play on my day off."
+              "LocalizedString": "码住了，等休息日我也要去玩。"
             },
-            "likeCount": 0,
-            "commentCount": 0,
-            "Level": 0,
-            "floor": 0,
-            "score": 0,
-            "isHot": 0,
-            "visibilityType": 0,
-            "IsVisible": 0,
-            "isLike": 0,
-            "isHostLike": false,
-            "CreateTime": "",
             "createDateTime": 0,
-            "createDateSec": 0,
             "isHost": false
           }
-        ],
-        "bHiddenInGame": true,
-        "TotalWeight": 0
+        ]
+      },
+      "PukaInsider_Pic_1": {
+        "NPCID": "Bagel_109_Name",
+        "ArticleType": "EHTNoteBookPostListType::Created",
+        "ArticleInfo": {
+          "articleItem": {
+            "articleId": 0,
+            "staticTitle": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_TitleContent.ST_Bagel_TitleContent",
+              "Key": "Bagel_NPCB109_001",
+              "SourceString": "如何评价噗卡乐园「七大不可思议」",
+              "LocalizedString": "如何评价噗卡乐园「七大不可思议」"
+            },
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_TitleContent.ST_Bagel_TitleContent",
+              "Key": "Bagel_NPCB109_002",
+              "SourceString": "为了给嘉年华骗客流量，连怪谈都编出来了，感觉不如有人游园失踪的传闻有噱头<TypingImg id=\"Bagel_emoji_026\" width=\"desired\" height=\"desired\"/><TypingImg id=\"Bagel_emoji_001\" width=\"desired\" height=\"desired\"/>",
+              "LocalizedString": "为了给嘉年华骗客流量，连怪谈都编出来了，感觉不如有人游园失踪的传闻有噱头<TypingImg id=\"Bagel_emoji_026\" width=\"desired\" height=\"desired\"/><TypingImg id=\"Bagel_emoji_001\" width=\"desired\" height=\"desired\"/>"
+            },
+            "imgItems": [
+              {
+                "URL": "",
+                "Width": 1920,
+                "Height": 1080,
+                "StaticImage": {
+                  "AssetPathName": "/Game/UI/UI/NoteBook/NoteImage/Quest/Bagel_NPCB109_001.Bagel_NPCB109_001",
+                  "SubPathString": ""
+                },
+                "StaticMaleImage": {
+                  "AssetPathName": "",
+                  "SubPathString": ""
+                }
+              }
+            ],
+            "CreateTime": 0
+          }
+        },
+        "CommentData": [
+          {
+            "RoleId": "Bagel_110_Name",
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_Reply.ST_Bagel_Reply",
+              "Key": "Bagel_NPCB109_Bagel110_001",
+              "SourceString": "呵，都是自导自演吧，还有什么游园之后性情大变，一眼剧本",
+              "LocalizedString": "呵，都是自导自演吧，还有什么游园之后性情大变，一眼剧本"
+            },
+            "createDateTime": 0,
+            "isHost": false
+          },
+          {
+            "RoleId": "Bagel_111_Name",
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_Reply.ST_Bagel_Reply",
+              "Key": "Bagel_NPCB109_Bagel111_001",
+              "SourceString": "说什么老阿尔菲可能出现，连自家祖宗都挖出来当噱头了，我都觉得地狱<TypingImg id=\"Bagel_emoji_001\" width=\"desired\" height=\"desired\"/>",
+              "LocalizedString": "说什么老阿尔菲可能出现，连自家祖宗都挖出来当噱头了，我都觉得地狱<TypingImg id=\"Bagel_emoji_001\" width=\"desired\" height=\"desired\"/>"
+            },
+            "createDateTime": 0,
+            "isHost": false
+          },
+          {
+            "RoleId": "Bagel_109_Name",
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_Reply.ST_Bagel_Reply",
+              "Key": "Bagel_NPCB109_Bagel109_001",
+              "SourceString": "老头确实没得黑，他要是知道噗卡的门票周边和联动商品都炒得死贵，死了也得气活<TypingImg id=\"Bagel_emoji_026\" width=\"desired\" height=\"desired\"/><TypingImg id=\"Bagel_emoji_001\" width=\"desired\" height=\"desired\"/>",
+              "LocalizedString": "老头确实没得黑，他要是知道噗卡的门票周边和联动商品都炒得死贵，死了也得气活<TypingImg id=\"Bagel_emoji_026\" width=\"desired\" height=\"desired\"/><TypingImg id=\"Bagel_emoji_001\" width=\"desired\" height=\"desired\"/>"
+            },
+            "createDateTime": 0,
+            "isHost": false
+          },
+          {
+            "RoleId": "Bagel_110_Name",
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_Reply.ST_Bagel_Reply",
+              "Key": "Bagel_NPCB109_Bagel110_002",
+              "SourceString": "只有我觉得绘莉的演出也越来越无聊了吗，全是儿童剧……",
+              "LocalizedString": "只有我觉得绘莉的演出也越来越无聊了吗，全是儿童剧……"
+            },
+            "createDateTime": 0,
+            "isHost": false
+          },
+          {
+            "RoleId": "Bagel_NPC_029_Name",
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_Reply.ST_Bagel_Reply",
+              "Key": "Bagel_NPCB109_NPC029_001",
+              "SourceString": "——条目已封存，仅供执法部门调用——",
+              "LocalizedString": "——条目已封存，仅供执法部门调用——"
+            },
+            "createDateTime": 0,
+            "isHost": false
+          }
+        ]
+      },
+      "PukaInsider_Pic_2": {
+        "NPCID": "Bagel_109_Name",
+        "ArticleType": "EHTNoteBookPostListType::Created",
+        "ArticleInfo": {
+          "articleItem": {
+            "articleId": 0,
+            "staticTitle": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_TitleContent.ST_Bagel_TitleContent",
+              "Key": "Bagel_NPCB109_003",
+              "SourceString": "今天给你们爆点大的",
+              "LocalizedString": "今天给你们爆点大的"
+            },
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_TitleContent.ST_Bagel_TitleContent",
+              "Key": "Bagel_NPCB109_004",
+              "SourceString": "潜入成功！今天安保巨多，肯定是绘莉在彩排！等我去主舞台给你们爆图！",
+              "LocalizedString": "潜入成功！今天安保巨多，肯定是绘莉在彩排！等我去主舞台给你们爆图！"
+            },
+            "imgItems": [
+              {
+                "URL": "",
+                "Width": 1920,
+                "Height": 1080,
+                "StaticImage": {
+                  "AssetPathName": "/Game/UI/UI/NoteBook/NoteImage/Quest/Bagel_NPCB109_003.Bagel_NPCB109_003",
+                  "SubPathString": ""
+                },
+                "StaticMaleImage": {
+                  "AssetPathName": "",
+                  "SubPathString": ""
+                }
+              }
+            ],
+            "CreateTime": 0
+          }
+        },
+        "CommentData": [
+          {
+            "RoleId": "Bagel_112_Name",
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_Reply.ST_Bagel_Reply",
+              "Key": "Bagel_NPCB109_Bagel112_001",
+              "SourceString": "内幕哥玩这么大？！露脸真没问题吗？噗卡集团律师函警告啊",
+              "LocalizedString": "内幕哥玩这么大？！露脸真没问题吗？噗卡集团律师函警告啊"
+            },
+            "createDateTime": 0,
+            "isHost": false
+          },
+          {
+            "RoleId": "Bagel_109_Name",
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_Reply.ST_Bagel_Reply",
+              "Key": "Bagel_NPCB109_Bagel109_002",
+              "SourceString": "坐等他们不服来告，真要是天天炒作的那种完美偶像，还怕别人爆料？",
+              "LocalizedString": "坐等他们不服来告，真要是天天炒作的那种完美偶像，还怕别人爆料？"
+            },
+            "createDateTime": 0,
+            "isHost": false
+          },
+          {
+            "RoleId": "Bagel_114_Name",
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_Reply.ST_Bagel_Reply",
+              "Key": "Bagel_NPCB109_Bagel114_001",
+              "SourceString": "兄弟拍到绘莉照片的话求私，可有偿，躁候<TypingImg id=\"Bagel_emoji_023\" width=\"desired\" height=\"desired\"/>",
+              "LocalizedString": "兄弟拍到绘莉照片的话求私，可有偿，躁候<TypingImg id=\"Bagel_emoji_023\" width=\"desired\" height=\"desired\"/>"
+            },
+            "createDateTime": 0,
+            "isHost": false
+          },
+          {
+            "RoleId": "Bagel_112_Name",
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_Reply.ST_Bagel_Reply",
+              "Key": "Bagel_NPCB109_Bagel112_002",
+              "SourceString": "咋还不更新啊，真被律师函了？蹲你的图呢，没事吱一声",
+              "LocalizedString": "咋还不更新啊，真被律师函了？蹲你的图呢，没事吱一声"
+            },
+            "createDateTime": 0,
+            "isHost": false
+          },
+          {
+            "RoleId": "Bagel_NPC_029_Name",
+            "staticContent": {
+              "TableId": "/Game/Text/Bagel/ST_Bagel_Reply.ST_Bagel_Reply",
+              "Key": "Bagel_NPCB109_NPC029_002",
+              "SourceString": "——条目已封存，仅供执法部门调用——",
+              "LocalizedString": "——条目已封存，仅供执法部门调用——"
+            },
+            "createDateTime": 0,
+            "isHost": false
+          }
+        ]
       }
     }
   }

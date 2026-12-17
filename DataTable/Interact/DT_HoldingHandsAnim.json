@@ -508,6 +508,67 @@
             }
           }
         ]
+      },
+      "NPC_029_ACT": {
+        "HoldingHandsAnims": [
+          {
+            "Key": "1046",
+            "Value": {
+              "bDisableHoldingHandsAnim": true,
+              "StartContextAnimScene": null,
+              "EndContextAnimScene": null,
+              "bDisableRunStop": false,
+              "bAlwaysUseHoldingHandsBlendSpace": false,
+              "bEnableFootIK": true
+            }
+          },
+          {
+            "Key": "1051",
+            "Value": {
+              "bDisableHoldingHandsAnim": false,
+              "StartContextAnimScene": {
+                "ObjectName": "ContextualAnimSceneAsset'ContextAnim_HoldingHands_Exe_F'",
+                "ObjectPath": "/Game/Blueprints/Character/ContextAnim/HoldingHands/ContextAnim_HoldingHands_Exe_F.0"
+              },
+              "EndContextAnimScene": null,
+              "bDisableRunStop": false,
+              "bAlwaysUseHoldingHandsBlendSpace": false,
+              "bEnableFootIK": true
+            }
+          }
+        ]
+      },
+      "NPC_031_ACT": {
+        "HoldingHandsAnims": [
+          {
+            "Key": "1046",
+            "Value": {
+              "bDisableHoldingHandsAnim": false,
+              "StartContextAnimScene": {
+                "ObjectName": "ContextualAnimSceneAsset'ContextAnim_HoldingHands_Nitsa_M'",
+                "ObjectPath": "/Game/Blueprints/Character/ContextAnim/HoldingHands/ContextAnim_HoldingHands_Nitsa_M.0"
+              },
+              "EndContextAnimScene": null,
+              "bDisableRunStop": false,
+              "bAlwaysUseHoldingHandsBlendSpace": false,
+              "bEnableFootIK": true
+            }
+          },
+          {
+            "Key": "1051",
+            "Value": {
+              "bDisableHoldingHandsAnim": false,
+              "StartContextAnimScene": {
+                "ObjectName": "ContextualAnimSceneAsset'ContextAnim_HoldingHands_Nitsa_F'",
+                "ObjectPath": "/Game/Blueprints/Character/ContextAnim/HoldingHands/ContextAnim_HoldingHands_Nitsa_F.0"
+              },
+              "EndContextAnimScene": null,
+              "bDisableRunStop": false,
+              "bAlwaysUseHoldingHandsBlendSpace": false,
+              "bEnableFootIK": true
+            }
+          }
+        ]
       }
     }
   }

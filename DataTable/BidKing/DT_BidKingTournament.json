@@ -1,0 +1,122 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_BidKingTournament",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/BidKing/DT_BidKingTournament",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'BidKingTournamentConfigData'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "tournament1": {
+        "CloneID": "tournament1",
+        "Cate": "EBidKingTournamentCate::EBidKingCate_Knockout_1",
+        "AwardID": "None",
+        "CloneName": {
+          "Namespace": "",
+          "Key": "23DE93DB46A10B2790E443B84814547E",
+          "SourceString": "<!淘汰1>",
+          "LocalizedString": "<!淘汰1>"
+        },
+        "InitialCapital": 10000,
+        "ProfitAdditionArray": [],
+        "UnActiveImage": {
+          "AssetPathName": "/Game/UI/UI/BalatroLike/Nums/0.0",
+          "SubPathString": ""
+        },
+        "ActiveImage": {
+          "AssetPathName": "/Game/UI/Blueprints/Skill/Skill_XZC/BlackBird/image/number/0.0",
+          "SubPathString": ""
+        }
+      },
+      "tournament2": {
+        "CloneID": "tournament1",
+        "Cate": "EBidKingTournamentCate::EBidKingCate_Knockout_2",
+        "AwardID": "None",
+        "CloneName": {
+          "Namespace": "",
+          "Key": "8EF2AFDA4A3289CA813295B20BE636F8",
+          "SourceString": "<!淘汰2>",
+          "LocalizedString": "<!淘汰2>"
+        },
+        "InitialCapital": 10000,
+        "ProfitAdditionArray": [],
+        "UnActiveImage": {
+          "AssetPathName": "/Game/UI/UI/main/chongneng/Elyms/1.1",
+          "SubPathString": ""
+        },
+        "ActiveImage": {
+          "AssetPathName": "/Game/UI/UI/BalatroLike/Nums/1.1",
+          "SubPathString": ""
+        }
+      },
+      "tournament3": {
+        "CloneID": "tournament1",
+        "Cate": "EBidKingTournamentCate::EBidKingCate_Semifinal",
+        "AwardID": "None",
+        "CloneName": {
+          "Namespace": "",
+          "Key": "FC29899D49305842D560C5ABB24E6B04",
+          "SourceString": "<!半决赛>",
+          "LocalizedString": "<!半决赛>"
+        },
+        "InitialCapital": 10000,
+        "ProfitAdditionArray": [],
+        "UnActiveImage": {
+          "AssetPathName": "/Game/UI/UI/ScratchCard/3/1.1",
+          "SubPathString": ""
+        },
+        "ActiveImage": {
+          "AssetPathName": "/Game/Environment/Building/Interior/Antiquestore/Build_Yiboen/Textures/01.01",
+          "SubPathString": ""
+        }
+      },
+      "tournament4": {
+        "CloneID": "tournament1",
+        "Cate": "EBidKingTournamentCate::EBidKingCate_Final",
+        "AwardID": "None",
+        "CloneName": {
+          "Namespace": "",
+          "Key": "DFB1F95C4221648DEEFA3A955ACE4D52",
+          "SourceString": "<总决赛>",
+          "LocalizedString": "<总决赛>"
+        },
+        "InitialCapital": 10000,
+        "ProfitAdditionArray": [],
+        "UnActiveImage": {
+          "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/jiaohu/character_icon/1.1",
+          "SubPathString": ""
+        },
+        "ActiveImage": {
+          "AssetPathName": "/Game/Blueprints/Level/World/Common/ClawMachine/Doll/1.1",
+          "SubPathString": ""
+        }
+      },
+      "tournament5": {
+        "CloneID": "None",
+        "Cate": "EBidKingTournamentCate::EBidKingCate_Champion",
+        "AwardID": "None",
+        "CloneName": {
+          "Namespace": "",
+          "Key": "A7D5E4C94BDBBFAFAA2CB7B900273FAB",
+          "SourceString": "<冠军>",
+          "LocalizedString": "<冠军>"
+        },
+        "InitialCapital": 0,
+        "ProfitAdditionArray": [],
+        "UnActiveImage": {
+          "AssetPathName": "/Game/UI/Blueprints/Skill/Skill_XZC/BlackBird/image/number/0.0",
+          "SubPathString": ""
+        },
+        "ActiveImage": {
+          "AssetPathName": "/Game/UI/Blueprints/Skill/Skill_XZC/BlackBird/image/number/1.1",
+          "SubPathString": ""
+        }
+      }
+    }
+  }
+]

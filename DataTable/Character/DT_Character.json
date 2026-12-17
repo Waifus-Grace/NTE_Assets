@@ -21,7 +21,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_003x100.player_003x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -32,7 +32,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_003",
           "SourceString": "早雾",
-          "LocalizedString": "Sakiri"
+          "LocalizedString": "早雾"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -51,18 +51,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "ZERO_F_homeplace",
           "SourceString": "伊波恩古董店",
-          "LocalizedString": "Eibon Antique Shop"
+          "LocalizedString": "伊波恩古董店"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC008_introduction",
           "SourceString": "看起来不太好惹实际也不太好惹的伊波恩一霸。",
-          "LocalizedString": "Unrivaled at Eibon and as scary as she looks."
+          "LocalizedString": "看起来不太好惹实际也不太好惹的伊波恩一霸。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1003"
+            "AvatarID": "1003"
           }
         ],
         "ItemUseCount": 1,
@@ -264,7 +264,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Sagiri_tag_0",
               "SourceString": "增益",
-              "LocalizedString": "Buff"
+              "LocalizedString": "增益"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -293,7 +293,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Sagiri_tag_1",
               "SourceString": "控制",
-              "LocalizedString": "Control"
+              "LocalizedString": "控制"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -322,7 +322,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Haniel_tag_2",
               "SourceString": "输出增益",
-              "LocalizedString": "DMG Boost"
+              "LocalizedString": "输出增益"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -380,7 +380,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_004x100.player_004x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -391,7 +391,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_004",
           "SourceString": "安魂曲",
-          "LocalizedString": "Lacrimosa"
+          "LocalizedString": "安魂曲"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -410,18 +410,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC004_homeplace",
           "SourceString": "异象管理局禁制机动队四队",
-          "LocalizedString": "Bureau of Anomaly Control, ETD-4"
+          "LocalizedString": "异象管理局禁制机动队四队"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC004_introduction",
           "SourceString": "异象管理局员工后勤报修次数最多记录保持者。",
-          "LocalizedString": "Holds the record for most maintenance requests submitted by BAC staff."
+          "LocalizedString": "异象管理局员工后勤报修次数最多记录保持者。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1004"
+            "AvatarID": "1004"
           }
         ],
         "ItemUseCount": 1,
@@ -536,7 +536,10 @@
             "anhunqu_jh_0001",
             "anhunqu_jh_0002",
             "anhunqu_jh_0003",
-            "anhunqu_jh_0004"
+            "anhunqu_jh_0004",
+            "anhunqu_0014",
+            "anhunqu_0011_ParadeFloat",
+            "anhunqu_0006_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -617,7 +620,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -646,7 +649,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -675,7 +678,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_2",
               "SourceString": "持续伤害",
-              "LocalizedString": "DoT"
+              "LocalizedString": "持续伤害"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -733,7 +736,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_008x100.player_008x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -744,7 +747,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_008",
           "SourceString": "翳",
-          "LocalizedString": "Skia"
+          "LocalizedString": "翳"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -763,18 +766,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC005_homeplace",
           "SourceString": "异象管理局禁制机动队四队",
-          "LocalizedString": "Bureau of Anomaly Control, ETD-4"
+          "LocalizedString": "异象管理局禁制机动队四队"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC005_introduction",
           "SourceString": "常被认为是E.T.D四队队长的副队长。",
-          "LocalizedString": "Often mistaken for Squad 4's captain, despite being the lieutenant."
+          "LocalizedString": "常被认为是E.T.D四队队长的副队长。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1008"
+            "AvatarID": "1008"
           }
         ],
         "ItemUseCount": 1,
@@ -932,7 +935,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -961,7 +964,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -1019,7 +1022,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_010x100.player_010x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -1030,7 +1033,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_010",
           "SourceString": "娜娜莉",
-          "LocalizedString": "Nanally"
+          "LocalizedString": "娜娜莉"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -1049,18 +1052,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "ZERO_F_homeplace",
           "SourceString": "伊波恩古董店",
-          "LocalizedString": "Eibon Antique Shop"
+          "LocalizedString": "伊波恩古董店"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC011_007",
           "SourceString": "尚在扩招中的「柯林斯家族」的一代目。",
-          "LocalizedString": "The Ichi-daime of the Coluccis—currently seeking new recruits!"
+          "LocalizedString": "尚在扩招中的「柯林斯家族」的一代目。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1010"
+            "AvatarID": "1010"
           }
         ],
         "ItemUseCount": 1,
@@ -1179,7 +1182,12 @@
             "nanali_jh_0003",
             "nanali_jh_0004",
             "nanali_jh_0005",
-            "nanali_jh_0006"
+            "nanali_jh_0006",
+            "nanali_0015",
+            "nanali_0011_ParadeFloat",
+            "nanali_0012_ParadeFloat",
+            "nanali_0014_ParadeFloat",
+            "nanali_0013_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -1260,7 +1268,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -1289,7 +1297,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -1318,7 +1326,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Nanally_tag_2",
               "SourceString": "追加攻击",
-              "LocalizedString": "Follow-up Attack"
+              "LocalizedString": "追加攻击"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -1376,7 +1384,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_019x100.player_019x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -1387,7 +1395,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_019",
           "SourceString": "薄荷",
-          "LocalizedString": "Mint"
+          "LocalizedString": "薄荷"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -1406,18 +1414,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC001_homeplace",
           "SourceString": "异象管理局收容二组",
-          "LocalizedString": "Bureau of Anomaly Control, CSU-2"
+          "LocalizedString": "异象管理局收容二组"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC001_introduction",
           "SourceString": "如果能有评定，应该会是收容组内「被异象骗最多次」的人。",
-          "LocalizedString": "If there was such a ranking, I'd probably hold the record for \"Most Times Tricked by Anomalies\" in the Containment Units…"
+          "LocalizedString": "如果能有评定，应该会是收容组内「被异象骗最多次」的人。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1019"
+            "AvatarID": "1019"
           }
         ],
         "ItemUseCount": 1,
@@ -1535,7 +1543,14 @@
             "bohe_jh_0005",
             "bohe_jh_0006",
             "bohe_jh_0007",
-            "bohe_jh_0008"
+            "bohe_jh_0008",
+            "bohe_0013",
+            "bohe_0009_ParadeFloat",
+            "bohe_0010_ParadeFloat",
+            "bohe_0011_ParadeFloat",
+            "bohe_0012_ParadeFloat",
+            "bohe_0005_ParadeFloat",
+            "bohe_0006_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -1555,6 +1570,26 @@
               },
               "CharacterClass": {
                 "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_001/BP_CompanionCharacter_001.BP_CompanionCharacter_001_C",
+                "SubPathString": ""
+              }
+            },
+            {
+              "FashionID": "Fashion_1019_nighty_Re",
+              "FashionItemID": "EquipmentUpMaterial_lv3",
+              "FashionIconInviteForm": {
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/UI_Mask_Fashion_Character_bohe.UI_Mask_Fashion_Character_bohe",
+                "SubPathString": ""
+              },
+              "FashionIconNpcForm": {
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/UI_Mask_Fashion_UI_bohe.UI_Mask_Fashion_UI_bohe",
+                "SubPathString": ""
+              },
+              "FashionSmallIcon": {
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/BPUI_CharacterChange2.BPUI_CharacterChange2",
+                "SubPathString": ""
+              },
+              "CharacterClass": {
+                "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_001/BP_CompanionCharacter_001_Re.BP_CompanionCharacter_001_Re_C",
                 "SubPathString": ""
               }
             }
@@ -1616,7 +1651,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -1645,7 +1680,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -1703,7 +1738,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_020.player_020",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -1714,7 +1749,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_020",
           "SourceString": "哈尼娅",
-          "LocalizedString": "Haniel"
+          "LocalizedString": "哈尼娅"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -1733,18 +1768,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC014_006",
           "SourceString": "斯特利速递",
-          "LocalizedString": "Sterry Express"
+          "LocalizedString": "斯特利速递"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC014_007",
           "SourceString": "梦想是成为拯救世界的美少女高中生！",
-          "LocalizedString": "My dream is to become a beautiful high school girl who saves the world!"
+          "LocalizedString": "梦想是成为拯救世界的美少女高中生！"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1020"
+            "AvatarID": "1020"
           }
         ],
         "ItemUseCount": 1,
@@ -1902,7 +1937,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Sagiri_tag_0",
               "SourceString": "增益",
-              "LocalizedString": "Buff"
+              "LocalizedString": "增益"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -1931,7 +1966,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Haniel_tag_2",
               "SourceString": "输出增益",
-              "LocalizedString": "DMG Boost"
+              "LocalizedString": "输出增益"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -1960,7 +1995,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Haniel_tag_3",
               "SourceString": "召唤",
-              "LocalizedString": "Summoner"
+              "LocalizedString": "召唤"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -2018,7 +2053,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_021_100.player_021_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -2029,7 +2064,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_021",
           "SourceString": "埃德嘉",
-          "LocalizedString": "Edgar"
+          "LocalizedString": "埃德嘉"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -2048,18 +2083,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "ZERO_F_homeplace",
           "SourceString": "伊波恩古董店",
-          "LocalizedString": "Eibon Antique Shop"
+          "LocalizedString": "伊波恩古董店"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_003_des",
           "SourceString": "伊波恩古董店成员",
-          "LocalizedString": "Eibon Antique Shop Member"
+          "LocalizedString": "伊波恩古董店成员"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1021"
+            "AvatarID": "1021"
           }
         ],
         "ItemUseCount": 1,
@@ -2217,7 +2252,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Adler_tag_0",
               "SourceString": "生存",
-              "LocalizedString": "Survival"
+              "LocalizedString": "生存"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -2246,7 +2281,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Jin_tag_1",
               "SourceString": "治疗",
-              "LocalizedString": "Healing"
+              "LocalizedString": "治疗"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -2304,7 +2339,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_028x100.player_028x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -2315,7 +2350,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_023",
           "SourceString": "白藏",
-          "LocalizedString": "Baicang"
+          "LocalizedString": "白藏"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -2334,18 +2369,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC006_homeplace",
           "SourceString": "异象管理局禁制机动队四队",
-          "LocalizedString": "Bureau of Anomaly Control, ETD-4"
+          "LocalizedString": "异象管理局禁制机动队四队"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC006_007",
           "SourceString": "在「最不像队长」票选中名列前茅的E.T.D四队队长。",
-          "LocalizedString": "The widely recognized \"least captain-like captain\" from ETD-4."
+          "LocalizedString": "在「最不像队长」票选中名列前茅的E.T.D四队队长。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1023"
+            "AvatarID": "1023"
           }
         ],
         "ItemUseCount": 1,
@@ -2512,7 +2547,7 @@
           ],
           "CharGenderType": "ECharGenderType::NoneGender",
           "FormationCharacterRotationArr": [],
-          "bPlaySequence": false,
+          "bPlaySequence": true,
           "CharacterSequence": {
             "AssetPathName": "",
             "SubPathString": ""
@@ -2527,7 +2562,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -2556,7 +2591,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -2585,7 +2620,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_2",
               "SourceString": "持续伤害",
-              "LocalizedString": "DoT"
+              "LocalizedString": "持续伤害"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -2643,7 +2678,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_012_100.player_012_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -2654,7 +2689,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_025",
           "SourceString": "哈索尔",
-          "LocalizedString": "Hathor"
+          "LocalizedString": "哈索尔"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -2673,18 +2708,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC016_006",
           "SourceString": "斯特利速递",
-          "LocalizedString": "Sterry Express"
+          "LocalizedString": "斯特利速递"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC016_007",
           "SourceString": "爱好制作任务全时间表并严格执行落地的高效快递员。",
-          "LocalizedString": "An efficient courier who enjoys creating comprehensive task schedules and strictly executing them to completion."
+          "LocalizedString": "爱好制作任务全时间表并严格执行落地的高效快递员。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1025"
+            "AvatarID": "1025"
           }
         ],
         "ItemUseCount": 1,
@@ -2842,7 +2877,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -2871,7 +2906,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_1",
               "SourceString": "爆发输出",
-              "LocalizedString": "Burst DPS"
+              "LocalizedString": "爆发输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -2929,7 +2964,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_015x100.player_015x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -2940,7 +2975,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_033",
           "SourceString": "阿德勒",
-          "LocalizedString": "Adler"
+          "LocalizedString": "阿德勒"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -2959,18 +2994,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC010_homeplace",
           "SourceString": "伊波恩古董店",
-          "LocalizedString": "Eibon Antique Shop"
+          "LocalizedString": "伊波恩古董店"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC010_introduction",
           "SourceString": "令伊波恩众人和街坊邻居感到安心的完美管家。",
-          "LocalizedString": "The perfect butler who brings peace of mind to everyone at Eibon and the neighborhood."
+          "LocalizedString": "令伊波恩众人和街坊邻居感到安心的完美管家。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1033"
+            "AvatarID": "1033"
           }
         ],
         "ItemUseCount": 1,
@@ -3128,7 +3163,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Adler_tag_0",
               "SourceString": "生存",
-              "LocalizedString": "Survival"
+              "LocalizedString": "生存"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -3157,7 +3192,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Adler_tag_1",
               "SourceString": "护盾",
-              "LocalizedString": "Shield"
+              "LocalizedString": "护盾"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -3186,7 +3221,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Adler_tag_2",
               "SourceString": "持续伤害",
-              "LocalizedString": "DoT"
+              "LocalizedString": "持续伤害"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -3215,7 +3250,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Haniel_tag_3",
               "SourceString": "召唤",
-              "LocalizedString": "Summoner"
+              "LocalizedString": "召唤"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -3273,7 +3308,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_canhong_100.player_canhong_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -3284,7 +3319,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_036",
           "SourceString": "残虹",
-          "LocalizedString": " "
+          "LocalizedString": "残虹"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -3303,18 +3338,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC006_homeplace",
           "SourceString": "异象管理局禁制机动队四队",
-          "LocalizedString": "Bureau of Anomaly Control, ETD-4"
+          "LocalizedString": "异象管理局禁制机动队四队"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC006_007",
           "SourceString": "在「最不像队长」票选中名列前茅的E.T.D四队队长。",
-          "LocalizedString": "The widely recognized \"least captain-like captain\" from ETD-4."
+          "LocalizedString": "在「最不像队长」票选中名列前茅的E.T.D四队队长。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1036"
+            "AvatarID": "1036"
           },
           {
             "AppearanceID": "Fashion_1036_1",
@@ -3441,7 +3476,9 @@
             "canhong_0006",
             "canhong_0007",
             "canhong_0008",
-            "canhong_jh_0001"
+            "canhong_jh_0001",
+            "canhong_0009",
+            "canhong_0005_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -3522,7 +3559,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -3551,7 +3588,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -3580,7 +3617,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_2",
               "SourceString": "持续伤害",
-              "LocalizedString": "DoT"
+              "LocalizedString": "持续伤害"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -3609,7 +3646,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Nanally_tag_2",
               "SourceString": "追加攻击",
-              "LocalizedString": "Follow-up Attack"
+              "LocalizedString": "追加攻击"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -3667,7 +3704,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_027x100.player_027x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -3678,7 +3715,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_039",
           "SourceString": "法帝娅",
-          "LocalizedString": "Fadia"
+          "LocalizedString": "法帝娅"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -3697,18 +3734,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC003_homeplace",
           "SourceString": "异象管理局禁制机动队四队",
-          "LocalizedString": "Bureau of Anomaly Control, ETD-4"
+          "LocalizedString": "异象管理局禁制机动队四队"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC003_007",
           "SourceString": "危险又迷人的E.T.D成员，代表局长令人捉摸不定的择人标准。",
-          "LocalizedString": "A dangerous yet captivating ETD member who represents the director's unpredictable hiring standards."
+          "LocalizedString": "危险又迷人的E.T.D成员，代表局长令人捉摸不定的择人标准。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1039"
+            "AvatarID": "1039"
           }
         ],
         "ItemUseCount": 1,
@@ -3823,7 +3860,11 @@
             "fadiya_0013",
             "fadiya_jh_0001",
             "fadiya_jh_0002",
-            "fadiya_jh_0003"
+            "fadiya_jh_0003",
+            "fadiya_0014",
+            "fadiya_0010_ParadeFloat",
+            "fadiya_0011_ParadeFloat",
+            "fadiya_0013_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -3904,7 +3945,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Adler_tag_0",
               "SourceString": "生存",
-              "LocalizedString": "Survival"
+              "LocalizedString": "生存"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -3933,7 +3974,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Fadia_tag_1",
               "SourceString": "伤害分摊",
-              "LocalizedString": "DMG Redirection"
+              "LocalizedString": "伤害分摊"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -3991,7 +4032,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_heiyu_100.player_heiyu_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -4002,7 +4043,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_042",
           "SourceString": "黑羽",
-          "LocalizedString": "Blackbird"
+          "LocalizedString": "黑羽"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -4021,18 +4062,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC003_homeplace",
           "SourceString": "异象管理局禁制机动队四队",
-          "LocalizedString": "Bureau of Anomaly Control, ETD-4"
+          "LocalizedString": "异象管理局禁制机动队四队"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC003_007",
           "SourceString": "危险又迷人的E.T.D成员，代表局长令人捉摸不定的择人标准。",
-          "LocalizedString": "A dangerous yet captivating ETD member who represents the director's unpredictable hiring standards."
+          "LocalizedString": "危险又迷人的E.T.D成员，代表局长令人捉摸不定的择人标准。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1042"
+            "AvatarID": "1042"
           }
         ],
         "ItemUseCount": 1,
@@ -4076,68 +4117,7 @@
           "BreakthroughPackId": "blackbird_Breakthrough",
           "AwakenCostItem": "Characterawaken_blackbird:1",
           "MaxAwakenLevel": 6,
-          "AwakenIconList": [
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_1.Awaken_Player_039_1",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_1D.Awaken_Player_039_1D",
-                "SubPathString": ""
-              }
-            },
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_2.Awaken_Player_039_2",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_2D.Awaken_Player_039_2D",
-                "SubPathString": ""
-              }
-            },
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_3.Awaken_Player_039_3",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_3D.Awaken_Player_039_3D",
-                "SubPathString": ""
-              }
-            },
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_4.Awaken_Player_039_4",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_4D.Awaken_Player_039_4D",
-                "SubPathString": ""
-              }
-            },
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_5.Awaken_Player_039_5",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_5D.Awaken_Player_039_5D",
-                "SubPathString": ""
-              }
-            },
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_6.Awaken_Player_039_6",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/Awaken_Player_039_6D.Awaken_Player_039_6D",
-                "SubPathString": ""
-              }
-            }
-          ],
+          "AwakenIconList": [],
           "AwakenSpineUI": {
             "AssetPathName": "/Game/UI/Blueprints/Character/Awaken/BPUI_CharacterAwakenSpine_1042.BPUI_CharacterAwakenSpine_1042_C",
             "SubPathString": ""
@@ -4220,7 +4200,9 @@
             "blackbird_0010",
             "blackbird_jh_0001",
             "blackbird_jh_0002",
-            "blackbird_jh_0003"
+            "blackbird_jh_0003",
+            "blackbird_0011",
+            "blackbird_0006_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -4301,7 +4283,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -4330,7 +4312,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_2",
               "SourceString": "即瞬环合",
-              "LocalizedString": "Instant Cycle"
+              "LocalizedString": "即瞬环合"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -4359,7 +4341,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -4388,7 +4370,401 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Haniel_tag_2",
               "SourceString": "输出增益",
-              "LocalizedString": "DMG Boost"
+              "LocalizedString": "输出增益"
+            },
+            "TagBgIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TagIcon": {
+              "AssetPathName": "/Game/UI/UI/player/TAG_Icon/YH_UI_icon_Tag_zengyi.YH_UI_icon_Tag_zengyi",
+              "SubPathString": ""
+            },
+            "TagDesc": {
+              "CultureInvariantString": null
+            },
+            "TagColorBgColor": {
+              "SpecifiedColor": {
+                "R": 0.672443,
+                "G": 0.099899,
+                "B": 0.021219,
+                "A": 1.0,
+                "Hex": "D65928"
+              },
+              "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+            }
+          }
+        ],
+        "bIsLimitAmount": false,
+        "bIsManual": true,
+        "bIsInvite": true,
+        "bIsDropActor": false,
+        "DropActorClass": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "PickupType": "EItemDropPickupType::Pickup_Auto",
+        "DropSoundOverride": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "PickupSoundOverride": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "DropEffectNiagaraOverride": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "bApplyQualityColorToDropEffect": true,
+        "DropHeightOffset": 0.0
+      },
+      "1044": {
+        "ItemType": "EItemType::ITEM_TYPE_CHARACTER",
+        "ItemClassOverride": null,
+        "ItemTags": [],
+        "ItemIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_0/200_Fashion_1044_0.200_Fashion_1044_0",
+          "SubPathString": ""
+        },
+        "ItemIconSmall": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ItemIconBig": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_0/256_Fashion_1044_0.256_Fashion_1044_0",
+          "SubPathString": ""
+        },
+        "ItemName": {
+          "TableId": "/Game/Text/ST_Player.ST_Player",
+          "Key": "Role_Name_044",
+          "SourceString": "绘莉",
+          "LocalizedString": "绘莉"
+        },
+        "MaxAmount": 1,
+        "bUseMaxAmountLimitID": false,
+        "bNotImmediateSerialize": false,
+        "bIsBind": false,
+        "RelateBindItemID": "None",
+        "RelateUnbindItemID": "None",
+        "ItemQuality": "EItemQuality::ITEM_QUALITY_ORANGE",
+        "ItemCD": 0.0,
+        "ItemCDUseRealTime": false,
+        "ExpireTime": [],
+        "ExpireAlarmTime": 259200.0,
+        "TimeLimit": null,
+        "ItemEffectType": "EItemEffectType::NoEffect",
+        "UseContext": {
+          "TableId": "/Game/Text/ST_File.ST_File",
+          "Key": "NPC003_homeplace",
+          "SourceString": "异象管理局禁制机动队四队",
+          "LocalizedString": "异象管理局禁制机动队四队"
+        },
+        "Description": {
+          "TableId": "/Game/Text/ST_File.ST_File",
+          "Key": "F_NPC003_007",
+          "SourceString": "危险又迷人的E.T.D成员，代表局长令人捉摸不定的择人标准。",
+          "LocalizedString": "危险又迷人的E.T.D成员，代表局长令人捉摸不定的择人标准。"
+        },
+        "LimitScenes": [],
+        "ToolDatas": [
+          {
+            "AvatarID": "1044"
+          }
+        ],
+        "ItemUseCount": 1,
+        "bAutoUseWhenAdd": false,
+        "bAutoUseItemNeedPopAwardsWindow": false,
+        "bCanDiscard": false,
+        "DiscardDropID": "None",
+        "SellData": [],
+        "bDisplayedWhenObtain": false,
+        "bUndisplayFirstAddMessageTips": false,
+        "bUndisplayCommonAddMessageTips": true,
+        "bUseAddMessageTips": true,
+        "AddMessageTipsIDs": [],
+        "BagFunctions": 0,
+        "CanDestory": false,
+        "bUseSuccessWhenNotDeduct": false,
+        "MeltPackID": "melt_Eri",
+        "OutputSourceID": "None",
+        "ExpandableAttributes": {
+          "ExpandedAttributes": []
+        },
+        "ExtensionData": null,
+        "ElementData": {
+          "CharacterActorClass": {
+            "AssetPathName": "/Game/Blueprints/Character/Player/Player_044_Eri.Player_044_Eri_C",
+            "SubPathString": ""
+          },
+          "UISimpleCharacterActorClass": {
+            "AssetPathName": "/Game/Blueprints/Character/PlayerUIShow/PlayerUIShow_044.PlayerUIShow_044_C",
+            "SubPathString": ""
+          },
+          "PropModifyID": "Eri_base",
+          "CultivationIcon": {
+            "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_0/256_Fashion_1044_0.256_Fashion_1044_0",
+            "SubPathString": ""
+          },
+          "CharacterElementType": "ECharacterElementType::CHARACTER_ELEMENT_TYPE_INCANTATION",
+          "CharacterGroupType": "ECharacterGroupType::CHARACTER_GROUP_TYPE_FIVE",
+          "UpgradePackId": "character_Upgrade",
+          "UpgradeModifyPackId": "Eri_lv",
+          "BreakthroughPackId": "Eri_Breakthrough",
+          "AwakenCostItem": "Characterawaken_Eri:1",
+          "MaxAwakenLevel": 6,
+          "AwakenIconList": [],
+          "AwakenSpineUI": {
+            "AssetPathName": "/Game/UI/Blueprints/Character/Awaken/BPUI_CharacterAwakenSpine_1042.BPUI_CharacterAwakenSpine_1042_C",
+            "SubPathString": ""
+          },
+          "MaxAwakenAwardDropId": "drop_BusinessCard_Characterawaken_Eri",
+          "ForkId": "None",
+          "EquipmentSlotID": "EquipmentSlots_ellie",
+          "EquipBaseplateStaticMesh": {
+            "AssetPathName": "/Game/Environment/NPCprops/Items/Handhelds/SM_Handhelds_Tetris_011.SM_Handhelds_Tetris_011",
+            "SubPathString": ""
+          },
+          "EquipInnerReactionLayerStaticMesh": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "EquipmentHandleBaseLockedEffectIndex": 1,
+          "UIScale": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "CameraUpHeight": 32.0,
+          "CameraOffsets": -3.0,
+          "ForkMeshOffsets": 6.0,
+          "EquipmentHandMeshOffsets": -10.0,
+          "bIsAutoEquip": false,
+          "AbyssAssistBuff": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "AbilityUIIcon": {
+            "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_0/1024_Fashion_1044_0.1024_Fashion_1044_0",
+            "SubPathString": ""
+          },
+          "AbilityUIColor": {
+            "SpecifiedColor": {
+              "R": 1.0,
+              "G": 0.0,
+              "B": 1.0,
+              "A": 1.0,
+              "Hex": "FF00FF"
+            },
+            "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+          },
+          "UIStackStyleTemplet": {
+            "AssetPathName": "/Game/UI/Blueprints/Skill/BufferStack/BPUI_EllieMain.BPUI_EllieMain_C",
+            "SubPathString": ""
+          },
+          "UIExCharacterSlotTemplate": {
+            "AssetPathName": "/Game/UI/Blueprints/Character/BPUI_CharacterSlotEllie.BPUI_CharacterSlotEllie_C",
+            "SubPathString": ""
+          },
+          "SkillBtnExtraCustomUIClassMap": [
+            {
+              "Key": "InputID_Skill",
+              "Value": {
+                "AssetPathName": "/Game/UI/Blueprints/Skill/Skill/SkillExtraUI/BPUI_SkillBlackbird_Skill.BPUI_SkillBlackbird_Skill_C",
+                "SubPathString": ""
+              }
+            },
+            {
+              "Key": "InputID_UltSkill",
+              "Value": {
+                "AssetPathName": "/Game/UI/Blueprints/Skill/UltraSkill/UltraSkillExtraUI/BPUI_EllieUltraSkill.BPUI_EllieUltraSkill_C",
+                "SubPathString": ""
+              }
+            }
+          ],
+          "bIsHoldWeapon": false,
+          "MotionData": [
+            "eri_0001",
+            "eri_0002",
+            "eri_0003",
+            "eri_0004",
+            "eri_0005",
+            "eri_0006",
+            "eri_0007",
+            "eri_0008",
+            "eri_0009",
+            "eri_jh_0001",
+            "eri_jh_0002",
+            "eri_jh_0003",
+            "eri_0006_ParadeFloat"
+          ],
+          "FashionList": [
+            {
+              "FashionID": "Fashion_1044_nighty",
+              "FashionItemID": "EquipmentUpMaterial_lv3",
+              "FashionIconInviteForm": {
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/UI_Mask_Fashion_Character_heiyu_612.UI_Mask_Fashion_Character_heiyu_612",
+                "SubPathString": ""
+              },
+              "FashionIconNpcForm": {
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/UI_Mask_Fashion_UI_heiyu_744.UI_Mask_Fashion_UI_heiyu_744",
+                "SubPathString": ""
+              },
+              "FashionSmallIcon": {
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/BPUI_CharacterChange12.BPUI_CharacterChange12",
+                "SubPathString": ""
+              },
+              "CharacterClass": {
+                "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_035/BP_CompanionCharacter_035.BP_CompanionCharacter_035_C",
+                "SubPathString": ""
+              }
+            }
+          ],
+          "DefaultFashionID": "Fashion_1044_nighty",
+          "UnlockLevel": 4,
+          "bTeachingEnable": true,
+          "CharacterIllustration": {
+            "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_0/2560_Fashion_1044_0.2560_Fashion_1044_0",
+            "SubPathString": ""
+          },
+          "CharacterTrackId": "Likeability_26",
+          "TrackOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "LikeabilityID": "1044",
+          "bCheckShowTime": true,
+          "ShowTime": {
+            "MainlandTime": {
+              "Year": 2027,
+              "Month": 1,
+              "Day": 7,
+              "Hour": 6,
+              "minute": 30,
+              "Second": 0
+            },
+            "OverseaTime": {
+              "Year": 2027,
+              "Month": 1,
+              "Day": 12,
+              "Hour": 22,
+              "minute": 30,
+              "Second": 0
+            },
+            "OverseaUseUTCTime": true
+          },
+          "AwakenAwards": [
+            {
+              "Key": "6",
+              "Value": "drop_BusinessCard_Characterawaken_Eri"
+            }
+          ],
+          "CharGenderType": "ECharGenderType::female",
+          "FormationCharacterRotationArr": [],
+          "bPlaySequence": true,
+          "CharacterSequence": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "bIsPublic": false
+        },
+        "QuickUseType": "EItemQuickUseType::QuickUse_Disabled",
+        "bIsShowAmount": true,
+        "PlayerViewTagArray": [
+          {
+            "TagText": {
+              "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
+              "Key": "Adler_tag_0",
+              "SourceString": "生存",
+              "LocalizedString": "生存"
+            },
+            "TagBgIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
+              "SubPathString": ""
+            },
+            "TagIcon": {
+              "AssetPathName": "/Game/UI/UI/player/TAG_Icon/YH_UI_icon_MainTag02.YH_UI_icon_MainTag02",
+              "SubPathString": ""
+            },
+            "TagDesc": {
+              "CultureInvariantString": null
+            },
+            "TagColorBgColor": {
+              "SpecifiedColor": {
+                "R": 1.0,
+                "G": 0.0,
+                "B": 1.0,
+                "A": 1.0,
+                "Hex": "FF00FF"
+              },
+              "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+            }
+          },
+          {
+            "TagText": {
+              "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
+              "Key": "Female_tag_2",
+              "SourceString": "即瞬环合",
+              "LocalizedString": "即瞬环合"
+            },
+            "TagBgIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TagIcon": {
+              "AssetPathName": "/Game/UI/UI/player/TAG_Icon/YH_UI_icon_Tag_huanhe.YH_UI_icon_Tag_huanhe",
+              "SubPathString": ""
+            },
+            "TagDesc": {
+              "CultureInvariantString": null
+            },
+            "TagColorBgColor": {
+              "SpecifiedColor": {
+                "R": 0.597202,
+                "G": 0.072272,
+                "B": 0.223228,
+                "A": 1.0,
+                "Hex": "CB4C82"
+              },
+              "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+            }
+          },
+          {
+            "TagText": {
+              "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
+              "Key": "Jin_tag_1",
+              "SourceString": "治疗",
+              "LocalizedString": "治疗"
+            },
+            "TagBgIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TagIcon": {
+              "AssetPathName": "/Game/UI/UI/player/TAG_Icon/YH_UI_icon_Tag_zhiliao.YH_UI_icon_Tag_zhiliao",
+              "SubPathString": ""
+            },
+            "TagDesc": {
+              "CultureInvariantString": null
+            },
+            "TagColorBgColor": {
+              "SpecifiedColor": {
+                "R": 0.066626,
+                "G": 0.296138,
+                "B": 0.111932,
+                "A": 1.0,
+                "Hex": "49945E"
+              },
+              "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+            }
+          },
+          {
+            "TagText": {
+              "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
+              "Key": "Haniel_tag_2",
+              "SourceString": "输出增益",
+              "LocalizedString": "输出增益"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -4446,7 +4822,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_046x100.player_046x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -4457,7 +4833,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_009",
           "SourceString": "「零」",
-          "LocalizedString": "Zero"
+          "LocalizedString": "「零」"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -4476,13 +4852,13 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "ZERO_F_homeplace",
           "SourceString": "伊波恩古董店",
-          "LocalizedString": "Eibon Antique Shop"
+          "LocalizedString": "伊波恩古董店"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "ZERO_F_introduction",
           "SourceString": "迄今唯一一位无法检测出维特海默值的异能者。",
-          "LocalizedString": "The only esper in history without a detectable Wertheimer Index."
+          "LocalizedString": "迄今唯一一位无法检测出维特海默值的异能者。"
         },
         "LimitScenes": [],
         "ToolDatas": [],
@@ -4636,7 +5012,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -4665,7 +5041,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_2",
               "SourceString": "即瞬环合",
-              "LocalizedString": "Instant Cycle"
+              "LocalizedString": "即瞬环合"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -4694,7 +5070,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_1",
               "SourceString": "爆发输出",
-              "LocalizedString": "Burst DPS"
+              "LocalizedString": "爆发输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -4752,7 +5128,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_009x100.player_009x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -4763,7 +5139,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_009",
           "SourceString": "「零」",
-          "LocalizedString": "Zero"
+          "LocalizedString": "「零」"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -4782,13 +5158,13 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "ZERO_F_homeplace",
           "SourceString": "伊波恩古董店",
-          "LocalizedString": "Eibon Antique Shop"
+          "LocalizedString": "伊波恩古董店"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "ZERO_F_introduction",
           "SourceString": "迄今唯一一位无法检测出维特海默值的异能者。",
-          "LocalizedString": "The only esper in history without a detectable Wertheimer Index."
+          "LocalizedString": "迄今唯一一位无法检测出维特海默值的异能者。"
         },
         "LimitScenes": [],
         "ToolDatas": [],
@@ -4942,7 +5318,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -4971,7 +5347,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_2",
               "SourceString": "即瞬环合",
-              "LocalizedString": "Instant Cycle"
+              "LocalizedString": "即瞬环合"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -5000,7 +5376,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_1",
               "SourceString": "爆发输出",
-              "LocalizedString": "Burst DPS"
+              "LocalizedString": "爆发输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -5058,7 +5434,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_013x100.player_013x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -5069,7 +5445,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_052",
           "SourceString": "浔",
-          "LocalizedString": "Hotori"
+          "LocalizedString": "浔"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -5088,18 +5464,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC008_homeplace",
           "SourceString": "伊波恩古董店",
-          "LocalizedString": "Eibon Antique Shop"
+          "LocalizedString": "伊波恩古董店"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC009_007",
           "SourceString": "似乎不怎么识货、整天醉醺醺的伊波恩店主。",
-          "LocalizedString": "The Boss of Eibon, who doesn't seem to be very sober."
+          "LocalizedString": "似乎不怎么识货、整天醉醺醺的伊波恩店主。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1052"
+            "AvatarID": "1052"
           }
         ],
         "ItemUseCount": 1,
@@ -5212,7 +5588,9 @@
             "xun_jh_0002",
             "xun_jh_0003",
             "xun_jh_0004",
-            "xun_jh_0005"
+            "xun_jh_0005",
+            "xun_0010",
+            "xun_0006_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -5293,7 +5671,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Sagiri_tag_0",
               "SourceString": "增益",
-              "LocalizedString": "Buff"
+              "LocalizedString": "增益"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -5322,7 +5700,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_1",
               "SourceString": "爆发输出",
-              "LocalizedString": "Burst DPS"
+              "LocalizedString": "爆发输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -5351,7 +5729,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Haniel_tag_2",
               "SourceString": "输出增益",
-              "LocalizedString": "DMG Boost"
+              "LocalizedString": "输出增益"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -5409,7 +5787,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_005_100.player_005_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -5420,7 +5798,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_005",
           "SourceString": "达芙蒂尔",
-          "LocalizedString": "Daffodill"
+          "LocalizedString": "达芙蒂尔"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -5439,18 +5817,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC008_homeplace",
           "SourceString": "伊波恩古董店",
-          "LocalizedString": "Eibon Antique Shop"
+          "LocalizedString": "伊波恩古董店"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC013_007",
           "SourceString": "人狠话不多的保镖小姐——「伊波恩」专职。",
-          "LocalizedString": "A ruthless bodyguard of few words, working exclusively for Eibon."
+          "LocalizedString": "人狠话不多的保镖小姐——「伊波恩」专职。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1054"
+            "AvatarID": "1054"
           }
         ],
         "ItemUseCount": 1,
@@ -5608,7 +5986,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -5637,7 +6015,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_1",
               "SourceString": "爆发输出",
-              "LocalizedString": "Burst DPS"
+              "LocalizedString": "爆发输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -5666,7 +6044,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Daffodill_tag_1",
               "SourceString": "倾陷增益",
-              "LocalizedString": "Break Boost"
+              "LocalizedString": "倾陷增益"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -5724,7 +6102,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_104_100.player_104_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -5735,7 +6113,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_055",
           "SourceString": "九原",
-          "LocalizedString": "Jiuyuan"
+          "LocalizedString": "九原"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -5754,18 +6132,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC015_006",
           "SourceString": "斯特利速递",
-          "LocalizedString": "Sterry Express"
+          "LocalizedString": "斯特利速递"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC015_007",
           "SourceString": "八面玲珑、不可捉摸的斯特利精英快递员兼「代理店长」。",
-          "LocalizedString": "A smooth-talking and enigmatic Elite Courier of Sterry who also serves as Acting Manager."
+          "LocalizedString": "八面玲珑、不可捉摸的斯特利精英快递员兼「代理店长」。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1055"
+            "AvatarID": "1055"
           }
         ],
         "ItemUseCount": 1,
@@ -5879,7 +6257,11 @@
             "jiuyuan_0012",
             "jiuyuan_jh_0001",
             "jiuyuan_jh_0002",
-            "jiuyuan_jh_0003"
+            "jiuyuan_jh_0003",
+            "jiuyuan_0013",
+            "jiuyuan_0010_ParadeFloat",
+            "jiuyuan_0012_ParadeFloat",
+            "jiuyuan_0007_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -5960,7 +6342,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -5989,7 +6371,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_1",
               "SourceString": "爆发输出",
-              "LocalizedString": "Burst DPS"
+              "LocalizedString": "爆发输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -6018,7 +6400,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Sagiri_tag_1",
               "SourceString": "控制",
-              "LocalizedString": "Control"
+              "LocalizedString": "控制"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -6076,7 +6458,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_004x100.player_004x100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -6087,7 +6469,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_004",
           "SourceString": "安魂曲",
-          "LocalizedString": "Lacrimosa"
+          "LocalizedString": "安魂曲"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -6106,18 +6488,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC004_homeplace",
           "SourceString": "异象管理局禁制机动队四队",
-          "LocalizedString": "Bureau of Anomaly Control, ETD-4"
+          "LocalizedString": "异象管理局禁制机动队四队"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC004_introduction",
           "SourceString": "异象管理局员工后勤报修次数最多记录保持者。",
-          "LocalizedString": "Holds the record for most maintenance requests submitted by BAC staff."
+          "LocalizedString": "异象管理局员工后勤报修次数最多记录保持者。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1056"
+            "AvatarID": "1056"
           }
         ],
         "ItemUseCount": 1,
@@ -6275,7 +6657,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -6304,7 +6686,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -6333,7 +6715,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_2",
               "SourceString": "持续伤害",
-              "LocalizedString": "DoT"
+              "LocalizedString": "持续伤害"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -6391,7 +6773,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_haiyue_100.player_haiyue_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -6402,7 +6784,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_070",
           "SourceString": "海月",
-          "LocalizedString": "Aurelia"
+          "LocalizedString": "海月"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -6421,18 +6803,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC1029_006",
           "SourceString": "玉饼街居民协会",
-          "LocalizedString": "/"
+          "LocalizedString": "玉饼街居民协会"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC1029_007",
           "SourceString": "认识海月后才知道的海特洛市冷知识其一：驾驶水母上路不算违章。",
-          "LocalizedString": "A fun fact about Hethereau, thanks to meeting Aurelia: cruising the streets on a jellyfish isn't a traffic violation."
+          "LocalizedString": "认识海月后才知道的海特洛市冷知识其一：驾驶水母上路不算违章。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1070"
+            "AvatarID": "1070"
           }
         ],
         "ItemUseCount": 1,
@@ -6590,7 +6972,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -6619,7 +7001,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -6677,7 +7059,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_lingke_100.player_lingke_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -6688,7 +7070,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_072",
           "SourceString": "灵可",
-          "LocalizedString": "Linko"
+          "LocalizedString": "灵可"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -6712,7 +7094,7 @@
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1072"
+            "AvatarID": "1072"
           }
         ],
         "ItemUseCount": 1,
@@ -6826,7 +7208,9 @@
             "lingke_jh_0002",
             "lingke_jh_0003",
             "lingke_jh_0004",
-            "lingke_jh_0005"
+            "lingke_jh_0005",
+            "lingke_0011",
+            "lingke_0006_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -6907,7 +7291,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -6936,7 +7320,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_1",
               "SourceString": "爆发输出",
-              "LocalizedString": "Burst DPS"
+              "LocalizedString": "爆发输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -6965,7 +7349,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Nanally_tag_2",
               "SourceString": "追加攻击",
-              "LocalizedString": "Follow-up Attack"
+              "LocalizedString": "追加攻击"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -7023,7 +7407,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_073_100.player_073_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -7034,7 +7418,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_073",
           "SourceString": "小吱",
-          "LocalizedString": "Chiz"
+          "LocalizedString": "小吱"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -7053,18 +7437,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC026_006",
           "SourceString": "德沃夏克家族",
-          "LocalizedString": "Dvořák Family"
+          "LocalizedString": "德沃夏克家族"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC026_007",
           "SourceString": "虽然看起来有些胆小却是粉爪银行最靠谱的经理。",
-          "LocalizedString": "Though she may seem a bit timid, she's the Pink Paws Bank's most dependable manager."
+          "LocalizedString": "虽然看起来有些胆小却是粉爪银行最靠谱的经理。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1073"
+            "AvatarID": "1073"
           }
         ],
         "ItemUseCount": 1,
@@ -7178,7 +7562,11 @@
             "xiaozhi_jh_0002",
             "xiaozhi_jh_0003",
             "xiaozhi_jh_0004",
-            "xiaozhi_jh_0005"
+            "xiaozhi_jh_0005",
+            "xiaozhi_0013",
+            "xiaozhi_0014",
+            "xiaozhi_0009_ParadeFloat",
+            "xiaozhi_0006_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -7259,7 +7647,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -7288,7 +7676,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -7346,7 +7734,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_yiluoyi_100.player_yiluoyi_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -7357,7 +7745,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_075",
           "SourceString": "伊洛伊",
-          "LocalizedString": "Iroi"
+          "LocalizedString": "伊洛伊"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -7376,18 +7764,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC026_006",
           "SourceString": "德沃夏克家族",
-          "LocalizedString": "Dvořák Family"
+          "LocalizedString": "德沃夏克家族"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC026_007",
           "SourceString": "虽然看起来有些胆小却是粉爪银行最靠谱的经理。",
-          "LocalizedString": "Though she may seem a bit timid, she's the Pink Paws Bank's most dependable manager."
+          "LocalizedString": "虽然看起来有些胆小却是粉爪银行最靠谱的经理。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1075"
+            "AvatarID": "1075"
           }
         ],
         "ItemUseCount": 1,
@@ -7501,7 +7889,10 @@
             "yiluoyi_jh_0002",
             "yiluoyi_jh_0003",
             "yiluoyi_jh_0004",
-            "yiluoyi_jh_0005"
+            "yiluoyi_jh_0005",
+            "yiluoyi_0011",
+            "yiluoyi_0009_ParadeFloat",
+            "yiluoyi_0010_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -7582,7 +7973,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Adler_tag_0",
               "SourceString": "生存",
-              "LocalizedString": "Survival"
+              "LocalizedString": "生存"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -7611,7 +8002,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Jin_tag_1",
               "SourceString": "治疗",
-              "LocalizedString": "Healing"
+              "LocalizedString": "治疗"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -7640,7 +8031,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Haniel_tag_2",
               "SourceString": "输出增益",
-              "LocalizedString": "DMG Boost"
+              "LocalizedString": "输出增益"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -7669,7 +8060,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Haniel_tag_3",
               "SourceString": "召唤",
-              "LocalizedString": "Summoner"
+              "LocalizedString": "召唤"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -7727,7 +8118,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_kaesi1_100.player_kaesi1_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -7738,7 +8129,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_071",
           "SourceString": "卡厄斯",
-          "LocalizedString": "Chaos"
+          "LocalizedString": "卡厄斯"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -7757,18 +8148,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC005_homeplace",
           "SourceString": "异象管理局禁制机动队四队",
-          "LocalizedString": "Bureau of Anomaly Control, ETD-4"
+          "LocalizedString": "异象管理局禁制机动队四队"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC005_introduction",
           "SourceString": "常被认为是E.T.D四队队长的副队长。",
-          "LocalizedString": "Often mistaken for Squad 4's captain, despite being the lieutenant."
+          "LocalizedString": "常被认为是E.T.D四队队长的副队长。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1071"
+            "AvatarID": "1071"
           }
         ],
         "ItemUseCount": 1,
@@ -7884,7 +8275,10 @@
             "kaesi_jh_0001",
             "kaesi_jh_0002",
             "kaesi_jh_0003",
-            "kaesi_jh_0004"
+            "kaesi_jh_0004",
+            "kaesi_0014",
+            "kaesi_0009_ParadeFloat",
+            "kaesi_0013_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -7965,7 +8359,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -7994,7 +8388,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -8052,7 +8446,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_zhenhong_100.player_zhenhong_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -8063,7 +8457,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_076",
           "SourceString": "真红",
-          "LocalizedString": "Crimson"
+          "LocalizedString": "真红"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -8082,18 +8476,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC032_006",
           "SourceString": "异象管理局收容二组",
-          "LocalizedString": "Bureau of Anomaly Control, CSU-2"
+          "LocalizedString": "异象管理局收容二组"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC032_007",
           "SourceString": "习惯与人保持距离的冷面行动派。",
-          "LocalizedString": "A cold, distant type who's used to keeping people at arm's length."
+          "LocalizedString": "习惯与人保持距离的冷面行动派。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1076"
+            "AvatarID": "1076"
           }
         ],
         "ItemUseCount": 1,
@@ -8210,7 +8604,10 @@
             "zhenhong_jh_0003",
             "zhenhong_0013",
             "zhenhong_0014",
-            "zhenhong_0015"
+            "zhenhong_0015",
+            "zhenhong_0016",
+            "zhenhong_0007_ParadeFloat",
+            "zhenhong_0009_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -8291,7 +8688,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -8320,7 +8717,352 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
+            },
+            "TagBgIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TagIcon": {
+              "AssetPathName": "/Game/UI/UI/player/TAG_Icon/YH_UI_icon_Tag_zhuli.YH_UI_icon_Tag_zhuli",
+              "SubPathString": ""
+            },
+            "TagDesc": {
+              "CultureInvariantString": null
+            },
+            "TagColorBgColor": {
+              "SpecifiedColor": {
+                "R": 0.686686,
+                "G": 0.078187,
+                "B": 0.078187,
+                "A": 1.0,
+                "Hex": "D84F4F"
+              },
+              "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+            }
+          }
+        ],
+        "bIsLimitAmount": false,
+        "bIsManual": true,
+        "bIsInvite": true,
+        "bIsDropActor": false,
+        "DropActorClass": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "PickupType": "EItemDropPickupType::Pickup_Auto",
+        "DropSoundOverride": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "PickupSoundOverride": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "DropEffectNiagaraOverride": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "bApplyQualityColorToDropEffect": true,
+        "DropHeightOffset": 0.0
+      },
+      "1078": {
+        "ItemType": "EItemType::ITEM_TYPE_CHARACTER",
+        "ItemClassOverride": null,
+        "ItemTags": [],
+        "ItemIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_0/200_Fashion_1078_0.200_Fashion_1078_0",
+          "SubPathString": ""
+        },
+        "ItemIconSmall": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ItemIconBig": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_0/256_Fashion_1078_0.256_Fashion_1078_0",
+          "SubPathString": ""
+        },
+        "ItemName": {
+          "TableId": "/Game/Text/ST_Player.ST_Player",
+          "Key": "Role_Name_078",
+          "SourceString": "妮夏",
+          "LocalizedString": "妮夏"
+        },
+        "MaxAmount": 1,
+        "bUseMaxAmountLimitID": false,
+        "bNotImmediateSerialize": false,
+        "bIsBind": false,
+        "RelateBindItemID": "None",
+        "RelateUnbindItemID": "None",
+        "ItemQuality": "EItemQuality::ITEM_QUALITY_ORANGE",
+        "ItemCD": 0.0,
+        "ItemCDUseRealTime": false,
+        "ExpireTime": [],
+        "ExpireAlarmTime": 259200.0,
+        "TimeLimit": null,
+        "ItemEffectType": "EItemEffectType::NoEffect",
+        "UseContext": {
+          "TableId": "/Game/Text/ST_File.ST_File",
+          "Key": "NPC004_homeplace",
+          "SourceString": "异象管理局禁制机动队四队",
+          "LocalizedString": "异象管理局禁制机动队四队"
+        },
+        "Description": {
+          "TableId": "/Game/Text/ST_File.ST_File",
+          "Key": "NPC004_introduction",
+          "SourceString": "异象管理局员工后勤报修次数最多记录保持者。",
+          "LocalizedString": "异象管理局员工后勤报修次数最多记录保持者。"
+        },
+        "LimitScenes": [],
+        "ToolDatas": [
+          {
+            "AvatarID": "1078"
+          }
+        ],
+        "ItemUseCount": 1,
+        "bAutoUseWhenAdd": false,
+        "bAutoUseItemNeedPopAwardsWindow": false,
+        "bCanDiscard": false,
+        "DiscardDropID": "None",
+        "SellData": [],
+        "bDisplayedWhenObtain": false,
+        "bUndisplayFirstAddMessageTips": false,
+        "bUndisplayCommonAddMessageTips": true,
+        "bUseAddMessageTips": true,
+        "AddMessageTipsIDs": [],
+        "BagFunctions": 0,
+        "CanDestory": false,
+        "bUseSuccessWhenNotDeduct": false,
+        "MeltPackID": "melt_Nitsa",
+        "OutputSourceID": "None",
+        "ExpandableAttributes": {
+          "ExpandedAttributes": []
+        },
+        "ExtensionData": null,
+        "ElementData": {
+          "CharacterActorClass": {
+            "AssetPathName": "/Game/Blueprints/Character/Player/player_078_Nitsa.player_078_Nitsa_C",
+            "SubPathString": ""
+          },
+          "UISimpleCharacterActorClass": {
+            "AssetPathName": "/Game/Blueprints/Character/PlayerUIShow/PlayerUIShow_078.PlayerUIShow_078_C",
+            "SubPathString": ""
+          },
+          "PropModifyID": "Nitsa_base",
+          "CultivationIcon": {
+            "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_0/256_Fashion_1078_0.256_Fashion_1078_0",
+            "SubPathString": ""
+          },
+          "CharacterElementType": "ECharacterElementType::CHARACTER_ELEMENT_TYPE_PSYCHE",
+          "CharacterGroupType": "ECharacterGroupType::CHARACTER_GROUP_TYPE_ONE",
+          "UpgradePackId": "character_Upgrade",
+          "UpgradeModifyPackId": "Nitsa_lv",
+          "BreakthroughPackId": "Nitsa_Breakthrough",
+          "AwakenCostItem": "Characterawaken_Nitsa:1",
+          "MaxAwakenLevel": 6,
+          "AwakenIconList": [],
+          "AwakenSpineUI": {
+            "AssetPathName": "/Game/UI/Blueprints/Character/Awaken/BPUI_CharacterAwakenSpine_1078.BPUI_CharacterAwakenSpine_1078_C",
+            "SubPathString": ""
+          },
+          "MaxAwakenAwardDropId": "None",
+          "ForkId": "None",
+          "EquipmentSlotID": "EquipmentSlots_nitsa",
+          "EquipBaseplateStaticMesh": {
+            "AssetPathName": "/Game/Environment/NPCprops/Items/Handhelds/SM_Handhelds_Tetris_033.SM_Handhelds_Tetris_033",
+            "SubPathString": ""
+          },
+          "EquipInnerReactionLayerStaticMesh": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "EquipmentHandleBaseLockedEffectIndex": 0,
+          "UIScale": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "CameraUpHeight": 32.0,
+          "CameraOffsets": 3.5,
+          "ForkMeshOffsets": 8.0,
+          "EquipmentHandMeshOffsets": -10.0,
+          "bIsAutoEquip": false,
+          "AbyssAssistBuff": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "AbilityUIIcon": {
+            "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_0/1024_Fashion_1078_0.1024_Fashion_1078_0",
+            "SubPathString": ""
+          },
+          "AbilityUIColor": {
+            "SpecifiedColor": {
+              "R": 1.0,
+              "G": 0.0,
+              "B": 1.0,
+              "A": 1.0,
+              "Hex": "FF00FF"
+            },
+            "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+          },
+          "UIStackStyleTemplet": {
+            "AssetPathName": "/Game/UI/Blueprints/Skill/BufferStack/BPUI_NitsaMain.BPUI_NitsaMain_C",
+            "SubPathString": ""
+          },
+          "UIExCharacterSlotTemplate": {
+            "AssetPathName": "/Game/UI/Blueprints/Skill/BufferStack/BPUI_NitsaSlot.BPUI_NitsaSlot_C",
+            "SubPathString": ""
+          },
+          "SkillBtnExtraCustomUIClassMap": [
+            {
+              "Key": "InputID_UltSkill",
+              "Value": {
+                "AssetPathName": "/Game/UI/Blueprints/Skill/Skill/SkillExtraUI/BPUI_NitsaQSkillExtra.BPUI_NitsaQSkillExtra_C",
+                "SubPathString": ""
+              }
+            },
+            {
+              "Key": "InputID_Skill",
+              "Value": {
+                "AssetPathName": "/Game/UI/Blueprints/Skill/Skill/SkillExtraUI/BPUI_NitsaESkillExtra.BPUI_NitsaESkillExtra_C",
+                "SubPathString": ""
+              }
+            },
+            {
+              "Key": "InputID_Melee",
+              "Value": {
+                "AssetPathName": "/Game/UI/Blueprints/Skill/Skill/SkillExtraUI/BPUI_NitsaMSkillExtra.BPUI_NitsaMSkillExtra_C",
+                "SubPathString": ""
+              }
+            }
+          ],
+          "bIsHoldWeapon": false,
+          "MotionData": [
+            "Nitsa_0001",
+            "Nitsa_0002",
+            "Nitsa_0003",
+            "Nitsa_0004",
+            "Nitsa_0005",
+            "Nitsa_0006",
+            "Nitsa_0007",
+            "Nitsa_0008",
+            "Nitsa_0009",
+            "Nitsa_jh_0001",
+            "Nitsa_jh_0002",
+            "Nitsa_jh_0003",
+            "Nitsa_0010",
+            "Nitsa_0011",
+            "Nitsa_0006_ParadeFloat"
+          ],
+          "FashionList": [
+            {
+              "FashionID": "Fashion_1078_nighty",
+              "FashionItemID": "EquipmentUpMaterial_lv3",
+              "FashionIconInviteForm": {
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/UI_Mask_Fashion_Character_nixia_612.UI_Mask_Fashion_Character_nixia_612",
+                "SubPathString": ""
+              },
+              "FashionIconNpcForm": {
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/UI_Mask_Fashion_UI_nixia_744.UI_Mask_Fashion_UI_nixia_744",
+                "SubPathString": ""
+              },
+              "FashionSmallIcon": {
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/BPUI_CharacterChange16.BPUI_CharacterChange16",
+                "SubPathString": ""
+              },
+              "CharacterClass": {
+                "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/BP_Companion_Character_031.BP_Companion_Character_031_C",
+                "SubPathString": ""
+              }
+            }
+          ],
+          "DefaultFashionID": "Fashion_1078_nighty",
+          "UnlockLevel": 4,
+          "bTeachingEnable": true,
+          "CharacterIllustration": {
+            "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_0/2560_Fashion_1078_0.2560_Fashion_1078_0",
+            "SubPathString": ""
+          },
+          "CharacterTrackId": "Likeability_025",
+          "TrackOffset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "LikeabilityID": "1078",
+          "bCheckShowTime": true,
+          "ShowTime": {
+            "MainlandTime": {
+              "Year": 2026,
+              "Month": 12,
+              "Day": 17,
+              "Hour": 6,
+              "minute": 30,
+              "Second": 0
+            },
+            "OverseaTime": {
+              "Year": 2026,
+              "Month": 12,
+              "Day": 22,
+              "Hour": 22,
+              "minute": 30,
+              "Second": 0
+            },
+            "OverseaUseUTCTime": true
+          },
+          "AwakenAwards": [
+            {
+              "Key": "6",
+              "Value": "drop_BusinessCard_Characterawaken_Nitsa"
+            }
+          ],
+          "CharGenderType": "ECharGenderType::female",
+          "FormationCharacterRotationArr": [],
+          "bPlaySequence": true,
+          "CharacterSequence": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "bIsPublic": false
+        },
+        "QuickUseType": "EItemQuickUseType::QuickUse_Disabled",
+        "bIsShowAmount": true,
+        "PlayerViewTagArray": [
+          {
+            "TagText": {
+              "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
+              "Key": "lacrimosa_tag_0",
+              "SourceString": "输出",
+              "LocalizedString": "输出"
+            },
+            "TagBgIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
+              "SubPathString": ""
+            },
+            "TagIcon": {
+              "AssetPathName": "/Game/UI/UI/player/TAG_Icon/YH_UI_icon_MainTag01.YH_UI_icon_MainTag01",
+              "SubPathString": ""
+            },
+            "TagDesc": {
+              "CultureInvariantString": null
+            },
+            "TagColorBgColor": {
+              "SpecifiedColor": {
+                "R": 1.0,
+                "G": 0.0,
+                "B": 1.0,
+                "A": 1.0,
+                "Hex": "FF00FF"
+              },
+              "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+            }
+          },
+          {
+            "TagText": {
+              "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
+              "Key": "lacrimosa_tag_1",
+              "SourceString": "主力输出",
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -8378,7 +9120,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_lingke_100.player_lingke_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -8389,7 +9131,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_004",
           "SourceString": "安魂曲",
-          "LocalizedString": "Lacrimosa"
+          "LocalizedString": "安魂曲"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -8408,18 +9150,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC004_homeplace",
           "SourceString": "异象管理局禁制机动队四队",
-          "LocalizedString": "Bureau of Anomaly Control, ETD-4"
+          "LocalizedString": "异象管理局禁制机动队四队"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC004_introduction",
           "SourceString": "异象管理局员工后勤报修次数最多记录保持者。",
-          "LocalizedString": "Holds the record for most maintenance requests submitted by BAC staff."
+          "LocalizedString": "异象管理局员工后勤报修次数最多记录保持者。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1091"
+            "AvatarID": "1091"
           }
         ],
         "ItemUseCount": 1,
@@ -8577,7 +9319,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -8606,7 +9348,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -8635,7 +9377,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_2",
               "SourceString": "持续伤害",
-              "LocalizedString": "DoT"
+              "LocalizedString": "持续伤害"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -8693,7 +9435,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/100/player_mingyin_100.player_mingyin_100",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -8704,7 +9446,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_057",
           "SourceString": "明音凛",
-          "LocalizedString": "Akane Rin"
+          "LocalizedString": "明音凛"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -8723,18 +9465,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC005_homeplace",
           "SourceString": "异象管理局禁制机动队四队",
-          "LocalizedString": "Bureau of Anomaly Control, ETD-4"
+          "LocalizedString": "异象管理局禁制机动队四队"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC005_introduction",
           "SourceString": "常被认为是E.T.D四队队长的副队长。",
-          "LocalizedString": "Often mistaken for Squad 4's captain, despite being the lieutenant."
+          "LocalizedString": "常被认为是E.T.D四队队长的副队长。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1057"
+            "AvatarID": "1057"
           }
         ],
         "ItemUseCount": 1,
@@ -8853,7 +9595,9 @@
             "Akane_jh_0001",
             "Akane_jh_0002",
             "Akane_jh_0003",
-            "Akane_jh_0004"
+            "Akane_jh_0004",
+            "Akane_0008",
+            "Akane_0007_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -8934,7 +9678,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -8963,7 +9707,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -9051,18 +9795,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC032_006",
           "SourceString": "异象管理局收容二组",
-          "LocalizedString": "Bureau of Anomaly Control, CSU-2"
+          "LocalizedString": "异象管理局收容二组"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC032_007",
           "SourceString": "习惯与人保持距离的冷面行动派。",
-          "LocalizedString": "A cold, distant type who's used to keeping people at arm's length."
+          "LocalizedString": "习惯与人保持距离的冷面行动派。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1074"
+            "AvatarID": "1074"
           }
         ],
         "ItemUseCount": 1,
@@ -9108,7 +9852,7 @@
           "MaxAwakenLevel": 6,
           "AwakenIconList": [],
           "AwakenSpineUI": {
-            "AssetPathName": "/Game/UI/Blueprints/Character/Awaken/BPUI_CharacterAwakenSpine_1076.BPUI_CharacterAwakenSpine_1076_C",
+            "AssetPathName": "/Game/UI/Blueprints/Character/Awaken/BPUI_CharacterAwakenSpine_1074.BPUI_CharacterAwakenSpine_1074_C",
             "SubPathString": ""
           },
           "MaxAwakenAwardDropId": "None",
@@ -9185,24 +9929,28 @@
             "exe_0006",
             "exe_0007",
             "exe_0008",
+            "exe_0009",
             "exe_jh_0001",
             "exe_jh_0002",
-            "exe_jh_0003"
+            "exe_jh_0003",
+            "exe_jh_0004",
+            "exe_0010",
+            "exe_0006_ParadeFloat"
           ],
           "FashionList": [
             {
               "FashionID": "Fashion_1074_nighty",
               "FashionItemID": "EquipmentUpMaterial_lv3",
               "FashionIconInviteForm": {
-                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/UI_Mask_Fashion_Character_zhenhong.UI_Mask_Fashion_Character_zhenhong",
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/UI_Mask_Fashion_Character_exe_612.UI_Mask_Fashion_Character_exe_612",
                 "SubPathString": ""
               },
               "FashionIconNpcForm": {
-                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/UI_Mask_Fashion_UI_zhenhong.UI_Mask_Fashion_UI_zhenhong",
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/UI_Mask_Fashion_UI_exe_744.UI_Mask_Fashion_UI_exe_744",
                 "SubPathString": ""
               },
               "FashionSmallIcon": {
-                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/BPUI_CharacterChange8.BPUI_CharacterChange8",
+                "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/BPUI_CharacterChange15.BPUI_CharacterChange15",
                 "SubPathString": ""
               },
               "CharacterClass": {
@@ -9218,29 +9966,29 @@
             "AssetPathName": "/Game/UI/UI_Icon/Appearance/1074/Fashion_1074_0/2560_Fashion_1074_0.2560_Fashion_1074_0",
             "SubPathString": ""
           },
-          "CharacterTrackId": "None",
+          "CharacterTrackId": "Likeability_024",
           "TrackOffset": {
             "X": 0.0,
             "Y": 0.0,
             "Z": 0.0
           },
           "LikeabilityID": "1074",
-          "bCheckShowTime": true,
+          "bCheckShowTime": false,
           "ShowTime": {
             "MainlandTime": {
-              "Year": 2026,
-              "Month": 11,
-              "Day": 26,
-              "Hour": 6,
-              "minute": 30,
+              "Year": 1,
+              "Month": 1,
+              "Day": 1,
+              "Hour": 0,
+              "minute": 0,
               "Second": 0
             },
             "OverseaTime": {
-              "Year": 2026,
-              "Month": 12,
-              "Day": 2,
-              "Hour": 6,
-              "minute": 30,
+              "Year": 1,
+              "Month": 1,
+              "Day": 1,
+              "Hour": 0,
+              "minute": 0,
               "Second": 0
             },
             "OverseaUseUTCTime": true
@@ -9268,7 +10016,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_0",
               "SourceString": "输出",
-              "LocalizedString": "Damage"
+              "LocalizedString": "输出"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -9297,7 +10045,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "lacrimosa_tag_1",
               "SourceString": "主力输出",
-              "LocalizedString": "Main DPS"
+              "LocalizedString": "主力输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -9326,7 +10074,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Haniel_tag_3",
               "SourceString": "召唤",
-              "LocalizedString": "Summoner"
+              "LocalizedString": "召唤"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -9395,7 +10143,7 @@
           "TableId": "/Game/Text/ST_Player.ST_Player",
           "Key": "Role_Name_090",
           "SourceString": "曳尔沐",
-          "LocalizedString": "Elyms"
+          "LocalizedString": "曳尔沐"
         },
         "MaxAmount": 1,
         "bUseMaxAmountLimitID": false,
@@ -9414,18 +10162,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC032_006",
           "SourceString": "异象管理局收容二组",
-          "LocalizedString": "Bureau of Anomaly Control, CSU-2"
+          "LocalizedString": "异象管理局收容二组"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC032_007",
           "SourceString": "习惯与人保持距离的冷面行动派。",
-          "LocalizedString": "A cold, distant type who's used to keeping people at arm's length."
+          "LocalizedString": "习惯与人保持距离的冷面行动派。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1090"
+            "AvatarID": "1090"
           }
         ],
         "ItemUseCount": 1,
@@ -9469,68 +10217,7 @@
           "BreakthroughPackId": "elyms_Breakthrough",
           "AwakenCostItem": "Characterawaken_elyms:1",
           "MaxAwakenLevel": 6,
-          "AwakenIconList": [
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs44.jxcs44",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs38.jxcs38",
-                "SubPathString": ""
-              }
-            },
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs46.jxcs46",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs40.jxcs40",
-                "SubPathString": ""
-              }
-            },
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs43.jxcs43",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs37.jxcs37",
-                "SubPathString": ""
-              }
-            },
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs47.jxcs47",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs41.jxcs41",
-                "SubPathString": ""
-              }
-            },
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs48.jxcs48",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs42.jxcs42",
-                "SubPathString": ""
-              }
-            },
-            {
-              "HeadIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs45.jxcs45",
-                "SubPathString": ""
-              },
-              "MaskIcon": {
-                "AssetPathName": "/Game/UI/UI_Icon/Awaken/cs/jxcs39.jxcs39",
-                "SubPathString": ""
-              }
-            }
-          ],
+          "AwakenIconList": [],
           "AwakenSpineUI": {
             "AssetPathName": "/Game/UI/Blueprints/Character/Awaken/BPUI_CharacterAwakenSpine_1090.BPUI_CharacterAwakenSpine_1090_C",
             "SubPathString": ""
@@ -9614,7 +10301,9 @@
             "elms_jh_0001",
             "elms_jh_0002",
             "elms_jh_0003",
-            "elms_jh_0004"
+            "elms_jh_0004",
+            "elms_0011",
+            "elms_0006_ParadeFloat"
           ],
           "FashionList": [
             {
@@ -9695,7 +10384,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Sagiri_tag_0",
               "SourceString": "增益",
-              "LocalizedString": "Buff"
+              "LocalizedString": "增益"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -9724,7 +10413,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_2",
               "SourceString": "即瞬环合",
-              "LocalizedString": "Instant Cycle"
+              "LocalizedString": "即瞬环合"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -9753,7 +10442,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Haniel_tag_2",
               "SourceString": "输出增益",
-              "LocalizedString": "DMG Boost"
+              "LocalizedString": "输出增益"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -9782,7 +10471,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Female_tag_1",
               "SourceString": "爆发输出",
-              "LocalizedString": "Burst DPS"
+              "LocalizedString": "爆发输出"
             },
             "TagBgIcon": {
               "AssetPathName": "",
@@ -9840,7 +10529,7 @@
           "SubPathString": ""
         },
         "ItemIconSmall": {
-          "AssetPathName": "/Game/UI/UI_Icon/AvatarImage/player_1999.player_1999",
+          "AssetPathName": "",
           "SubPathString": ""
         },
         "ItemIconBig": {
@@ -9867,18 +10556,18 @@
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "NPC003_homeplace",
           "SourceString": "异象管理局禁制机动队四队",
-          "LocalizedString": "Bureau of Anomaly Control, ETD-4"
+          "LocalizedString": "异象管理局禁制机动队四队"
         },
         "Description": {
           "TableId": "/Game/Text/ST_File.ST_File",
           "Key": "F_NPC003_007",
           "SourceString": "危险又迷人的E.T.D成员，代表局长令人捉摸不定的择人标准。",
-          "LocalizedString": "A dangerous yet captivating ETD member who represents the director's unpredictable hiring standards."
+          "LocalizedString": "危险又迷人的E.T.D成员，代表局长令人捉摸不定的择人标准。"
         },
         "LimitScenes": [],
         "ToolDatas": [
           {
-            "AvatarId": "1999"
+            "AvatarID": "1999"
           }
         ],
         "ItemUseCount": 1,
@@ -10045,7 +10734,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Adler_tag_0",
               "SourceString": "生存",
-              "LocalizedString": "Survival"
+              "LocalizedString": "生存"
             },
             "TagBgIcon": {
               "AssetPathName": "/Game/UI/UI/player/YH_UI_icon_TagBG.YH_UI_icon_TagBG",
@@ -10074,7 +10763,7 @@
               "TableId": "/Game/Text/ST_CharacterTag.ST_CharacterTag",
               "Key": "Fadia_tag_1",
               "SourceString": "伤害分摊",
-              "LocalizedString": "DMG Redirection"
+              "LocalizedString": "伤害分摊"
             },
             "TagBgIcon": {
               "AssetPathName": "",

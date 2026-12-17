@@ -44,26 +44,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00101_Name",
           "SourceString": "伊波恩古董店",
-          "LocalizedString": "Eibon Antique Shop"
+          "LocalizedString": "伊波恩古董店"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00101_Title",
           "SourceString": "总有一天你会渴望回到这里。",
-          "LocalizedString": "Someday you'll find yourself longing to return here."
+          "LocalizedString": "总有一天你会渴望回到这里。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00102": {
         "Comment": "",
@@ -97,26 +98,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00102_Name",
           "SourceString": "桥间地商业区",
-          "LocalizedString": "Bridge Crossings Commercial District"
+          "LocalizedString": "桥间地商业区"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00102_Title",
           "SourceString": "桥间地最繁华的街口，闲逛的好去处。",
-          "LocalizedString": "The busiest intersection in Bridge Crossings, and the perfect spot for a leisurely stroll."
+          "LocalizedString": "桥间地最繁华的街口，闲逛的好去处。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00103": {
         "Comment": "",
@@ -150,26 +152,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00103_Name",
           "SourceString": "斯特利速递",
-          "LocalizedString": "Sterry Express"
+          "LocalizedString": "斯特利速递"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00103_Title",
           "SourceString": "「只要钱到位，什么都能送！」",
-          "LocalizedString": "\"As long as the money's right, we'll deliver anything!\""
+          "LocalizedString": "「只要钱到位，什么都能送！」"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00104": {
         "Comment": "",
@@ -203,26 +206,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00104_Name",
           "SourceString": "绿墙坡观景台",
-          "LocalizedString": "Green Wall Slope Observatory"
+          "LocalizedString": "绿墙坡观景台"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00104_Title",
           "SourceString": "将桥间地收入眼中。",
-          "LocalizedString": "Take in all of Bridge Crossings at a glance."
+          "LocalizedString": "将桥间地收入眼中。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00105": {
         "Comment": "",
@@ -256,26 +260,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00105_Name",
           "SourceString": "魔女之家",
-          "LocalizedString": "The Witch's House"
+          "LocalizedString": "魔女之家"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00105_Title",
           "SourceString": "笼中鸟透过水晶，窥视你的命运。",
-          "LocalizedString": "A caged bird peers through crystal, glimpsing your destiny."
+          "LocalizedString": "笼中鸟透过水晶，窥视你的命运。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00106": {
         "Comment": "",
@@ -309,26 +314,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00106_Name",
           "SourceString": "新越车行",
-          "LocalizedString": "New Way"
+          "LocalizedString": "新越车行"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00106_Title",
           "SourceString": "年轻人的第一辆代步车，就选新越。",
-          "LocalizedString": "For your first ride, choose Novus."
+          "LocalizedString": "年轻人的第一辆代步车，就选新越。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00201": {
         "Comment": "",
@@ -362,26 +368,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00201_Name",
           "SourceString": "汽车影院",
-          "LocalizedString": "Drive-in Theater"
+          "LocalizedString": "汽车影院"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00201_Title",
           "SourceString": "没有座位的露天影院，记得开车或自备板凳。",
-          "LocalizedString": "An outdoor theater with no seats. Remember to bring your car or a folding chair."
+          "LocalizedString": "没有座位的露天影院，记得开车或自备板凳。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00202": {
         "Comment": "",
@@ -415,26 +422,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00202_Name",
           "SourceString": "湛望露营地",
-          "LocalizedString": "Bluegaze Campground"
+          "LocalizedString": "湛望露营地"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00202_Title",
           "SourceString": "山的终点，海的起点。",
-          "LocalizedString": "Where the mountains end, the ocean begins."
+          "LocalizedString": "山的终点，海的起点。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00203": {
         "Comment": "",
@@ -468,26 +476,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00203_Name",
           "SourceString": "未闻浦站台",
-          "LocalizedString": "Unheard Shores Platform"
+          "LocalizedString": "未闻浦站台"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00203_Title",
           "SourceString": "骗你的，我们不去世界尽头。",
-          "LocalizedString": "Just kidding! You'll definitely be able to hear these waters."
+          "LocalizedString": "骗你的，我们不去世界尽头。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00204": {
         "Comment": "",
@@ -521,26 +530,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00204_Name",
           "SourceString": "奥利哈刚「理想馆」",
-          "LocalizedString": "Orichalcos Imaginist"
+          "LocalizedString": "奥利哈刚「理想馆」"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00204_Title",
           "SourceString": "穹顶以下，海平面以上，在此之间是众人的欢呼。",
-          "LocalizedString": "Echoes of a cheering crowd linger beneath the sky and above the sea."
+          "LocalizedString": "穹顶以下，海平面以上，在此之间是众人的欢呼。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00205": {
         "Comment": "",
@@ -574,26 +584,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00205_Name",
           "SourceString": "塞润尼缇庄园",
-          "LocalizedString": "Serenetti Manor"
+          "LocalizedString": "塞润尼缇庄园"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00205_Title",
           "SourceString": "如今，丛生的草木才是这里的主人。",
-          "LocalizedString": "Now, the overgrown vegetation has become the true ruler of this place."
+          "LocalizedString": "如今，丛生的草木才是这里的主人。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00301": {
         "Comment": "",
@@ -627,26 +638,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00301_Name",
           "SourceString": "纳库佩达许愿池",
-          "LocalizedString": "Nacupeda Wishing Pool"
+          "LocalizedString": "纳库佩达许愿池"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00301_Title",
           "SourceString": "你的愿望，纳库佩达已经听到了。至于能不能实现……就看你自己的「期望」有多强了！",
-          "LocalizedString": "Nacupeda has heard your wish. As for whether it can come true… that depends on how strong your own aspirations are!"
+          "LocalizedString": "你的愿望，纳库佩达已经听到了。至于能不能实现……就看你自己的「期望」有多强了！"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00302": {
         "Comment": "",
@@ -680,26 +692,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00302_Name",
           "SourceString": "玉饼街街口",
-          "LocalizedString": "Tamamochi Street Entrance"
+          "LocalizedString": "玉饼街街口"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00302_Title",
           "SourceString": "平凡的街道上洋溢着简单的幸福。",
-          "LocalizedString": "Simple happiness fills this ordinary street."
+          "LocalizedString": "平凡的街道上洋溢着简单的幸福。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00303": {
         "Comment": "",
@@ -733,26 +746,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00303_Name",
           "SourceString": "克莱门学园大门",
-          "LocalizedString": "Clement Academy Main Gate"
+          "LocalizedString": "克莱门学园大门"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00303_Title",
           "SourceString": "无关人员禁止入内；学生不得擅自外出。",
-          "LocalizedString": "NO UNAUTHORIZED ENTRY. STUDENTS MAY NOT LEAVE WITHOUT PERMISSION"
+          "LocalizedString": "无关人员禁止入内；学生不得擅自外出。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00304": {
         "Comment": "",
@@ -786,26 +800,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00304_Name",
           "SourceString": "折千市场入口",
-          "LocalizedString": "Origami Market Entrance"
+          "LocalizedString": "折千市场入口"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00304_Title",
           "SourceString": "全海特洛最实惠的市场，希望你省下的钱能比来这儿的路费多。",
-          "LocalizedString": "Hethereau's best prices. We hope you save more money than you spend getting here."
+          "LocalizedString": "全海特洛最实惠的市场，希望你省下的钱能比来这儿的路费多。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00305": {
         "Comment": "",
@@ -839,26 +854,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00305_Name",
           "SourceString": "落雨庭",
-          "LocalizedString": "Raindrop Court"
+          "LocalizedString": "落雨庭"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00305_Title",
           "SourceString": "雨从亭檐落下的时候，你在想什么？",
-          "LocalizedString": "What's on your mind when the rain falls from the pavilion's eaves?"
+          "LocalizedString": "雨从亭檐落下的时候，你在想什么？"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00306": {
         "Comment": "",
@@ -892,26 +908,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00306_Name",
           "SourceString": "海特洛市立医院",
-          "LocalizedString": "Hethereau Municipal Hospital"
+          "LocalizedString": "海特洛市立医院"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00306_Title",
           "SourceString": "海特洛规模最大的医院，市民健康的坚固防线。",
-          "LocalizedString": "Hethereau's largest hospital, a safeguard for citizen health."
+          "LocalizedString": "海特洛规模最大的医院，市民健康的坚固防线。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00401": {
         "Comment": "",
@@ -945,26 +962,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00401_Name",
           "SourceString": "银杏街街头",
-          "LocalizedString": "Ginkgo Street"
+          "LocalizedString": "银杏街街头"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00401_Title",
           "SourceString": "踏入银杏街，逃离世界。记得回家吃饭。",
-          "LocalizedString": "Step into Ginkgo Street, escape the world. Just don't forget to go home for dinner."
+          "LocalizedString": "踏入银杏街，逃离世界。记得回家吃饭。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00402": {
         "Comment": "",
@@ -998,26 +1016,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00402_Name",
           "SourceString": "诺提克桥畔",
-          "LocalizedString": "Noetic Bridge Waterfront"
+          "LocalizedString": "诺提克桥畔"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00402_Title",
           "SourceString": "当你看向对面的桥，那儿的人也在对面看你。",
-          "LocalizedString": "The bridge on the other side is a scenic view. You can even imagine that you're the one who those on the other bridge are gazing at."
+          "LocalizedString": "当你看向对面的桥，那儿的人也在对面看你。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00403": {
         "Comment": "",
@@ -1051,26 +1070,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00403_Name",
           "SourceString": "上晴塔顶",
-          "LocalizedString": "Hethereau Skytower Top"
+          "LocalizedString": "上晴塔顶"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00403_Title",
           "SourceString": "穿过云层，就会发现永远都是晴天。",
-          "LocalizedString": "Rise above the clouds, and you'll find it's always sunny."
+          "LocalizedString": "穿过云层，就会发现永远都是晴天。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00404": {
         "Comment": "",
@@ -1104,26 +1124,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00404_Name",
           "SourceString": "谷仓街边",
-          "LocalizedString": "Barn Street"
+          "LocalizedString": "谷仓街边"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00404_Title",
           "SourceString": "有些熟悉的氛围，令人安心的宁静。",
-          "LocalizedString": "A familiar atmosphere, reassuring in its quiet peacefulness."
+          "LocalizedString": "有些熟悉的氛围，令人安心的宁静。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00405": {
         "Comment": "",
@@ -1157,26 +1178,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00405_Name",
           "SourceString": "粉玉",
-          "LocalizedString": "Pink Pearl"
+          "LocalizedString": "粉玉"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00405_Title",
           "SourceString": "永恒的春天。",
-          "LocalizedString": "Eternal spring."
+          "LocalizedString": "永恒的春天。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00406": {
         "Comment": "",
@@ -1210,26 +1232,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00406_Name",
           "SourceString": "水菱湖畔",
-          "LocalizedString": "Caltrop Lake Waterfront"
+          "LocalizedString": "水菱湖畔"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00406_Title",
           "SourceString": "在内陆城市中，湖经常被视为海的替代品。幸好这里是海特洛，水菱湖就是它自己。",
-          "LocalizedString": "In inland cities, lakes are often seen as substitutes for the sea. Fortunately, this is Hethereau, so Caltrop Lake stands on its own merits."
+          "LocalizedString": "在内陆城市中，湖经常被视为海的替代品。幸好这里是海特洛，水菱湖就是它自己。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00407": {
         "Comment": "",
@@ -1263,26 +1286,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00407_Name",
           "SourceString": "北角镇街头",
-          "LocalizedString": "Northridge Town Streets"
+          "LocalizedString": "北角镇街头"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00407_Title",
           "SourceString": "依山傍水的两座小镇当中，住户更多的一座。",
-          "LocalizedString": "Of the two towns nestled between mountains and water, this is the one with more residents."
+          "LocalizedString": "依山傍水的两座小镇当中，住户更多的一座。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00408": {
         "Comment": "",
@@ -1316,26 +1340,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00408_Name",
           "SourceString": "摇曳镇街头",
-          "LocalizedString": "Yurutown Streets"
+          "LocalizedString": "摇曳镇街头"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00408_Title",
           "SourceString": "依山傍水的两座小镇当中，店铺更多的一座。",
-          "LocalizedString": "Of the two towns nestled between mountains and water, this is the one with more shops."
+          "LocalizedString": "依山傍水的两座小镇当中，店铺更多的一座。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00409": {
         "Comment": "",
@@ -1369,26 +1394,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00409_Name",
           "SourceString": "TerraX车行",
-          "LocalizedString": "TerraX"
+          "LocalizedString": "TerraX车行"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00409_Title",
           "SourceString": "神秘探险家「铁骑士」建立的汽车品牌，深受硬核玩家青睐。",
-          "LocalizedString": "An automotive brand founded by the mysterious adventurer Iron Knight, beloved by hardcore car enthusiasts."
+          "LocalizedString": "神秘探险家「铁骑士」建立的汽车品牌，深受硬核玩家青睐。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00501": {
         "Comment": "",
@@ -1422,26 +1448,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00501_Name",
           "SourceString": "星渚游艇码头",
-          "LocalizedString": "Stellar Marina"
+          "LocalizedString": "星渚游艇码头"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00501_Title",
           "SourceString": "一片没有风浪的海，船只和游人的寝床。",
-          "LocalizedString": "A calm sea without waves. The perfect haven for boats and visitors alike."
+          "LocalizedString": "一片没有风浪的海，船只和游人的寝床。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00502": {
         "Comment": "",
@@ -1475,26 +1502,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00502_Name",
           "SourceString": "新赫兰德中心",
-          "LocalizedString": "New Herland Center"
+          "LocalizedString": "新赫兰德中心"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00502_Title",
           "SourceString": "条条大路通此处。",
-          "LocalizedString": "All roads lead here."
+          "LocalizedString": "条条大路通此处。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00503": {
         "Comment": "",
@@ -1528,26 +1556,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00503_Name",
           "SourceString": "迈达斯科技大厦",
-          "LocalizedString": "Midas Tower"
+          "LocalizedString": "迈达斯科技大厦"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00503_Title",
           "SourceString": "请传授给我——不用咻啪也能从顶楼下来的方法。",
-          "LocalizedString": "Please teach me how to get down without Chuppa."
+          "LocalizedString": "请传授给我——不用咻啪也能从顶楼下来的方法。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00504": {
         "Comment": "",
@@ -1581,26 +1610,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00504_Name",
           "SourceString": "海角广场",
-          "LocalizedString": "Cape Square"
+          "LocalizedString": "海角广场"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00504_Title",
           "SourceString": "一颗巨蛋；然而其中是已孵化的梦想。",
-          "LocalizedString": "A giant egg; yet within lie hatched dreams."
+          "LocalizedString": "一颗巨蛋；然而其中是已孵化的梦想。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00505": {
         "Comment": "",
@@ -1634,26 +1664,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00505_Name",
           "SourceString": "金苹果藏馆",
-          "LocalizedString": "Gold Apple Collection Hall"
+          "LocalizedString": "金苹果藏馆"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00505_Title",
           "SourceString": "在这里，传说中的金苹果也算不上罕见的物什。",
-          "LocalizedString": "Here, even legendary golden apples are hardly considered rare treasures."
+          "LocalizedString": "在这里，传说中的金苹果也算不上罕见的物什。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00506": {
         "Comment": "",
@@ -1687,26 +1718,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00506_Name",
           "SourceString": "愿木坡许愿树",
-          "LocalizedString": "Yuanmu Hill Wishing Tree"
+          "LocalizedString": "愿木坡许愿树"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00506_Title",
           "SourceString": "你登高时的愿望是能看到这棵树；现在你看到它了。",
-          "LocalizedString": "You rose higher, wishing to see the tree. Now you have seen it."
+          "LocalizedString": "你登高时的愿望是能看到这棵树；现在你看到它了。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00507": {
         "Comment": "",
@@ -1740,26 +1772,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00507_Name",
           "SourceString": "华彩街入口",
-          "LocalizedString": "Cadenza Street Entrance"
+          "LocalizedString": "华彩街入口"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00507_Title",
           "SourceString": "经检测，新赫兰德的烟火气中不含任何油烟成分。",
-          "LocalizedString": "Testing confirms that New Herland's air contains no cooking oil fumes whatsoever."
+          "LocalizedString": "经检测，新赫兰德的烟火气中不含任何油烟成分。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00508": {
         "Comment": "",
@@ -1793,26 +1826,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00508_Name",
           "SourceString": "雷加利亚车行",
-          "LocalizedString": "Regalia"
+          "LocalizedString": "雷加利亚车行"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00508_Title",
           "SourceString": "拥有一辆雷加利亚，就拥有了一切你想去的地方。",
-          "LocalizedString": "Own a Regalia, and you'll own every destination you could ever want to reach."
+          "LocalizedString": "拥有一辆雷加利亚，就拥有了一切你想去的地方。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00509": {
         "Comment": "",
@@ -1846,26 +1880,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00509_Name",
           "SourceString": "鹦鹉螺隧道",
-          "LocalizedString": "Nautili Tunnel"
+          "LocalizedString": "鹦鹉螺隧道"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00509_Title",
           "SourceString": "怀念几亿年前，那时我们不需要修建通路，就能在海底穿梭自如。",
-          "LocalizedString": "How we long for those days hundreds of millions of years ago, when we could glide freely through the ocean depths without the need of these passages…"
+          "LocalizedString": "怀念几亿年前，那时我们不需要修建通路，就能在海底穿梭自如。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00901": {
         "Comment": "",
@@ -1899,26 +1934,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00901_Name",
           "SourceString": "游船码头",
-          "LocalizedString": "Cruise Pier"
+          "LocalizedString": "游船码头"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00901_Title",
           "SourceString": "游船停靠的地方，来岛的第一站。栈桥不长，但视野开阔，船靠岸时正好看见一整片海。",
-          "LocalizedString": "A docking point for cruise ships, and the first stop for visitors to the island. The pier may be short, but the view opens wide. As the boat comes ashore, the whole stretch of sea comes into sight."
+          "LocalizedString": "游船停靠的地方，来岛的第一站。栈桥不长，但视野开阔，船靠岸时正好看见一整片海。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00902": {
         "Comment": "",
@@ -1952,26 +1988,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00902_Name",
           "SourceString": "一意向阳",
-          "LocalizedString": "Sunward"
+          "LocalizedString": "一意向阳"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00902_Title",
           "SourceString": "异象福利院，人们来这里观光了解异象，或是担保异象。环境优雅，设施齐全。周末常有父母带孩子来参观。",
-          "LocalizedString": "An Anomaly Charity House where visitors can tour the grounds, learn about Anomalies, or serve as guarantors. With elegant grounds and well-equipped facilities, it often welcomes parents and children on weekends."
+          "LocalizedString": "异象福利院，人们来这里观光了解异象，或是担保异象。环境优雅，设施齐全。周末常有父母带孩子来参观。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00903": {
         "Comment": "",
@@ -2005,26 +2042,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00903_Name",
           "SourceString": "月见塔",
-          "LocalizedString": "Moonview Tower"
+          "LocalizedString": "月见塔"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00903_Title",
           "SourceString": "这里是岛的最高处。月见塔历史悠久，坍塌废弃多年，于近年重新修葺。过去的岛民爱在这里观星赏月，说是离天近，许愿灵。",
-          "LocalizedString": "The highest point on the island. Moonview Tower has a long history. Once collapsed and abandoned for years, it was recently restored. Islanders used to gather here to watch the stars and moon, saying it stood close to the heavens and was the perfect place to make a wish."
+          "LocalizedString": "这里是岛的最高处。月见塔历史悠久，坍塌废弃多年，于近年重新修葺。过去的岛民爱在这里观星赏月，说是离天近，许愿灵。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00904": {
         "Comment": "",
@@ -2058,26 +2096,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00904_Name",
           "SourceString": "拱门湾",
-          "LocalizedString": "Archway Bay"
+          "LocalizedString": "拱门湾"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00904_Title",
           "SourceString": "一座天然石拱门立在湾口，里头搁着一艘旧船。船已破旧不堪，没人知道它在那里多久了。",
-          "LocalizedString": "A natural stone arch rises at the mouth of the bay, with an old boat resting beneath it. The boat is badly worn, and no one knows how long it has waited there."
+          "LocalizedString": "一座天然石拱门立在湾口，里头搁着一艘旧船。船已破旧不堪，没人知道它在那里多久了。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00601": {
         "Comment": "",
@@ -2111,26 +2150,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00601_Title",
           "SourceString": "星沉湾沙滩",
-          "LocalizedString": "Starfall Beach"
+          "LocalizedString": "星沉湾沙滩"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00601_Name",
           "SourceString": "海的那边是什么？沙滩，白浪，以及闪闪发光的你。",
-          "LocalizedString": "What lies beyond the sea? A beach, seafoam, and you—shimmering in the sunlight."
+          "LocalizedString": "海的那边是什么？沙滩，白浪，以及闪闪发光的你。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00602": {
         "Comment": "",
@@ -2164,26 +2204,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00602_Title",
           "SourceString": "巨石之门",
-          "LocalizedString": "Stonegate"
+          "LocalizedString": "巨石之门"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00602_Name",
           "SourceString": "在另一条未知的世界线中，我只存在于某个人的记忆。",
-          "LocalizedString": "In another unknown realm, I exist only in memory."
+          "LocalizedString": "在另一条未知的世界线中，我只存在于某个人的记忆。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00603": {
         "Comment": "",
@@ -2217,26 +2258,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00603_Title",
           "SourceString": "长风谷",
-          "LocalizedString": "Windvale"
+          "LocalizedString": "长风谷"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00603_Name",
           "SourceString": "风今天吹过山谷， 明天还会继续吹过。",
-          "LocalizedString": "The valley wind soars indiscriminately, today and forever."
+          "LocalizedString": "风今天吹过山谷， 明天还会继续吹过。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00604": {
         "Comment": "",
@@ -2270,26 +2312,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00604_Title",
           "SourceString": "獾爪螺旋高速",
-          "LocalizedString": "Badgerclaw Expressway"
+          "LocalizedString": "獾爪螺旋高速"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00604_Name",
           "SourceString": "一圈圈攀升的不仅是载具，还有心情。",
-          "LocalizedString": "With every cycle, the vehicle isn't the only thing soaring—your spirits are, too."
+          "LocalizedString": "一圈圈攀升的不仅是载具，还有心情。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00605": {
         "Comment": "",
@@ -2323,26 +2366,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00605_Title",
           "SourceString": "金花路瞭望台",
-          "LocalizedString": "Goldbloom Overlook"
+          "LocalizedString": "金花路瞭望台"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00605_Name",
           "SourceString": "远处还有更高的山。",
-          "LocalizedString": "There are even higher mountains to climb on the horizon."
+          "LocalizedString": "远处还有更高的山。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00606": {
         "Comment": "",
@@ -2376,26 +2420,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00606_Title",
           "SourceString": "湖边便利店",
-          "LocalizedString": "Lakeside Mart"
+          "LocalizedString": "湖边便利店"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00606_Name",
           "SourceString": "来或不来，便利店就在那里。",
-          "LocalizedString": "Rain or shine, Lakeside Mart's doors are always open!"
+          "LocalizedString": "来或不来，便利店就在那里。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00607": {
         "Comment": "",
@@ -2429,26 +2474,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00607_Title",
           "SourceString": "清坪水田",
-          "LocalizedString": "Clearfield Paddies"
+          "LocalizedString": "清坪水田"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00607_Name",
           "SourceString": "每株秧苗都会做收获的梦。",
-          "LocalizedString": "Every grain of rice dreams of serving the people."
+          "LocalizedString": "每株秧苗都会做收获的梦。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00608": {
         "Comment": "",
@@ -2482,26 +2528,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00608_Title",
           "SourceString": "浅水溪",
-          "LocalizedString": "Shallow Creek"
+          "LocalizedString": "浅水溪"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00608_Name",
           "SourceString": "耳饱溪声，目览秀色。",
-          "LocalizedString": "Let your ears drink in the creek's melody, and your eyes feast on its glimmering beauty."
+          "LocalizedString": "耳饱溪声，目览秀色。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00609": {
         "Comment": "",
@@ -2535,26 +2582,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00609_Title",
           "SourceString": "夏阳花田",
-          "LocalizedString": "Sunbright Fields"
+          "LocalizedString": "夏阳花田"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00609_Name",
           "SourceString": "愿你的幸福像花一样怒放，灿烂如同夏日金阳。",
-          "LocalizedString": "May your happiness blossom like fields of blooms, radiant as the golden summer sun."
+          "LocalizedString": "愿你的幸福像花一样怒放，灿烂如同夏日金阳。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       },
       "WP_00610": {
         "Comment": "",
@@ -2588,26 +2636,27 @@
             "Z": 1.0
           }
         },
-        "ShowInMiniMapType": 0,
+        "ShowInMiniMapType": 3,
         "ShowInMiniMapMode": 0,
         "bUnderFog": true,
         "IconNameOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00610_Title",
           "SourceString": "白尾树九连弯",
-          "LocalizedString": "Whitetail Switchbacks"
+          "LocalizedString": "白尾树九连弯"
         },
         "IconDescOverride": {
           "TableId": "/Game/Text/Minimap/ST_MinimapiconDec.ST_MinimapiconDec",
           "Key": "WP_00610_Name",
           "SourceString": "弯道过后，前路尽是坦途。",
-          "LocalizedString": "Beyond the bends, the road ahead is well-traveled."
+          "LocalizedString": "弯道过后，前路尽是坦途。"
         },
         "IconRegion": {
           "CultureInvariantString": null
         },
         "ExtendDatas": [],
-        "FunctionData": {}
+        "FunctionData": {},
+        "bLockRotation": true
       }
     }
   }

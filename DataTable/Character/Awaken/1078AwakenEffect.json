@@ -1,0 +1,281 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "1078AwakenEffect",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Character/Awaken/1078AwakenEffect",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'CharacterAwakenEffectData'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "1078": {
+        "AwakenEffectStructList": [
+          {
+            "EffectID": "Effect1",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star1_name",
+              "SourceString": "星坠于初春的雪",
+              "LocalizedString": "星坠于初春的雪"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1078_1.1078_1",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Buff_Nitsa_Level1.Buff_Nitsa_Level1_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star1_des",
+              "SourceString": "进入战斗时，妮夏立即获得<NumGreen>100</>点<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Energy\">「逸散思绪」</>\r\n释放「变轨技能：将军」时，每有<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_SuperSkill_Source\">「凝实情感」</>，降低命中目标<NumGreen>4%</>心灵抗性；触发「心灵的破绽」时，降低命中目标<NumGreen>4%</>魂属性抗性。两种抗性降低效果分别持续<NumGreen>25</>秒，至多叠加<NumGreen>3</>层。",
+              "LocalizedString": "进入战斗时，妮夏立即获得<NumGreen>100</>点<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Energy\">「逸散思绪」</>\r\n释放「变轨技能：将军」时，每有<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_SuperSkill_Source\">「凝实情感」</>，降低命中目标<NumGreen>4%</>心灵抗性；触发「心灵的破绽」时，降低命中目标<NumGreen>4%</>魂属性抗性。两种抗性降低效果分别持续<NumGreen>25</>秒，至多叠加<NumGreen>3</>层。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect2",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star2_name",
+              "SourceString": "被深爱着的空壳",
+              "LocalizedString": "被深爱着的空壳"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1078_2.1078_2",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Buff_Nitsa_Level2.Buff_Nitsa_Level2_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star2_des",
+              "SourceString": "妮夏的暴击率提升<NumGreen>12%</>。释放「变轨技能：诱发恐惧」、进入「超共感」状态或触发「心灵的破绽」时，对目标附近的敌人产生吸附效果。",
+              "LocalizedString": "妮夏的暴击率提升<NumGreen>12%</>。释放「变轨技能：诱发恐惧」、进入「超共感」状态或触发「心灵的破绽」时，对目标附近的敌人产生吸附效果。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect3",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star3_name",
+              "SourceString": "相遇，然后离别",
+              "LocalizedString": "相遇，然后离别"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1078_3.1078_3",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Buff_Nitsa_Level3.Buff_Nitsa_Level3_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star3_des",
+              "SourceString": "「变轨技能：将军」与「心灵的破绽」中每层「凝实情感」造成的伤害倍率提升<NumGreen>50%</> 。如果只命中了<NumGreen>1</>个目标，额外造成<NumGreen>1</>次当前「凝实情感」伤害倍率<NumGreen>36%</>的伤害。且该额外伤害若由「变轨技能：将军」触发，则为心灵伤害，若由「心灵的破绽」触发则为<Hun>魂属性异能伤害</>。",
+              "LocalizedString": "「变轨技能：将军」与「心灵的破绽」中每层「凝实情感」造成的伤害倍率提升<NumGreen>50%</> 。如果只命中了<NumGreen>1</>个目标，额外造成<NumGreen>1</>次当前「凝实情感」伤害倍率<NumGreen>36%</>的伤害。且该额外伤害若由「变轨技能：将军」触发，则为心灵伤害，若由「心灵的破绽」触发则为<Hun>魂属性异能伤害</>。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect4",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star4_name",
+              "SourceString": "用哭号宣告诞生",
+              "LocalizedString": "用哭号宣告诞生"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1078_4.1078_4",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Buff_Nitsa_Level4.Buff_Nitsa_Level4_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star4_des",
+              "SourceString": "获得<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Hun\">「重塑的自我」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Xingling\">「焕然的决心」</>时，妮夏伤害提升<NumGreen>4%</>，该效果持续<NumGreen>30</>秒，至多叠加<NumGreen>5</>层。",
+              "LocalizedString": "获得<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Hun\">「重塑的自我」</>或<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Xingling\">「焕然的决心」</>时，妮夏伤害提升<NumGreen>4%</>，该效果持续<NumGreen>30</>秒，至多叠加<NumGreen>5</>层。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect5",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star5_name",
+              "SourceString": "告别童话的蜃景",
+              "LocalizedString": "告别童话的蜃景"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1078_5.1078_5",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Buff_Nitsa_Level5.Buff_Nitsa_Level5_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star5_des",
+              "SourceString": "妮夏释放「普通攻击：封锁」时抗打断能力提升<NumGreen>50%</>。\r\n每消耗1层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_SuperSkill_Source\">「凝实情感」</>，治疗妮夏相当于自身<NumGreen>300%</>基础攻击力的生命值，并使妮夏防御力提升<NumGreen>10%</>，该效果持续<NumGreen>20</>秒，至多叠加<NumGreen>3</>层。",
+              "LocalizedString": "妮夏释放「普通攻击：封锁」时抗打断能力提升<NumGreen>50%</>。\r\n每消耗1层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_SuperSkill_Source\">「凝实情感」</>，治疗妮夏相当于自身<NumGreen>300%</>基础攻击力的生命值，并使妮夏防御力提升<NumGreen>10%</>，该效果持续<NumGreen>20</>秒，至多叠加<NumGreen>3</>层。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect6",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star6_name",
+              "SourceString": "此刻，见我如我",
+              "LocalizedString": "此刻，见我如我"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1078_6.1078_6",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Buff_Nitsa_Level6.Buff_Nitsa_Level6_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_star6_des",
+              "SourceString": "进入<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_SuperState\">「超共感状态」</>时，妮夏攻击力提升<NumGreen>20%</>，持续<NumGreen>30</>秒。处于「超共感状态」时，妮夏的抗打断能力提升<NumGreen>80%</>。",
+              "LocalizedString": "进入<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_SuperState\">「超共感状态」</>时，妮夏攻击力提升<NumGreen>20%</>，持续<NumGreen>30</>秒。处于「超共感状态」时，妮夏的抗打断能力提升<NumGreen>80%</>。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "resonance_3",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_starExtra1_name",
+              "SourceString": "解开「心」的谜题",
+              "LocalizedString": "解开「心」的谜题"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1009_2.1009_2",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "SkillName": "GA_Nitsa_Melee",
+                "SkillLevel": 1
+              },
+              {
+                "SkillName": "GA_Nitsa_Skill",
+                "SkillLevel": 1
+              },
+              {
+                "SkillName": "GA_Nitsa_UltraSkill",
+                "SkillLevel": 1
+              },
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Buff_Nitsa_Level3EX.Buff_Nitsa_Level3EX_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Resonance",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_starExtra1_des",
+              "SourceString": "「普通攻击：封锁」，「变轨技能：诱发恐惧」和「极轨终结：心渊的囚兽」等级提高1级，「极轨终结：心渊的囚兽」基础伤害倍率，<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Hun\">「重塑的自我」</>与<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Xingling\">「焕然的决心」</>额外伤害倍率提升<NumGreen>40%</>。\r\n进入战斗时，妮夏立即获得<NumGreen>3</>层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Hun\">「重塑的自我」</>和<NumGreen>3</>层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Xingling\">「焕然的决心」</>。\r\n\r\n「天际巡逻」摆荡期间耐力消耗降低至<NumGreen>80%</>。",
+              "LocalizedString": "「普通攻击：封锁」，「变轨技能：诱发恐惧」和「极轨终结：心渊的囚兽」等级提高1级，「极轨终结：心渊的囚兽」基础伤害倍率，<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Hun\">「重塑的自我」</>与<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Xingling\">「焕然的决心」</>额外伤害倍率提升<NumGreen>40%</>。\r\n进入战斗时，妮夏立即获得<NumGreen>3</>层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Hun\">「重塑的自我」</>和<NumGreen>3</>层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Xingling\">「焕然的决心」</>。\r\n\r\n「天际巡逻」摆荡期间耐力消耗降低至<NumGreen>80%</>。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "resonance_6",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_starExtra2_name",
+              "SourceString": "重塑「我」的模样",
+              "LocalizedString": "重塑「我」的模样"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1009_2.1009_2",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Buff_Nitsa_Level6EX.Buff_Nitsa_Level6EX_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Resonance",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Nitsa_SkillDes.Nitsa_SkillDes",
+              "Key": "GA_Nitsa_starExtra2_des",
+              "SourceString": "释放「变轨技能：诱发恐惧」和「援护技：最后的拼图」时，妮夏获得<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Xingling\">「焕然的决心」</>。队伍中其他角色释放「援护技」和「极轨终结」时，妮夏获得<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Hun\">「重塑的自我」</>。释放「心渊的囚兽」时根据<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Hun\">「重塑的自我」</>和<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Xingling\">「焕然的决心」</>的层数，每有<NumGreen>1</>层使妮夏暴击伤害提升<NumGreen>10%</>，持续<NumGreen>30</>秒，至多叠加<NumGreen>5</>层。\r\n\r\n「天际巡逻」摆荡期间耐力消耗降低至<NumGreen>60%</>。",
+              "LocalizedString": "释放「变轨技能：诱发恐惧」和「援护技：最后的拼图」时，妮夏获得<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Xingling\">「焕然的决心」</>。队伍中其他角色释放「援护技」和「极轨终结」时，妮夏获得<NumGreen>1</>层<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Hun\">「重塑的自我」</>。释放「心渊的囚兽」时根据<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Hun\">「重塑的自我」</>和<hot textstyle=\"TextEXPL\" param=\"nouns&Nitsa_Xingling\">「焕然的决心」</>的层数，每有<NumGreen>1</>层使妮夏暴击伤害提升<NumGreen>10%</>，持续<NumGreen>30</>秒，至多叠加<NumGreen>5</>层。\r\n\r\n「天际巡逻」摆荡期间耐力消耗降低至<NumGreen>60%</>。"
+            },
+            "GEIdArray": []
+          }
+        ]
+      }
+    }
+  }
+]

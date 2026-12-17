@@ -1,0 +1,33 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_ConversionType",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Inventory/DT_ConversionType",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'ConversionTypeData'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "SkillUpMaterial": {
+        "ExchangeRate": 2,
+        "MaxExchangeAmountWeekly": 0
+      },
+      "WeaponBreakMaterial": {
+        "ExchangeRate": 2,
+        "MaxExchangeAmountWeekly": 0
+      },
+      "OrdinaryMonMaterial": {
+        "ExchangeRate": 2,
+        "MaxExchangeAmountWeekly": 0
+      },
+      "WorldBossMaterial": {
+        "ExchangeRate": 2,
+        "MaxExchangeAmountWeekly": 20
+      }
+    }
+  }
+]

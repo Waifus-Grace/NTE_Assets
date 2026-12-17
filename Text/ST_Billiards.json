@@ -1,0 +1,34 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_Billiards",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Text/ST_Billiards",
+    "StringTable": {
+      "TableNamespace": "ST_Billiards",
+      "KeysToEntries": {
+        "UI_PromptYou": "你",
+        "UI_PromptOpponent": "对手",
+        "UI_Prompt_BreakAndPlace": "由{0}在开球线后放置母球并开球",
+        "UI_Prompt_TurnChanged": "轮到{0}击球",
+        "UI_Prompt_FreeBallBehindLine": "由{0}在开球线后放置母球",
+        "UI_Prompt_FreeBallAnywhere": "由{0}在全桌范围内放置母球",
+        "UI_Prompt_FoulLoss": "{0}本局判负",
+        "UI_Prompt_RerackAfterBreak": "开球打进黑八，重新摆球",
+        "UI_Prompt_FoulAndActio": "{0}犯规, {1}",
+        "UI_Foul_FoulNoHit": "未进球且首碰后无球碰库",
+        "UI_Foul_FoulInvalidHit": "首碰目标球错误",
+        "UI_Foul_FoulCuePocketed": "母球入袋",
+        "UI_Foul_FoulEarlyEight": "提前打进黑八",
+        "UI_Foul_FoulErrorEightPocket": "黑八未进指定球袋",
+        "UI_Foul_FoulEightWithCue": "黑八和母球同杆入袋",
+        "UI_Foul_FoulBallOut": "球出界",
+        "UI_Foul_FoulEightOut": "黑八出界",
+        "UI_Foul_FoulNoObjectHit": "未碰到目标球",
+        "UI_Foul_FoulIllegalBreak": "开球无进球且碰库目标球不足四颗"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_BigEaterFoodGroup",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/BigEater/DT_BigEaterFoodGroup",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'BigEaterFoodGroup'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "BigEater_Default": {
+        "Describe": "大胃王-默认",
+        "FoodWeights": [
+          {
+            "FoodId": "Burger",
+            "Weight": 38.0
+          },
+          {
+            "FoodId": "DoubleBurger",
+            "Weight": 43.0
+          },
+          {
+            "FoodId": "Salad",
+            "Weight": 14.0
+          },
+          {
+            "FoodId": "TomatoBurger",
+            "Weight": 5.0
+          }
+        ],
+        "ColaFoodId": "Cola",
+        "BonusFoodId": "BonusBurgers"
+      }
+    }
+  }
+]

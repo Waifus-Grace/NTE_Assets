@@ -1,0 +1,167 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_TreasureHuntingLevelDataTable",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/TreasureHunting/DT_TreasureHuntingLevelDataTable",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'HTTreasureHuntingLevelConfig'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "treasure1": {
+        "Order": 1,
+        "Name": {
+          "CultureInvariantString": "第一关"
+        },
+        "Background": {
+          "AssetPathName": "/Game/UI/UI/goufang/Loft/1.1",
+          "SubPathString": ""
+        },
+        "DurabilityCounts": [
+          {
+            "Key": "1",
+            "Value": 31
+          },
+          {
+            "Key": "2",
+            "Value": 3
+          },
+          {
+            "Key": "3",
+            "Value": 2
+          }
+        ],
+        "TreasureCounts": [
+          {
+            "Key": "1",
+            "Value": 1
+          },
+          {
+            "Key": "2",
+            "Value": 2
+          },
+          {
+            "Key": "3",
+            "Value": 2
+          },
+          {
+            "Key": "4",
+            "Value": 1
+          }
+        ],
+        "DropLists": [
+          "drop_TreasureHunting_Award1",
+          "drop_TreasureHunting_Award2",
+          "drop_TreasureHunting_Award3",
+          "drop_TreasureHunting_Award4",
+          "drop_TreasureHunting_Award5",
+          "drop_TreasureHunting_Award6"
+        ]
+      },
+      "treasure2": {
+        "Order": 2,
+        "Name": {
+          "CultureInvariantString": "第二关"
+        },
+        "Background": {
+          "AssetPathName": "/Game/UI/UI/DefendNS/UI/BG.BG",
+          "SubPathString": ""
+        },
+        "DurabilityCounts": [
+          {
+            "Key": "1",
+            "Value": 26
+          },
+          {
+            "Key": "2",
+            "Value": 6
+          },
+          {
+            "Key": "3",
+            "Value": 4
+          }
+        ],
+        "TreasureCounts": [
+          {
+            "Key": "1",
+            "Value": 1
+          },
+          {
+            "Key": "2",
+            "Value": 2
+          },
+          {
+            "Key": "3",
+            "Value": 2
+          },
+          {
+            "Key": "4",
+            "Value": 1
+          }
+        ],
+        "DropLists": [
+          "drop_TreasureHunting_Award7",
+          "drop_TreasureHunting_Award8",
+          "drop_TreasureHunting_Award9",
+          "drop_TreasureHunting_Award10",
+          "drop_TreasureHunting_Award11",
+          "drop_TreasureHunting_Award12"
+        ]
+      },
+      "treasure3": {
+        "Order": 3,
+        "Name": {
+          "CultureInvariantString": "第三关"
+        },
+        "Background": {
+          "AssetPathName": "/Game/UI/UI/goufang/Loft/Vena01.Vena01",
+          "SubPathString": ""
+        },
+        "DurabilityCounts": [
+          {
+            "Key": "1",
+            "Value": 16
+          },
+          {
+            "Key": "2",
+            "Value": 13
+          },
+          {
+            "Key": "3",
+            "Value": 7
+          }
+        ],
+        "TreasureCounts": [
+          {
+            "Key": "1",
+            "Value": 1
+          },
+          {
+            "Key": "2",
+            "Value": 2
+          },
+          {
+            "Key": "3",
+            "Value": 2
+          },
+          {
+            "Key": "4",
+            "Value": 1
+          }
+        ],
+        "DropLists": [
+          "drop_TreasureHunting_Award13",
+          "drop_TreasureHunting_Award14",
+          "drop_TreasureHunting_Award15",
+          "drop_TreasureHunting_Award16",
+          "drop_TreasureHunting_Award17",
+          "drop_TreasureHunting_Award18"
+        ]
+      }
+    }
+  }
+]

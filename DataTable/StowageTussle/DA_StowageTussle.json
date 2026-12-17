@@ -30,6 +30,12 @@
         "ObjectName": "DataTable'DT_StowageTussleItemRandomPool'",
         "ObjectPath": "/Game/DataTable/StowageTussle/DT_StowageTussleItemRandomPool.0"
       },
+      "ItemNounStringTable": {
+        "ObjectName": "StringTable'ST_StowageTussle'",
+        "ObjectPath": "/Game/DataTable/StowageTussle/ST_StowageTussle.0"
+      },
+      "ActivityCurrencyID": "StowageTussleCoin",
+      "PreviewAward": "drop_StowageTussleDisplayReward",
       "WarehouseSizeMap": [
         {
           "Key": "ELatticeWarehouseType::PlayerCommon",
@@ -57,37 +63,137 @@
       ],
       "RoundWarehouseSizeMap": [
         {
-          "Key": "1",
+          "Key": "6",
+          "Value": {
+            "X": 7,
+            "Y": 5
+          }
+        },
+        {
+          "Key": "5",
+          "Value": {
+            "X": 7,
+            "Y": 5
+          }
+        },
+        {
+          "Key": "4",
           "Value": {
             "X": 6,
             "Y": 4
           }
         },
         {
-          "Key": "0",
+          "Key": "3",
+          "Value": {
+            "X": 6,
+            "Y": 4
+          }
+        },
+        {
+          "Key": "2",
+          "Value": {
+            "X": 5,
+            "Y": 3
+          }
+        },
+        {
+          "Key": "1",
           "Value": {
             "X": 5,
             "Y": 3
           }
         }
       ],
-      "ShopItemID": "BidkingCoin",
+      "ShopItemID": "StowageTussleGold",
       "ShopRefreshCostSetting": [
+        0,
+        1,
+        1,
+        1,
+        1,
         1,
         2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
         3,
         4
       ],
       "RoundShopCurrencyMap": [
         {
+          "Key": "15",
+          "Value": 40
+        },
+        {
+          "Key": "14",
+          "Value": 40
+        },
+        {
+          "Key": "13",
+          "Value": 40
+        },
+        {
+          "Key": "12",
+          "Value": 40
+        },
+        {
+          "Key": "11",
+          "Value": 60
+        },
+        {
+          "Key": "10",
+          "Value": 60
+        },
+        {
+          "Key": "9",
+          "Value": 60
+        },
+        {
+          "Key": "8",
+          "Value": 60
+        },
+        {
+          "Key": "7",
+          "Value": 60
+        },
+        {
+          "Key": "6",
+          "Value": 60
+        },
+        {
+          "Key": "5",
+          "Value": 50
+        },
+        {
+          "Key": "4",
+          "Value": 35
+        },
+        {
+          "Key": "3",
+          "Value": 25
+        },
+        {
+          "Key": "2",
+          "Value": 20
+        },
+        {
           "Key": "1",
-          "Value": 10
+          "Value": 15
         },
         {
           "Key": "0",
-          "Value": 10
+          "Value": 15
         }
       ],
+      "ItemHasteCurve": {
+        "ObjectName": "CurveFloat'StowageTussleItemHasteCurve'",
+        "ObjectPath": "/Game/DataTable/StowageTussle/StowageTussleItemHasteCurve.0"
+      },
       "ItemTypeTextureMap": [
         {
           "Key": "EStowageTussleItemType::Skill",
@@ -120,7 +226,7 @@
         {
           "Key": "EStowageTussleItemType::Equipment",
           "Value": {
-            "AssetPathName": "/Game/UI/UI/Activity/StowageTussle/YH_UI_YXJZ_yaoping.YH_UI_YXJZ_yaoping",
+            "AssetPathName": "/Game/UI/UI/Activity/StowageTussle/YH_UI_YXJZ_zhuangbei.YH_UI_YXJZ_zhuangbei",
             "SubPathString": ""
           }
         },
@@ -132,6 +238,18 @@
           }
         }
       ],
+      "ItemCommonDamageEffect": {
+        "ObjectName": "BlueprintGeneratedClass'Buff_Bag_DMG_Effect_C'",
+        "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/Buff_Bag_DMG_Effect.1"
+      },
+      "ItemCommonCureEffect": {
+        "ObjectName": "BlueprintGeneratedClass'Buff_Bag_Heal_Effect_C'",
+        "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/Buff_Bag_Heal_Effect.1"
+      },
+      "AllowedAttackedDamageTags": [
+        "BagActivity.IsAttack"
+      ],
+      "StowageTussleMatchKey": "StowageTussle",
       "StowageTussleGameConfig": {
         "GameTransform": {
           "Translation": {
@@ -149,7 +267,23 @@
         "StartUIName": "StowageTussleStartMain",
         "PrepareUIName": "StowageTussleShop",
         "BattleUIName": "StwoageTussleBattle",
-        "ResultUIName": "StwoageTussleResult"
+        "ResultUIName": "StwoageTussleResult",
+        "AwardDropIDs": [
+          "None",
+          "drop_StowageTussleAward1",
+          "drop_StowageTussleAward2",
+          "drop_StowageTussleAward3",
+          "drop_StowageTussleAward4",
+          "drop_StowageTussleAward5",
+          "drop_StowageTussleAward6",
+          "drop_StowageTussleAward7",
+          "drop_StowageTussleAward8",
+          "drop_StowageTussleAward9",
+          "drop_StowageTussleAward10",
+          "drop_StowageTussleAward11",
+          "drop_StowageTussleAward12"
+        ],
+        "StageClearTitleAward": "Title_StowageTussle_001"
       }
     }
   }

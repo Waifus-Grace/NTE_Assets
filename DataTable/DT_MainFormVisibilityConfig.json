@@ -75,6 +75,54 @@
           "MainJoyStick"
         ],
         "FunctionEntryVisibleButtonNames": []
+      },
+      "BicycleRacing": {
+        "HideWidgetNames": [
+          "FunctionEntryRoot",
+          "ChatOverlay",
+          "WrapBoxCharacter"
+        ],
+        "RemoveUIExtensionIDs": [
+          "QuestTrack",
+          "OnlineTeam",
+          "LikeabilityChatTips",
+          "LikeabilityChatNotify"
+        ],
+        "FunctionEntryVisibleButtonNames": []
+      },
+      "BossRush": {
+        "HideWidgetNames": [],
+        "RemoveUIExtensionIDs": [
+          "QuestTrack"
+        ],
+        "FunctionEntryVisibleButtonNames": []
+      },
+      "MuseumDetectiveSequence": {
+        "HideWidgetNames": [
+          "WrapBoxCharacter",
+          "CP_Map_F",
+          "CP_PlayerInfo",
+          "CP_Chat",
+          "CP_TeachGuide",
+          "FunctionEntryRoot",
+          "ChatOverlay",
+          "GTOverlay",
+          "PropMessage",
+          "PropCenterMsgCP",
+          "HorizontalBox_1",
+          "GamepadMainForm"
+        ],
+        "RemoveUIExtensionIDs": [
+          "SkillControl",
+          "Interact",
+          "QuestTrack",
+          "SupplyShortcut",
+          "MiniMap",
+          "CommonProgressBar",
+          "MiniChat",
+          "HeterochromeSlot"
+        ],
+        "FunctionEntryVisibleButtonNames": []
       }
     }
   }

@@ -1,0 +1,2519 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_HeistStage_Robbery",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/StatefulInteractable/DT_HeistStage_Robbery",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'HTStatefulInteractablePointRow'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "0171B6EC4495603FF6C93AAA38DC635D": {
+        "PointGuid": "0171B6EC-4495603F-F6C93AAA-38DC635D",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 181349.0,
+            "Y": -202527.0,
+            "Z": 5707.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "0171B6EC-4495603F-F6C93AAA-38DC635D",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 181349.0,
+                "Y": -202527.0,
+                "Z": 5707.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "0481A32242DD661E06E94D8B34465EB7": {
+        "PointGuid": "0481A322-42DD661E-06E94D8B-34465EB7",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 187317.0,
+            "Y": -202295.0,
+            "Z": 4064.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "0481A322-42DD661E-06E94D8B-34465EB7",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 187317.0,
+                "Y": -202295.0,
+                "Z": 4064.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "05EE5F304B0E9A73D4BE2DA27C3DF7A7": {
+        "PointGuid": "05EE5F30-4B0E9A73-D4BE2DA2-7C3DF7A7",
+        "PointTransform": {
+          "Rotation": {
+            "X": -0.183013,
+            "Y": -0.683013,
+            "Z": -0.183013,
+            "W": 0.683013,
+            "IsNormalized": true,
+            "Size": 1.0000005,
+            "SizeSquared": 1.0000011
+          },
+          "Translation": {
+            "X": 182256.0,
+            "Y": -205885.0,
+            "Z": 3401.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.6,
+        "Candidates": [
+          {
+            "InstanceGuid": "05EE5F30-4B0E9A73-D4BE2DA2-7C3DF7A7",
+            "Transform": {
+              "Rotation": {
+                "X": -0.183013,
+                "Y": -0.683013,
+                "Z": -0.183013,
+                "W": 0.683013,
+                "IsNormalized": true,
+                "Size": 1.0000005,
+                "SizeSquared": 1.0000011
+              },
+              "Translation": {
+                "X": 182256.0,
+                "Y": -205885.0,
+                "Z": 3401.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Scar.BP_HeistPickup_Scar_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "SCAR",
+              "MagazineAmmo": 30,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "0E18869841C2112D78E017ABCE49BBE7": {
+        "PointGuid": "0E188698-41C2112D-78E017AB-CE49BBE7",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 187704.0,
+            "Y": -204959.0,
+            "Z": 4067.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "0E188698-41C2112D-78E017AB-CE49BBE7",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 187704.0,
+                "Y": -204959.0,
+                "Z": 4067.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_SMG.BP_HeistPickup_SMG_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "SMG",
+              "MagazineAmmo": 20,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "1359CD164E658A8DFCCB18B41124DC38": {
+        "PointGuid": "1359CD16-4E658A8D-FCCB18B4-1124DC38",
+        "PointTransform": {
+          "Rotation": {
+            "X": -0.5,
+            "Y": -0.0,
+            "Z": -0.0,
+            "W": 0.866025,
+            "IsNormalized": true,
+            "Size": 0.9999996,
+            "SizeSquared": 0.9999992
+          },
+          "Translation": {
+            "X": 182252.0,
+            "Y": -200879.0,
+            "Z": 3277.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.4,
+        "Candidates": [
+          {
+            "InstanceGuid": "1359CD16-4E658A8D-FCCB18B4-1124DC38",
+            "Transform": {
+              "Rotation": {
+                "X": -0.5,
+                "Y": -0.0,
+                "Z": -0.0,
+                "W": 0.866025,
+                "IsNormalized": true,
+                "Size": 0.9999996,
+                "SizeSquared": 0.9999992
+              },
+              "Translation": {
+                "X": 182252.0,
+                "Y": -200879.0,
+                "Z": 3277.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_AT4.BP_HeistPickup_AT4_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "AT4",
+              "MagazineAmmo": 1,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "150F1005498DBA2752E683BAA0662251": {
+        "PointGuid": "150F1005-498DBA27-52E683BA-A0662251",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 185871.0,
+            "Y": -200157.0,
+            "Z": 4066.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "150F1005-498DBA27-52E683BA-A0662251",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 185871.0,
+                "Y": -200157.0,
+                "Z": 4066.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "18F244054554ECEC7172CD815B1F1A78": {
+        "PointGuid": "18F24405-4554ECEC-7172CD81-5B1F1A78",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 181463.0,
+            "Y": -202347.0,
+            "Z": 3267.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.3,
+        "Candidates": [
+          {
+            "InstanceGuid": "18F24405-4554ECEC-7172CD81-5B1F1A78",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 181463.0,
+                "Y": -202347.0,
+                "Z": 3267.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_SMG.BP_HeistPickup_SMG_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "SMG",
+              "MagazineAmmo": 20,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "1A0F9089481485876E504ABCFEEB9720": {
+        "PointGuid": "1A0F9089-48148587-6E504ABC-FEEB9720",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 184784.0,
+            "Y": -205745.0,
+            "Z": 5710.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "1A0F9089-48148587-6E504ABC-FEEB9720",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 184784.0,
+                "Y": -205745.0,
+                "Z": 5710.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "1ECEB0544CC82EC90F21D1A31D39CE69": {
+        "PointGuid": "1ECEB054-4CC82EC9-0F21D1A3-1D39CE69",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 188409.0,
+            "Y": -203024.0,
+            "Z": 5766.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "1ECEB054-4CC82EC9-0F21D1A3-1D39CE69",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 188409.0,
+                "Y": -203024.0,
+                "Z": 5766.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_SMG.BP_HeistPickup_SMG_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "SMG",
+              "MagazineAmmo": 20,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "1F7AC41D4484E82D992F2EA707BF7999": {
+        "PointGuid": "1F7AC41D-4484E82D-992F2EA7-07BF7999",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 182878.0,
+            "Y": -201698.0,
+            "Z": 3826.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.2,
+        "Candidates": [
+          {
+            "InstanceGuid": "1F7AC41D-4484E82D-992F2EA7-07BF7999",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 182878.0,
+                "Y": -201698.0,
+                "Z": 3826.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Grenade.BP_HeistPickup_Grenade_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Item",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "Grenade",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "2C7E3AE244F528E561200F9FE34FA596": {
+        "PointGuid": "2C7E3AE2-44F528E5-61200F9F-E34FA596",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.707107,
+            "W": 0.707107,
+            "IsNormalized": true,
+            "Size": 1.0000002,
+            "SizeSquared": 1.0000006
+          },
+          "Translation": {
+            "X": 181497.0,
+            "Y": -203043.0,
+            "Z": 3256.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.3,
+        "Candidates": [
+          {
+            "InstanceGuid": "2C7E3AE2-44F528E5-61200F9F-E34FA596",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": -0.0,
+                "Z": 0.707107,
+                "W": 0.707107,
+                "IsNormalized": true,
+                "Size": 1.0000002,
+                "SizeSquared": 1.0000006
+              },
+              "Translation": {
+                "X": 181497.0,
+                "Y": -203043.0,
+                "Z": 3256.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_AT4.BP_HeistPickup_AT4_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "AT4",
+              "MagazineAmmo": 1,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "37FDF99A414B49EE1F2DDBB82DCD599D": {
+        "PointGuid": "37FDF99A-414B49EE-1F2DDBB8-2DCD599D",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 182277.0,
+            "Y": -200462.0,
+            "Z": 3712.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "37FDF99A-414B49EE-1F2DDBB8-2DCD599D",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 182277.0,
+                "Y": -200462.0,
+                "Z": 3712.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_P320.BP_HeistPickup_P320_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "P320",
+              "MagazineAmmo": 20,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "38E785834119B46A79B75CB7ABAB98F6": {
+        "PointGuid": "38E78583-4119B46A-79B75CB7-ABAB98F6",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 181294.0,
+            "Y": -204034.0,
+            "Z": 4067.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "38E78583-4119B46A-79B75CB7-ABAB98F6",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 181294.0,
+                "Y": -204034.0,
+                "Z": 4067.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "3AEB4C1A436C8E7DEC206FB7BFE93316": {
+        "PointGuid": "3AEB4C1A-436C8E7D-EC206FB7-BFE93316",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 186934.0,
+            "Y": -204925.0,
+            "Z": 4066.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "3AEB4C1A-436C8E7D-EC206FB7-BFE93316",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 186934.0,
+                "Y": -204925.0,
+                "Z": 4066.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Grenade.BP_HeistPickup_Grenade_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Item",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "Grenade",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "3E5D16194235B5E22A4812A7645365FB": {
+        "PointGuid": "3E5D1619-4235B5E2-2A4812A7-645365FB",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 186262.0,
+            "Y": -201173.0,
+            "Z": 4069.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "3E5D1619-4235B5E2-2A4812A7-645365FB",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 186262.0,
+                "Y": -201173.0,
+                "Z": 4069.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Grenade.BP_HeistPickup_Grenade_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Item",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "Grenade",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "3EA7CD2444904768CFC365B315749F02": {
+        "PointGuid": "3EA7CD24-44904768-CFC365B3-15749F02",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 186781.0,
+            "Y": -200437.0,
+            "Z": 5975.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "3EA7CD24-44904768-CFC365B3-15749F02",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 186781.0,
+                "Y": -200437.0,
+                "Z": 5975.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Grenade.BP_HeistPickup_Grenade_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Item",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "Grenade",
+              "Count": 3
+            }
+          }
+        ]
+      },
+      "5598D464463B4DEF1483C4828B7B9EAF": {
+        "PointGuid": "5598D464-463B4DEF-1483C482-8B7B9EAF",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 182448.0,
+            "Y": -200574.0,
+            "Z": 3757.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "5598D464-463B4DEF-1483C482-8B7B9EAF",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 182448.0,
+                "Y": -200574.0,
+                "Z": 3757.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_SMG.BP_HeistPickup_SMG_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "SMG",
+              "MagazineAmmo": 20,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "56E926B6442DFEFE37FCE6A95F0703BD": {
+        "PointGuid": "56E926B6-442DFEFE-37FCE6A9-5F0703BD",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 188258.0,
+            "Y": -203140.0,
+            "Z": 5766.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "56E926B6-442DFEFE-37FCE6A9-5F0703BD",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 188258.0,
+                "Y": -203140.0,
+                "Z": 5766.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "5734CEB24BB587F6481AED9A6AAA131E": {
+        "PointGuid": "5734CEB2-4BB587F6-481AED9A-6AAA131E",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 185644.0,
+            "Y": -205775.0,
+            "Z": 3349.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.5,
+        "Candidates": [
+          {
+            "InstanceGuid": "5734CEB2-4BB587F6-481AED9A-6AAA131E",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 185644.0,
+                "Y": -205775.0,
+                "Z": 3349.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_P320.BP_HeistPickup_P320_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "P320",
+              "MagazineAmmo": 20,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "5E25C5BE4BD9C6911C654FBCAB45345F": {
+        "PointGuid": "5E25C5BE-4BD9C691-1C654FBC-AB45345F",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 186517.0,
+            "Y": -205663.0,
+            "Z": 3349.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "5E25C5BE-4BD9C691-1C654FBC-AB45345F",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 186517.0,
+                "Y": -205663.0,
+                "Z": 3349.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "61D8DE3B4E258DC863EE8CA0DB626418": {
+        "PointGuid": "61D8DE3B-4E258DC8-63EE8CA0-DB626418",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 182751.0,
+            "Y": -204991.0,
+            "Z": 3350.7554
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.8,
+        "Candidates": [
+          {
+            "InstanceGuid": "61D8DE3B-4E258DC8-63EE8CA0-DB626418",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 182751.0,
+                "Y": -204991.0,
+                "Z": 3350.7554
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "6E10C25D496668AA979E7A887E033A3C": {
+        "PointGuid": "6E10C25D-496668AA-979E7A88-7E033A3C",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 186915.0,
+            "Y": -205899.0,
+            "Z": 5984.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "6E10C25D-496668AA-979E7A88-7E033A3C",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 186915.0,
+                "Y": -205899.0,
+                "Z": 5984.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Grenade.BP_HeistPickup_Grenade_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Item",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "Grenade",
+              "Count": 5
+            }
+          }
+        ]
+      },
+      "74F08D9B4FB7B37CDE4EDF903A7B286B": {
+        "PointGuid": "74F08D9B-4FB7B37C-DE4EDF90-3A7B286B",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 188256.0,
+            "Y": -202968.0,
+            "Z": 5766.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "74F08D9B-4FB7B37C-DE4EDF90-3A7B286B",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 188256.0,
+                "Y": -202968.0,
+                "Z": 5766.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Grenade.BP_HeistPickup_Grenade_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Item",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "Grenade",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "79C16E0143B1DDE87CF0459220431B5E": {
+        "PointGuid": "79C16E01-43B1DDE8-7CF04592-20431B5E",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 187500.0,
+            "Y": -205981.0,
+            "Z": 3347.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "79C16E01-43B1DDE8-7CF04592-20431B5E",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 187500.0,
+                "Y": -205981.0,
+                "Z": 3347.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Grenade.BP_HeistPickup_Grenade_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Item",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "Grenade",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "7A8ADA7440A376BA8FADCABF7771A8EF": {
+        "PointGuid": "7A8ADA74-40A376BA-8FADCABF-7771A8EF",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.122788,
+            "Y": 0.696364,
+            "Z": -0.122788,
+            "W": 0.696364,
+            "IsNormalized": true,
+            "Size": 0.9999997,
+            "SizeSquared": 0.9999994
+          },
+          "Translation": {
+            "X": 184864.0,
+            "Y": -200927.0,
+            "Z": 3335.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.8,
+        "Candidates": [
+          {
+            "InstanceGuid": "7A8ADA74-40A376BA-8FADCABF-7771A8EF",
+            "Transform": {
+              "Rotation": {
+                "X": 0.122788,
+                "Y": 0.696364,
+                "Z": -0.122788,
+                "W": 0.696364,
+                "IsNormalized": true,
+                "Size": 0.9999997,
+                "SizeSquared": 0.9999994
+              },
+              "Translation": {
+                "X": 184864.0,
+                "Y": -200927.0,
+                "Z": 3335.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 5.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_AK.BP_HeistPickup_AK_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "AK",
+              "MagazineAmmo": 30,
+              "ContentType": "None",
+              "Count": 1
+            }
+          },
+          {
+            "InstanceGuid": "FFF83D33-49280797-A6AE06BE-97902380",
+            "Transform": {
+              "Rotation": {
+                "X": 0.122788,
+                "Y": 0.696364,
+                "Z": -0.122788,
+                "W": 0.696364,
+                "IsNormalized": true,
+                "Size": 0.9999997,
+                "SizeSquared": 0.9999994
+              },
+              "Translation": {
+                "X": 184864.0,
+                "Y": -200927.0,
+                "Z": 3335.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 5.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Scar.BP_HeistPickup_Scar_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "SCAR",
+              "MagazineAmmo": 30,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "899CAD884AB7478893FB65835EF7DD37": {
+        "PointGuid": "899CAD88-4AB74788-93FB6583-5EF7DD37",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 182266.0,
+            "Y": -204902.0,
+            "Z": 3815.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.3,
+        "Candidates": [
+          {
+            "InstanceGuid": "899CAD88-4AB74788-93FB6583-5EF7DD37",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 182266.0,
+                "Y": -204902.0,
+                "Z": 3815.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_SMG.BP_HeistPickup_SMG_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "SMG",
+              "MagazineAmmo": 20,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "89D9D50146B2A8A45042FA84548C9644": {
+        "PointGuid": "89D9D501-46B2A8A4-5042FA84-548C9644",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 182367.0,
+            "Y": -200964.0,
+            "Z": 3491.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "89D9D501-46B2A8A4-5042FA84-548C9644",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 182367.0,
+                "Y": -200964.0,
+                "Z": 3491.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "8D2027914B68A52E472745A13BB3A9B9": {
+        "PointGuid": "8D202791-4B68A52E-472745A1-3BB3A9B9",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 182289.0,
+            "Y": -200742.0,
+            "Z": 3315.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.6,
+        "Candidates": [
+          {
+            "InstanceGuid": "8D202791-4B68A52E-472745A1-3BB3A9B9",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 182289.0,
+                "Y": -200742.0,
+                "Z": 3315.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 7.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          },
+          {
+            "InstanceGuid": "C9D61918-42ECAC78-DA07198D-5D0DCAC7",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 182289.0,
+                "Y": -200742.0,
+                "Z": 3315.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 6.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Grenade.BP_HeistPickup_Grenade_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Item",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "Grenade",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "96E4FA0140C22176562E7BAD61634740": {
+        "PointGuid": "96E4FA01-40C22176-562E7BAD-61634740",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 187768.0,
+            "Y": -204993.0,
+            "Z": 3341.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.8,
+        "Candidates": [
+          {
+            "InstanceGuid": "96E4FA01-40C22176-562E7BAD-61634740",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 187768.0,
+                "Y": -204993.0,
+                "Z": 3341.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 3.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_SMG.BP_HeistPickup_SMG_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "SMG",
+              "MagazineAmmo": 20,
+              "ContentType": "None",
+              "Count": 1
+            }
+          },
+          {
+            "InstanceGuid": "BC9BA12B-4C8297EE-73351EAE-B6BE1E0B",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 187768.0,
+                "Y": -204993.0,
+                "Z": 3341.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Grenade.BP_HeistPickup_Grenade_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Item",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "Grenade",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "AC7F906E4DD4A5592FBA9E9B3974CA30": {
+        "PointGuid": "AC7F906E-4DD4A559-2FBA9E9B-3974CA30",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.5,
+            "Y": -0.5,
+            "Z": 0.5,
+            "W": 0.5,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 184868.0,
+            "Y": -205149.0,
+            "Z": 3346.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.5,
+        "Candidates": [
+          {
+            "InstanceGuid": "AC7F906E-4DD4A559-2FBA9E9B-3974CA30",
+            "Transform": {
+              "Rotation": {
+                "X": 0.5,
+                "Y": -0.5,
+                "Z": 0.5,
+                "W": 0.5,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 184868.0,
+                "Y": -205149.0,
+                "Z": 3346.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Rifle.BP_HeistPickup_Rifle_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "Rifle",
+              "MagazineAmmo": 30,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "B0EFF41440F188A27D45D38839484872": {
+        "PointGuid": "B0EFF414-40F188A2-7D45D388-39484872",
+        "PointTransform": {
+          "Rotation": {
+            "X": -0.0,
+            "Y": 0.0,
+            "Z": -0.866025,
+            "W": 0.5,
+            "IsNormalized": true,
+            "Size": 0.9999996,
+            "SizeSquared": 0.9999992
+          },
+          "Translation": {
+            "X": 186782.0,
+            "Y": -205921.0,
+            "Z": 5975.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "B0EFF414-40F188A2-7D45D388-39484872",
+            "Transform": {
+              "Rotation": {
+                "X": -0.0,
+                "Y": 0.0,
+                "Z": -0.866025,
+                "W": 0.5,
+                "IsNormalized": true,
+                "Size": 0.9999996,
+                "SizeSquared": 0.9999992
+              },
+              "Translation": {
+                "X": 186782.0,
+                "Y": -205921.0,
+                "Z": 5975.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_AT4.BP_HeistPickup_AT4_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "AT4",
+              "MagazineAmmo": 1,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "BCE848FB42D5484F34A154A7FDE38609": {
+        "PointGuid": "BCE848FB-42D5484F-34A154A7-FDE38609",
+        "PointTransform": {
+          "Rotation": {
+            "X": -0.0,
+            "Y": 0.0,
+            "Z": -0.707107,
+            "W": 0.707107,
+            "IsNormalized": true,
+            "Size": 1.0000002,
+            "SizeSquared": 1.0000006
+          },
+          "Translation": {
+            "X": 186799.0,
+            "Y": -200288.0,
+            "Z": 5975.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "BCE848FB-42D5484F-34A154A7-FDE38609",
+            "Transform": {
+              "Rotation": {
+                "X": -0.0,
+                "Y": 0.0,
+                "Z": -0.707107,
+                "W": 0.707107,
+                "IsNormalized": true,
+                "Size": 1.0000002,
+                "SizeSquared": 1.0000006
+              },
+              "Translation": {
+                "X": 186799.0,
+                "Y": -200288.0,
+                "Z": 5975.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_AT4.BP_HeistPickup_AT4_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "AT4",
+              "MagazineAmmo": 1,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "BFB3FBEF4396E3C7D39B66ADECDD6FBC": {
+        "PointGuid": "BFB3FBEF-4396E3C7-D39B66AD-ECDD6FBC",
+        "PointTransform": {
+          "Rotation": {
+            "X": -0.5,
+            "Y": -0.5,
+            "Z": -0.5,
+            "W": 0.5,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 182574.0,
+            "Y": -200954.0,
+            "Z": 3803.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 0.3,
+        "Candidates": [
+          {
+            "InstanceGuid": "BFB3FBEF-4396E3C7-D39B66AD-ECDD6FBC",
+            "Transform": {
+              "Rotation": {
+                "X": -0.5,
+                "Y": -0.5,
+                "Z": -0.5,
+                "W": 0.5,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 182574.0,
+                "Y": -200954.0,
+                "Z": 3803.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Scar.BP_HeistPickup_Scar_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "SCAR",
+              "MagazineAmmo": 30,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "C83EAF474868C97875BD0DB6D86101FB": {
+        "PointGuid": "C83EAF47-4868C978-75BD0DB6-D86101FB",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 188661.0,
+            "Y": -201196.0,
+            "Z": 4068.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "C83EAF47-4868C978-75BD0DB6-D86101FB",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 188661.0,
+                "Y": -201196.0,
+                "Z": 4068.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_SMG.BP_HeistPickup_SMG_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Weapon",
+              "WeaponID": "SMG",
+              "MagazineAmmo": 20,
+              "ContentType": "None",
+              "Count": 1
+            }
+          }
+        ]
+      },
+      "DA2E633741434844B83C05AC881A3C9D": {
+        "PointGuid": "DA2E6337-41434844-B83C05AC-881A3C9D",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 182948.0,
+            "Y": -200820.0,
+            "Z": 3681.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "DA2E6337-41434844-B83C05AC-881A3C9D",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 182948.0,
+                "Y": -200820.0,
+                "Z": 3681.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "F4A3D02349317590550BA38053A5389F": {
+        "PointGuid": "F4A3D023-49317590-550BA380-53A5389F",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 186258.0,
+            "Y": -201004.0,
+            "Z": 4069.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "F4A3D023-49317590-550BA380-53A5389F",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 186258.0,
+                "Y": -201004.0,
+                "Z": 4069.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "FF53246744139990742D66AD0915D7B1": {
+        "PointGuid": "FF532467-44139990-742D66AD-0915D7B1",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 187396.0,
+            "Y": -204924.0,
+            "Z": 4077.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "FF532467-44139990-742D66AD-0915D7B1",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 187396.0,
+                "Y": -204924.0,
+                "Z": 4077.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Ammo.BP_HeistPickup_Ammo_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Ammo",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "RifleAmmo",
+              "Count": 50
+            }
+          }
+        ]
+      },
+      "FF7DD41E45C8EFDC06128E8769745822": {
+        "PointGuid": "FF7DD41E-45C8EFDC-06128E87-69745822",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 184743.0,
+            "Y": -201778.0,
+            "Z": 3356.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "SpawnProbability": 1.0,
+        "Candidates": [
+          {
+            "InstanceGuid": "FF7DD41E-45C8EFDC-06128E87-69745822",
+            "Transform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 184743.0,
+                "Y": -201778.0,
+                "Z": 3356.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Weight": 1.0,
+            "ActorClass": {
+              "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Pickups/BP_HeistPickup_Grenade.BP_HeistPickup_Grenade_C",
+              "SubPathString": ""
+            },
+            "InstanceData": {
+              "PickupType": "EHTTPSPickupType::Item",
+              "WeaponID": "None",
+              "MagazineAmmo": -1,
+              "ContentType": "Grenade",
+              "Count": 1
+            }
+          }
+        ]
+      }
+    }
+  }
+]

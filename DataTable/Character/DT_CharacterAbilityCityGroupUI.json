@@ -22,7 +22,7 @@
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "DT_CharacterAbilityCityGroupUI_zaiju",
           "SourceString": "载具",
-          "LocalizedString": "Vehicle"
+          "LocalizedString": "载具"
         }
       },
       "NewRow_2": {
@@ -35,7 +35,7 @@
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "DT_CharacterAbilityCityGroupUI_jingying",
           "SourceString": "经营",
-          "LocalizedString": "Management"
+          "LocalizedString": "经营"
         }
       },
       "NewRow_5": {
@@ -48,7 +48,20 @@
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "DT_CharacterAbilityCityGroupUI_jiyu",
           "SourceString": "羁遇",
-          "LocalizedString": "Bond"
+          "LocalizedString": "羁遇"
+        }
+      },
+      "NewRow_1": {
+        "AbilityGroupType": "ECharacterCityAbilityGroupType::GROUP_LOGISTICS",
+        "AbilityGroupIcon": {
+          "AssetPathName": "/Game/UI/UI/YINeng/YH_UI_yineng_celan_icon_12.YH_UI_yineng_celan_icon_12",
+          "SubPathString": ""
+        },
+        "AbilityGroupName": {
+          "TableId": "/Game/Text/ST_UI_lsh.ST_UI_lsh",
+          "Key": "UI_WuLiu",
+          "SourceString": "物流",
+          "LocalizedString": "物流"
         }
       },
       "NewRow_0": {
@@ -61,7 +74,7 @@
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "DT_CharacterAbilityCityGroupUI_qita",
           "SourceString": "其他",
-          "LocalizedString": "Others"
+          "LocalizedString": "其他"
         }
       }
     }

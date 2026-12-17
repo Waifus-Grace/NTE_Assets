@@ -1,0 +1,164 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_BigEaterFood",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/BigEater/DT_BigEaterFood",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'BigEaterFoodConfig'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "Burger": {
+        "Name": {
+          "Namespace": "",
+          "Key": "B08E1E4143DEC9F9FE8AF792B0464F85",
+          "SourceString": "<!>汉堡",
+          "LocalizedString": "<!>汉堡"
+        },
+        "FoodMesh": {
+          "AssetPathName": "/Game/TestMaps/Moxy/SM/food_10_30_SM_Hanbao.food_10_30_SM_Hanbao",
+          "SubPathString": ""
+        },
+        "FoodActorClass": null,
+        "FoodIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Item/food_0005.food_0005",
+          "SubPathString": ""
+        },
+        "StomachValue": 5.0,
+        "ChokeValue": 6.0,
+        "Score": 1,
+        "bForceVomit": false,
+        "bNoChoke": false,
+        "FoodType": "EBigEaterFoodType::Normal"
+      },
+      "DoubleBurger": {
+        "Name": {
+          "Namespace": "",
+          "Key": "92E5CAD640923B86764FCA9B8BCC69CA",
+          "SourceString": "<!>巨无霸",
+          "LocalizedString": "<!>巨无霸"
+        },
+        "FoodMesh": {
+          "AssetPathName": "/Game/Environment/Props/Food/Mesh/NPC_LemonDorayaki_02.NPC_LemonDorayaki_02",
+          "SubPathString": ""
+        },
+        "FoodActorClass": null,
+        "FoodIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Item/food_0045.food_0045",
+          "SubPathString": ""
+        },
+        "StomachValue": 11.0,
+        "ChokeValue": 9.0,
+        "Score": 2,
+        "bForceVomit": false,
+        "bNoChoke": false,
+        "FoodType": "EBigEaterFoodType::Normal"
+      },
+      "Salad": {
+        "Name": {
+          "Namespace": "",
+          "Key": "B4C8C81845AB5E72A4C4CF85C81307C8",
+          "SourceString": "<!>沙拉",
+          "LocalizedString": "<!>沙拉"
+        },
+        "FoodMesh": {
+          "AssetPathName": "/Game/Environment/Props/Food/Mesh/SM_Omelette.SM_Omelette",
+          "SubPathString": ""
+        },
+        "FoodActorClass": null,
+        "FoodIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Item/food_0092.food_0092",
+          "SubPathString": ""
+        },
+        "StomachValue": 2.5,
+        "ChokeValue": -10.0,
+        "Score": 1,
+        "bForceVomit": false,
+        "bNoChoke": true,
+        "FoodType": "EBigEaterFoodType::Normal"
+      },
+      "TomatoBurger": {
+        "Name": {
+          "Namespace": "",
+          "Key": "EBF4B27A4B18F6A60CE7DA8BEFEE1D1A",
+          "SourceString": "<!>安魂曲特制汉堡",
+          "LocalizedString": "<!>安魂曲特制汉堡"
+        },
+        "FoodMesh": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "FoodActorClass": {
+          "ObjectName": "BlueprintGeneratedClass'BP_BigEater_Food_NPC_Item_kajima_gianthamburger_C'",
+          "ObjectPath": "/Game/Blueprints/Actors/BigEater/BP_BigEater_Food_NPC_Item_kajima_gianthamburger.0"
+        },
+        "FoodIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Item/YH_UI_Item_SpecialGift1004.YH_UI_Item_SpecialGift1004",
+          "SubPathString": ""
+        },
+        "StomachValue": 0.0,
+        "ChokeValue": 0.0,
+        "Score": 1,
+        "bForceVomit": true,
+        "bNoChoke": false,
+        "FoodType": "EBigEaterFoodType::Normal"
+      },
+      "Cola": {
+        "Name": {
+          "Namespace": "",
+          "Key": "89B766FC4D50578B3BD4F0964A4DB897",
+          "SourceString": "<!>可乐",
+          "LocalizedString": "<!>可乐"
+        },
+        "FoodMesh": {
+          "AssetPathName": "/Game/Environment/NPCprops/Items/NPC_Cola_01.NPC_Cola_01",
+          "SubPathString": ""
+        },
+        "FoodActorClass": {
+          "ObjectName": "BlueprintGeneratedClass'BP_BigEaterColaCup_C'",
+          "ObjectPath": "/Game/Blueprints/Actors/BigEater/BP_BigEaterColaCup.0"
+        },
+        "FoodIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Item/food_101.food_101",
+          "SubPathString": ""
+        },
+        "StomachValue": 5.0,
+        "ChokeValue": 0.0,
+        "Score": 1,
+        "bForceVomit": false,
+        "bNoChoke": false,
+        "FoodType": "EBigEaterFoodType::Cola"
+      },
+      "BonusBurgers": {
+        "Name": {
+          "Namespace": "",
+          "Key": "DC6935DB4C9C7181D2CE279E70B688BD",
+          "SourceString": "<!>巨无霸山",
+          "LocalizedString": "<!>巨无霸山"
+        },
+        "FoodMesh": {
+          "AssetPathName": "/Game/Environment/Props/Food/Mesh/NPC_LemonDorayaki_02.NPC_LemonDorayaki_02",
+          "SubPathString": ""
+        },
+        "FoodActorClass": {
+          "ObjectName": "BlueprintGeneratedClass'BP_BigEater_BonusBurgers_C'",
+          "ObjectPath": "/Game/Blueprints/Actors/BigEater/BP_BigEater_BonusBurgers.0"
+        },
+        "FoodIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Item/food_0045.food_0045",
+          "SubPathString": ""
+        },
+        "StomachValue": 5.0,
+        "ChokeValue": 6.0,
+        "Score": 2,
+        "bForceVomit": false,
+        "bNoChoke": false,
+        "FoodType": "EBigEaterFoodType::BonusOnly"
+      }
+    }
+  }
+]

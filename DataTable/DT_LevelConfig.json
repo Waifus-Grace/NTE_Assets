@@ -14,6 +14,7 @@
     "Rows": {
       "Login_P": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CREATE_ROLE",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -62,6 +63,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -91,6 +93,7 @@
       },
       "XL_map_bigworld_test": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -144,6 +147,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -173,6 +177,7 @@
       },
       "DLC_Castle_Demo": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -236,6 +241,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -265,6 +271,7 @@
       },
       "TestMap_yaoql": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -313,6 +320,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -342,17 +350,18 @@
       },
       "DLC_FilmOrbit_map_WP": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_FilmOrbit_map_Title",
           "SourceString": "「菲林轨迹」照相馆",
-          "LocalizedString": "Film Orbit Studio"
+          "LocalizedString": "「菲林轨迹」照相馆"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_FilmOrbit_map_Title",
           "SourceString": "「菲林轨迹」照相馆",
-          "LocalizedString": "Film Orbit Studio"
+          "LocalizedString": "「菲林轨迹」照相馆"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -415,6 +424,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -444,17 +454,18 @@
       },
       "DLC_hotel": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_hotel",
           "SourceString": "「卡佩」大酒店",
-          "LocalizedString": "The Kapé"
+          "LocalizedString": "「卡佩」大酒店"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_hotel",
           "SourceString": "「卡佩」大酒店",
-          "LocalizedString": "The Kapé"
+          "LocalizedString": "「卡佩」大酒店"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -517,6 +528,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -546,17 +558,18 @@
       },
       "DLC_SpiralDreams": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_SpiralDreams",
           "SourceString": "「游梦洄廊」",
-          "LocalizedString": "Dreamwalk Corridor"
+          "LocalizedString": "「游梦洄廊」"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_SpiralDreams",
           "SourceString": "「游梦洄廊」",
-          "LocalizedString": "Dreamwalk Corridor"
+          "LocalizedString": "「游梦洄廊」"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -619,6 +632,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": true,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -648,17 +662,18 @@
       },
       "DLC_DeadNumber": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_DeadNumber",
           "SourceString": "「空号」",
-          "LocalizedString": "Invalid Number"
+          "LocalizedString": "「空号」"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_DeadNumber",
           "SourceString": "「空号」",
-          "LocalizedString": "Invalid Number"
+          "LocalizedString": "「空号」"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -721,6 +736,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": true,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -750,6 +766,7 @@
       },
       "testwyan": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -801,6 +818,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -830,17 +848,18 @@
       },
       "DLC_Hockshop": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_Hockshop_Name",
           "SourceString": "月光当铺",
-          "LocalizedString": "Pawn Moonlight"
+          "LocalizedString": "月光当铺"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_Hockshop_Introduce",
           "SourceString": "月光当铺是异象墨菲克斯产生的单独空间，只有拥有强烈愿望的人才能进入。",
-          "LocalizedString": "Pawn Moonlight is a separate space created by the Anomaly Morphix; only those with strong desires can enter."
+          "LocalizedString": "月光当铺是异象墨菲克斯产生的单独空间，只有拥有强烈愿望的人才能进入。"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -903,6 +922,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -932,17 +952,18 @@
       },
       "DLC_MoonDog": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_MoonDog",
           "SourceString": "「月亮狗之夜」",
-          "LocalizedString": "Night of Moondog"
+          "LocalizedString": "「月亮狗之夜」"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_MoonDog",
           "SourceString": "「月亮狗之夜」",
-          "LocalizedString": "Night of Moondog"
+          "LocalizedString": "「月亮狗之夜」"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -1003,6 +1024,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1032,17 +1054,18 @@
       },
       "DLC_School_boss01_WP": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_MoonDog",
           "SourceString": "「月亮狗之夜」",
-          "LocalizedString": "Night of Moondog"
+          "LocalizedString": "「月亮狗之夜」"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_MoonDog",
           "SourceString": "「月亮狗之夜」",
-          "LocalizedString": "Night of Moondog"
+          "LocalizedString": "「月亮狗之夜」"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -1105,6 +1128,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": true,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1134,6 +1158,7 @@
       },
       "Zhuqing_level_WP": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -1182,6 +1207,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1211,6 +1237,7 @@
       },
       "Testmap_liuyang": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -1259,6 +1286,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1288,6 +1316,7 @@
       },
       "DLC_Battle_WP": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -1336,6 +1365,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1365,6 +1395,7 @@
       },
       "DLC_Battle_WP1": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -1413,6 +1444,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1442,6 +1474,7 @@
       },
       "DLC_Battle_WP2": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -1490,6 +1523,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1519,6 +1553,7 @@
       },
       "DLC_Battle_WP3": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -1567,6 +1602,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1596,6 +1632,7 @@
       },
       "Updater_P": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_UPDATER",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -1644,6 +1681,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1673,6 +1711,7 @@
       },
       "MassAI_wtao": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -1721,6 +1760,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1750,6 +1790,7 @@
       },
       "Testmap_cc2": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -1798,6 +1839,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1827,17 +1869,18 @@
       },
       "FilmOrbit_map_WP_World": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_FilmOrbit_map_Title",
           "SourceString": "「菲林轨迹」照相馆",
-          "LocalizedString": "Film Orbit Studio"
+          "LocalizedString": "「菲林轨迹」照相馆"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_FilmOrbit_map_Title",
           "SourceString": "「菲林轨迹」照相馆",
-          "LocalizedString": "Film Orbit Studio"
+          "LocalizedString": "「菲林轨迹」照相馆"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -1898,6 +1941,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -1927,6 +1971,7 @@
       },
       "DLC_Hockshop_week": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -1975,6 +2020,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2004,17 +2050,18 @@
       },
       "DLC_RT_C1": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_RACING_PVP",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_RT_C1",
           "SourceString": "城际巡回",
-          "LocalizedString": "Intercity Tour"
+          "LocalizedString": "城际巡回"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_RT_C1",
           "SourceString": "城际巡回",
-          "LocalizedString": "Intercity Tour"
+          "LocalizedString": "城际巡回"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -2058,6 +2105,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2087,17 +2135,18 @@
       },
       "DLC_RT_C2": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_RACING_PVP",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_RT_C2",
           "SourceString": "日落霓虹",
-          "LocalizedString": "Sunset Neon"
+          "LocalizedString": "日落霓虹"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_RT_C2",
           "SourceString": "日落霓虹",
-          "LocalizedString": "Sunset Neon"
+          "LocalizedString": "日落霓虹"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -2141,6 +2190,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2170,17 +2220,18 @@
       },
       "DLC_RT_C1_clone": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_RT_C1_clone_name",
           "SourceString": "试驾中心",
-          "LocalizedString": "Test Drive Center"
+          "LocalizedString": "试驾中心"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_RT_C1_clone_name",
           "SourceString": "试驾中心",
-          "LocalizedString": "Test Drive Center"
+          "LocalizedString": "试驾中心"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -2224,6 +2275,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2253,17 +2305,18 @@
       },
       "DLC_RT_C2_Racing": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_RACING_PVP",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_RT_C2",
           "SourceString": "日落霓虹",
-          "LocalizedString": "Sunset Neon"
+          "LocalizedString": "日落霓虹"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_RT_C2",
           "SourceString": "日落霓虹",
-          "LocalizedString": "Sunset Neon"
+          "LocalizedString": "日落霓虹"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -2307,6 +2360,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2336,6 +2390,7 @@
       },
       "DLC_Hotel_Week": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -2384,6 +2439,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2413,6 +2469,7 @@
       },
       "DLC_Magic_TrialCharacte": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -2461,6 +2518,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2490,17 +2548,18 @@
       },
       "DLC_Museum_Lamp": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_ActorName.ST_ActorName",
           "Key": "NPC_1004_Lamp_Name",
           "SourceString": "钨丝",
-          "LocalizedString": "Tungsten"
+          "LocalizedString": "钨丝"
         },
         "Description": {
           "TableId": "/Game/Text/ST_ActorName.ST_ActorName",
           "Key": "NPC_1004_Lamp_Name",
           "SourceString": "钨丝",
-          "LocalizedString": "Tungsten"
+          "LocalizedString": "钨丝"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -2563,6 +2622,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2592,17 +2652,18 @@
       },
       "DLC_Museum_Lamp_Story2": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_ActorName.ST_ActorName",
           "Key": "NPC_1004_Lamp_Name",
           "SourceString": "钨丝",
-          "LocalizedString": "Tungsten"
+          "LocalizedString": "钨丝"
         },
         "Description": {
           "TableId": "/Game/Text/ST_ActorName.ST_ActorName",
           "Key": "NPC_1004_Lamp_Name",
           "SourceString": "钨丝",
-          "LocalizedString": "Tungsten"
+          "LocalizedString": "钨丝"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -2665,6 +2726,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": true,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2694,6 +2756,7 @@
       },
       "TestMap_Racing_WP": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -2742,6 +2805,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2771,6 +2835,7 @@
       },
       "hz_level_wp": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -2819,6 +2884,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2848,6 +2914,7 @@
       },
       "TestMap_Racing_PVP": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_RACING_PVP",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -2896,6 +2963,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -2924,7 +2992,8 @@
         "bCreatOtherCharacters": true
       },
       "TeachCloneTest": {
-        "SceneType": "ELevelSceneType::LEVEL_TYPE_MAX",
+        "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -2973,6 +3042,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -3002,6 +3072,7 @@
       },
       "DLC_TrialCharacter_Rabbit": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -3050,6 +3121,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -3079,6 +3151,7 @@
       },
       "DLC_DunnerHouse": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -3146,6 +3219,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": true,
         "bLimitCanJinEffect": true,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -3175,6 +3249,7 @@
       },
       "MassAI_WUJINGJING": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -3223,6 +3298,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -3252,6 +3328,7 @@
       },
       "TestMap_zhanghao": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -3300,6 +3377,86 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
+        "bLimitCanCloseMainUI": false,
+        "bLimitCanForbiddenMainUIT": false,
+        "bLimitCanPassThroughWalls": false,
+        "bLimitCanSwitchSkill": false,
+        "bLimitCanTransformFly": false,
+        "bLimitCanLongPressFly": false,
+        "LimitAddGamePlayTags": [],
+        "bLimitCanCloseChase": true,
+        "bLimitLevelClock": false,
+        "bLimitSpawnVehicle": false,
+        "bShowSoundMuteButton": false,
+        "ResetLocation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "ResetRotator": {
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "bUseEmptyQuickBar": false,
+        "QuickBarProfileTag": "None",
+        "bCanUIOpenPauseTime": true,
+        "bCanPlayGuitar": true,
+        "bCreatOtherCharacters": true
+      },
+      "TestMap_zhanghao_wp": {
+        "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
+        "Title": {
+          "CultureInvariantString": null
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "StrategyText": {
+          "CultureInvariantString": null
+        },
+        "TrackLimit": {
+          "bEnableCrossMapTrack": true,
+          "bDisableSwitchTrack": false,
+          "bEnableCrossBoxTrack": true,
+          "bUseNavPathEffect": true,
+          "bForceNoNavPathEffect": false,
+          "bEnableTrackTeammate": false,
+          "LimitTrackChapterID": "None",
+          "LimitTrackChapterList": [],
+          "bMiniMapIconNeedCrossBox": false,
+          "bShowQuestItemDistance": true
+        },
+        "bShowTeammateTrack": false,
+        "bCanVines": true,
+        "bGuideNPCEnabled": true,
+        "SingleExtensionData": null,
+        "MapEntranceList": [],
+        "MainFormThemeID": "None",
+        "ShieldUIFlags": 0,
+        "ShieldFunctionID": "None",
+        "bLimitCloneEffect": false,
+        "bLimitCanVault": false,
+        "bLimitCanVines": false,
+        "bLimitCanMelee": false,
+        "bLimitCanAbility": false,
+        "bLimitCanEvade": false,
+        "bLimitCanJump": false,
+        "bLimitCanSecondJump": false,
+        "bLimitCanUltSkill": false,
+        "bLimitCanRun": false,
+        "bLimitCanSprint": false,
+        "bLimitCanGliding": false,
+        "bLimitCanDynamicGravity": false,
+        "bLimitCanCantChangePlayer": false,
+        "bLimitCanAnim": false,
+        "bLimitCanDriving": true,
+        "bLimitCanForkAbility": false,
+        "bLimitCanSneak": false,
+        "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -3329,11 +3486,12 @@
       },
       "DLC_Bank_Safety": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_robbank.ST_robbank",
           "Key": "Bank_floor_01",
           "SourceString": "银行大厅",
-          "LocalizedString": "Banking Hall"
+          "LocalizedString": "银行大厅"
         },
         "Description": {
           "CultureInvariantString": null
@@ -3380,6 +3538,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": true,
@@ -3409,6 +3568,7 @@
       },
       "DLC_Hospital_FB": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -3457,6 +3617,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": true,
@@ -3486,6 +3647,7 @@
       },
       "Map_Tetris_Connected": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -3534,6 +3696,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -3563,6 +3726,7 @@
       },
       "Map_MaruiTest": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -3611,6 +3775,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -3640,6 +3805,7 @@
       },
       "TestMap_Mahjong": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -3688,6 +3854,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -3717,6 +3884,7 @@
       },
       "Trinity_AcceptLayer_None": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -3765,6 +3933,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -3794,6 +3963,7 @@
       },
       "zhahonb_level": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -3842,6 +4012,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -3871,11 +4042,12 @@
       },
       "Maps_4N": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_FINAL_TOWER",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Maps_4N/Text/ST_MapAreaDetails_4N.ST_MapAreaDetails_4N",
           "Key": "4N_Main",
           "SourceString": "沃伦大陆",
-          "LocalizedString": "Warren Continent"
+          "LocalizedString": "沃伦大陆"
         },
         "Description": {
           "CultureInvariantString": null
@@ -3945,6 +4117,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": true,
         "bLimitCanJinEffect": true,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": true,
@@ -3974,6 +4147,7 @@
       },
       "TestMap_youjf": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -4026,6 +4200,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4055,6 +4230,7 @@
       },
       "Map_JudianTestMap": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_FINAL_TOWER",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -4103,6 +4279,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4132,6 +4309,7 @@
       },
       "DLC_DunnerHouse_Week": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -4180,6 +4358,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4209,6 +4388,7 @@
       },
       "DLC_WuChao": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -4276,6 +4456,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": true,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4305,6 +4486,7 @@
       },
       "DLC_School_HideAndSeek": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_PROPHUNT",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -4353,6 +4535,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4382,6 +4565,7 @@
       },
       "DLC_BidKing01": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -4430,6 +4614,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4459,6 +4644,7 @@
       },
       "DLC_BidKing02": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -4507,6 +4693,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4536,6 +4723,7 @@
       },
       "DLC_BidKing03": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -4584,6 +4772,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4613,17 +4802,18 @@
       },
       "DLC_Volleyball": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_UI_Volleyball.ST_UI_Volleyball",
           "Key": "UI_Volleyball",
           "SourceString": "排球之星",
-          "LocalizedString": "Volley Star"
+          "LocalizedString": "排球之星"
         },
         "Description": {
           "TableId": "/Game/Text/ST_UI_Volleyball.ST_UI_Volleyball",
           "Key": "Avatar_Volleyball_Desc",
           "SourceString": "独属于这个夏天的纪念。",
-          "LocalizedString": "A memento of a summer like no other."
+          "LocalizedString": "独属于这个夏天的纪念。"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -4667,6 +4857,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4696,6 +4887,7 @@
       },
       "DLC_FilmOrbit_HideAndSeek": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_PROPHUNT",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -4744,6 +4936,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4773,6 +4966,7 @@
       },
       "DLC_Hospital_HideAndSeek": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_PROPHUNT",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -4821,6 +5015,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4850,6 +5045,7 @@
       },
       "PVERoguelike": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -4898,6 +5094,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -4927,17 +5124,18 @@
       },
       "DLC_WaterDrive": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_RT_C1_clone_name",
           "SourceString": "试驾中心",
-          "LocalizedString": "Test Drive Center"
+          "LocalizedString": "试驾中心"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_RT_C1_clone_name",
           "SourceString": "试驾中心",
-          "LocalizedString": "Test Drive Center"
+          "LocalizedString": "试驾中心"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -4981,6 +5179,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -5010,6 +5209,7 @@
       },
       "DLC_DunnerHouse_canhongdate": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -5058,6 +5258,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -5087,6 +5288,7 @@
       },
       "HTFluxTestMap": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -5135,6 +5337,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -5164,17 +5367,18 @@
       },
       "DLC_HeiYu": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_HeiYu",
           "SourceString": "西风谷地",
-          "LocalizedString": "Westwind Vale"
+          "LocalizedString": "西风谷地"
         },
         "Description": {
           "TableId": "/Game/Text/ST_Level.ST_Level",
           "Key": "DLC_HeiYu",
           "SourceString": "西风谷地",
-          "LocalizedString": "Westwind Vale"
+          "LocalizedString": "西风谷地"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -5237,6 +5441,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": true,
         "bLimitCanJinEffect": true,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": true,
         "bLimitCanPassThroughWalls": true,
@@ -5268,6 +5473,7 @@
       },
       "DLC_Scaled_zx01": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -5316,6 +5522,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": true,
@@ -5345,6 +5552,7 @@
       },
       "GuardianGoddess_Battle": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -5393,6 +5601,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": true,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": true,
@@ -5422,6 +5631,7 @@
       },
       "DLC_SpookHouse_FB": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -5470,6 +5680,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -5499,6 +5710,7 @@
       },
       "DLC_ShootGingerMan": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -5547,6 +5759,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -5576,17 +5789,18 @@
       },
       "DLC_ShootGingerMan_CH": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "TableId": "/Game/Text/ST_UI_GingerbreadDuel.ST_UI_GingerbreadDuel",
           "Key": "UI_GingerbreadDuel_Name",
           "SourceString": "咔滋！黄金双脆",
-          "LocalizedString": "Snap! Golden Crackshot"
+          "LocalizedString": "咔滋！黄金双脆"
         },
         "Description": {
           "TableId": "/Game/Text/ST_UI_GingerbreadDuel.ST_UI_GingerbreadDuel",
           "Key": "UI_GingerbreadDuel_Desc",
           "SourceString": "赌半块面包你的武器里没有子弹。",
-          "LocalizedString": "Bet half a loaf your weapon's out of ammo."
+          "LocalizedString": "赌半块面包你的武器里没有子弹。"
         },
         "StrategyText": {
           "CultureInvariantString": null
@@ -5630,6 +5844,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -5659,6 +5874,7 @@
       },
       "DLC_WuChao_Week": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -5707,6 +5923,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -5736,6 +5953,7 @@
       },
       "DLC_UGC_Racing": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -5784,6 +6002,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -5811,8 +6030,9 @@
         "bCanPlayGuitar": true,
         "bCreatOtherCharacters": true
       },
-      "DLC_BossRush": {
+      "DLC_BossRush_FB": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -5840,9 +6060,9 @@
         "SingleExtensionData": null,
         "MapEntranceList": [],
         "MainFormThemeID": "None",
-        "ShieldUIFlags": 0,
-        "ShieldFunctionID": "None",
-        "bLimitCloneEffect": false,
+        "ShieldUIFlags": 1,
+        "ShieldFunctionID": "BossRush",
+        "bLimitCloneEffect": true,
         "bLimitCanVault": false,
         "bLimitCanVines": false,
         "bLimitCanMelee": false,
@@ -5861,6 +6081,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -5890,6 +6111,7 @@
       },
       "Map_TankBattleTest": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -5938,6 +6160,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -5967,6 +6190,7 @@
       },
       "DLC_MainQuestPUKA": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
         "Title": {
           "CultureInvariantString": null
         },
@@ -6005,9 +6229,9 @@
             "Y": 0.0,
             "Z": 0.0
           },
-          "EnterSpecLoadingID": "DLC_WuChao_Entry",
-          "EnterTransformID": "DLC_Wuchao_int",
-          "ExitSpecLoadingID": "DLC_WuChao_Exit"
+          "EnterSpecLoadingID": "DLC_MainquestPUKA_Entry",
+          "EnterTransformID": "DLC_MainquestPUKA_int",
+          "ExitSpecLoadingID": "DLC_MainquestPUKA_Exit"
         },
         "MapEntranceList": [
           "DLC_MainQuestPUKA"
@@ -6034,6 +6258,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": true,
+        "bLimitSwingTraversal": true,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -6063,6 +6288,7 @@
       },
       "lvqq_level": {
         "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": true,
         "Title": {
           "CultureInvariantString": null
         },
@@ -6115,6 +6341,7 @@
         "bLimitCanForkAbility": false,
         "bLimitCanSneak": false,
         "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
         "bLimitCanCloseMainUI": false,
         "bLimitCanForbiddenMainUIT": false,
         "bLimitCanPassThroughWalls": false,
@@ -6130,6 +6357,351 @@
           "X": 0.0,
           "Y": 0.0,
           "Z": 100.0
+        },
+        "ResetRotator": {
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "bUseEmptyQuickBar": false,
+        "QuickBarProfileTag": "None",
+        "bCanUIOpenPauseTime": true,
+        "bCanPlayGuitar": true,
+        "bCreatOtherCharacters": true
+      },
+      "TestMassAI_youjf": {
+        "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": true,
+        "Title": {
+          "CultureInvariantString": null
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "StrategyText": {
+          "CultureInvariantString": null
+        },
+        "TrackLimit": {
+          "bEnableCrossMapTrack": true,
+          "bDisableSwitchTrack": false,
+          "bEnableCrossBoxTrack": true,
+          "bUseNavPathEffect": true,
+          "bForceNoNavPathEffect": false,
+          "bEnableTrackTeammate": true,
+          "LimitTrackChapterID": "None",
+          "LimitTrackChapterList": [],
+          "bMiniMapIconNeedCrossBox": false,
+          "bShowQuestItemDistance": true
+        },
+        "bShowTeammateTrack": false,
+        "bCanVines": true,
+        "bGuideNPCEnabled": true,
+        "SingleExtensionData": null,
+        "MapEntranceList": [
+          "FilmOrbit_To_BigWorld",
+          "Hotel_To_BigWorld",
+          "FilmOrbit_World_To_BigWorld"
+        ],
+        "MainFormThemeID": "None",
+        "ShieldUIFlags": 2,
+        "ShieldFunctionID": "OnlineMainForm",
+        "bLimitCloneEffect": false,
+        "bLimitCanVault": false,
+        "bLimitCanVines": false,
+        "bLimitCanMelee": false,
+        "bLimitCanAbility": false,
+        "bLimitCanEvade": false,
+        "bLimitCanJump": false,
+        "bLimitCanSecondJump": false,
+        "bLimitCanUltSkill": false,
+        "bLimitCanRun": false,
+        "bLimitCanSprint": false,
+        "bLimitCanGliding": false,
+        "bLimitCanDynamicGravity": false,
+        "bLimitCanCantChangePlayer": false,
+        "bLimitCanAnim": false,
+        "bLimitCanDriving": true,
+        "bLimitCanForkAbility": false,
+        "bLimitCanSneak": false,
+        "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
+        "bLimitCanCloseMainUI": false,
+        "bLimitCanForbiddenMainUIT": false,
+        "bLimitCanPassThroughWalls": false,
+        "bLimitCanSwitchSkill": false,
+        "bLimitCanTransformFly": false,
+        "bLimitCanLongPressFly": false,
+        "LimitAddGamePlayTags": [],
+        "bLimitCanCloseChase": true,
+        "bLimitLevelClock": false,
+        "bLimitSpawnVehicle": false,
+        "bShowSoundMuteButton": false,
+        "ResetLocation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 100.0
+        },
+        "ResetRotator": {
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "bUseEmptyQuickBar": false,
+        "QuickBarProfileTag": "None",
+        "bCanUIOpenPauseTime": true,
+        "bCanPlayGuitar": true,
+        "bCreatOtherCharacters": true
+      },
+      "DLC_HeiYu_Week": {
+        "SceneType": "ELevelSceneType::LEVEL_TYPE_CLONE_LEVEL",
+        "IsTestLevel": false,
+        "Title": {
+          "CultureInvariantString": null
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "StrategyText": {
+          "CultureInvariantString": null
+        },
+        "TrackLimit": {
+          "bEnableCrossMapTrack": false,
+          "bDisableSwitchTrack": false,
+          "bEnableCrossBoxTrack": true,
+          "bUseNavPathEffect": true,
+          "bForceNoNavPathEffect": false,
+          "bEnableTrackTeammate": false,
+          "LimitTrackChapterID": "None",
+          "LimitTrackChapterList": [],
+          "bMiniMapIconNeedCrossBox": false,
+          "bShowQuestItemDistance": true
+        },
+        "bShowTeammateTrack": false,
+        "bCanVines": true,
+        "bGuideNPCEnabled": true,
+        "SingleExtensionData": null,
+        "MapEntranceList": [],
+        "MainFormThemeID": "None",
+        "ShieldUIFlags": 0,
+        "ShieldFunctionID": "None",
+        "bLimitCloneEffect": true,
+        "bLimitCanVault": false,
+        "bLimitCanVines": true,
+        "bLimitCanMelee": false,
+        "bLimitCanAbility": false,
+        "bLimitCanEvade": false,
+        "bLimitCanJump": false,
+        "bLimitCanSecondJump": false,
+        "bLimitCanUltSkill": false,
+        "bLimitCanRun": false,
+        "bLimitCanSprint": false,
+        "bLimitCanGliding": false,
+        "bLimitCanDynamicGravity": false,
+        "bLimitCanCantChangePlayer": false,
+        "bLimitCanAnim": false,
+        "bLimitCanDriving": true,
+        "bLimitCanForkAbility": false,
+        "bLimitCanSneak": false,
+        "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": true,
+        "bLimitCanCloseMainUI": false,
+        "bLimitCanForbiddenMainUIT": false,
+        "bLimitCanPassThroughWalls": false,
+        "bLimitCanSwitchSkill": false,
+        "bLimitCanTransformFly": false,
+        "bLimitCanLongPressFly": false,
+        "LimitAddGamePlayTags": [],
+        "bLimitCanCloseChase": true,
+        "bLimitLevelClock": false,
+        "bLimitSpawnVehicle": false,
+        "bShowSoundMuteButton": false,
+        "ResetLocation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "ResetRotator": {
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "bUseEmptyQuickBar": false,
+        "QuickBarProfileTag": "None",
+        "bCanUIOpenPauseTime": true,
+        "bCanPlayGuitar": true,
+        "bCreatOtherCharacters": true
+      },
+      "DLC_Lamp_Story3": {
+        "SceneType": "ELevelSceneType::LEVEL_TYPE_SINGLE_LEVEL",
+        "IsTestLevel": false,
+        "Title": {
+          "TableId": "/Game/Text/ST_ActorName.ST_ActorName",
+          "Key": "NPC_1004_Lamp_Name",
+          "SourceString": "钨丝",
+          "LocalizedString": "钨丝"
+        },
+        "Description": {
+          "TableId": "/Game/Text/ST_ActorName.ST_ActorName",
+          "Key": "NPC_1004_Lamp_Name",
+          "SourceString": "钨丝",
+          "LocalizedString": "钨丝"
+        },
+        "StrategyText": {
+          "CultureInvariantString": null
+        },
+        "TrackLimit": {
+          "bEnableCrossMapTrack": true,
+          "bDisableSwitchTrack": true,
+          "bEnableCrossBoxTrack": true,
+          "bUseNavPathEffect": true,
+          "bForceNoNavPathEffect": true,
+          "bEnableTrackTeammate": true,
+          "LimitTrackChapterID": "SU020_02",
+          "LimitTrackChapterList": [
+            "SU020_02"
+          ],
+          "bMiniMapIconNeedCrossBox": false,
+          "bShowQuestItemDistance": true
+        },
+        "bShowTeammateTrack": false,
+        "bCanVines": false,
+        "bGuideNPCEnabled": true,
+        "SingleExtensionData": {
+          "ExitMapName": "",
+          "Rotator": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "EnterSpecLoadingID": "DLC_Lamp_Story3_Entry",
+          "EnterTransformID": "DLC_Lamp_Story3_S1130002",
+          "ExitSpecLoadingID": "DLC_Lamp_Story3_Exit"
+        },
+        "MapEntranceList": [
+          "BigWorld_to_Lamp_Story3"
+        ],
+        "MainFormThemeID": "None",
+        "ShieldUIFlags": 1,
+        "ShieldFunctionID": "StoryClone",
+        "bLimitCloneEffect": true,
+        "bLimitCanVault": false,
+        "bLimitCanVines": true,
+        "bLimitCanMelee": false,
+        "bLimitCanAbility": false,
+        "bLimitCanEvade": false,
+        "bLimitCanJump": false,
+        "bLimitCanSecondJump": false,
+        "bLimitCanUltSkill": false,
+        "bLimitCanRun": false,
+        "bLimitCanSprint": false,
+        "bLimitCanGliding": false,
+        "bLimitCanDynamicGravity": true,
+        "bLimitCanCantChangePlayer": false,
+        "bLimitCanAnim": false,
+        "bLimitCanDriving": true,
+        "bLimitCanForkAbility": false,
+        "bLimitCanSneak": false,
+        "bLimitCanJinEffect": true,
+        "bLimitSwingTraversal": true,
+        "bLimitCanCloseMainUI": false,
+        "bLimitCanForbiddenMainUIT": false,
+        "bLimitCanPassThroughWalls": false,
+        "bLimitCanSwitchSkill": false,
+        "bLimitCanTransformFly": false,
+        "bLimitCanLongPressFly": true,
+        "LimitAddGamePlayTags": [],
+        "bLimitCanCloseChase": true,
+        "bLimitLevelClock": true,
+        "bLimitSpawnVehicle": false,
+        "bShowSoundMuteButton": false,
+        "ResetLocation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "ResetRotator": {
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "bUseEmptyQuickBar": false,
+        "QuickBarProfileTag": "None",
+        "bCanUIOpenPauseTime": true,
+        "bCanPlayGuitar": true,
+        "bCreatOtherCharacters": true
+      },
+      "Map_BigWorld2_island": {
+        "SceneType": "ELevelSceneType::LEVEL_TYPE_OUTDOOR",
+        "IsTestLevel": false,
+        "Title": {
+          "CultureInvariantString": null
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "StrategyText": {
+          "CultureInvariantString": null
+        },
+        "TrackLimit": {
+          "bEnableCrossMapTrack": true,
+          "bDisableSwitchTrack": false,
+          "bEnableCrossBoxTrack": true,
+          "bUseNavPathEffect": true,
+          "bForceNoNavPathEffect": false,
+          "bEnableTrackTeammate": true,
+          "LimitTrackChapterID": "None",
+          "LimitTrackChapterList": [],
+          "bMiniMapIconNeedCrossBox": false,
+          "bShowQuestItemDistance": true
+        },
+        "bShowTeammateTrack": false,
+        "bCanVines": true,
+        "bGuideNPCEnabled": true,
+        "SingleExtensionData": null,
+        "MapEntranceList": [],
+        "MainFormThemeID": "None",
+        "ShieldUIFlags": 2,
+        "ShieldFunctionID": "OnlineMainForm",
+        "bLimitCloneEffect": false,
+        "bLimitCanVault": false,
+        "bLimitCanVines": false,
+        "bLimitCanMelee": false,
+        "bLimitCanAbility": false,
+        "bLimitCanEvade": false,
+        "bLimitCanJump": false,
+        "bLimitCanSecondJump": false,
+        "bLimitCanUltSkill": false,
+        "bLimitCanRun": false,
+        "bLimitCanSprint": false,
+        "bLimitCanGliding": false,
+        "bLimitCanDynamicGravity": false,
+        "bLimitCanCantChangePlayer": false,
+        "bLimitCanAnim": false,
+        "bLimitCanDriving": true,
+        "bLimitCanForkAbility": false,
+        "bLimitCanSneak": false,
+        "bLimitCanJinEffect": false,
+        "bLimitSwingTraversal": false,
+        "bLimitCanCloseMainUI": false,
+        "bLimitCanForbiddenMainUIT": false,
+        "bLimitCanPassThroughWalls": false,
+        "bLimitCanSwitchSkill": false,
+        "bLimitCanTransformFly": false,
+        "bLimitCanLongPressFly": false,
+        "LimitAddGamePlayTags": [],
+        "bLimitCanCloseChase": true,
+        "bLimitLevelClock": false,
+        "bLimitSpawnVehicle": false,
+        "bShowSoundMuteButton": false,
+        "ResetLocation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
         },
         "ResetRotator": {
           "Pitch": 0.0,

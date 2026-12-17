@@ -3666,6 +3666,310 @@
           "SubPathString": ""
         },
         "CharacterSequence": {
+          "AssetPathName": "/Game/sequence_pack/cutscenes/CardDrawSettlement/sequence_getplayer_074_exe/sequence_getplayer_074_exe.sequence_getplayer_074_exe",
+          "SubPathString": ""
+        },
+        "Settings": {
+          "bAutoPlay": true,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": true,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": true,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        },
+        "GameplaySettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": true,
+          "bHideCursor": true,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": true,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": true,
+          "bBestViewDistanceQuality": true,
+          "CantSkipTime": 2.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": false,
+          "bIsSequenceFadeIn": true,
+          "bIsSequenceFadeOut": true,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": true,
+          "bResetCamera": false,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 50,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "DelayShouUITime": 22.0,
+        "SequenceSpawnOffset": {
+          "X": 200000.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterSubLevel": {
+          "AssetPathName": "/Game/sequence_pack/cutscenes/CardDrawSettlement/sequence_getplayer_074_exe/EXE_getplayer.EXE_getplayer",
+          "SubPathString": ""
+        },
+        "SubLevelOffset": {
+          "X": 200000.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterBGM": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_Music_Single/Play_Music_CG_Gacha_EXE.Play_Music_CG_Gacha_EXE",
+          "SubPathString": ""
+        },
+        "CharacterSound": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_SFX_Char/Play_SFX_Gacha_Char_Exe.Play_SFX_Gacha_Char_Exe",
+          "SubPathString": ""
+        },
+        "CharacterVoice": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_Vo_Char/Play_VO_Gacha_Char_EXE.Play_VO_Gacha_Char_EXE",
+          "SubPathString": ""
+        },
+        "HeadIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1074/Fashion_1074_0/256_Fashion_1074_0.256_Fashion_1074_0",
+          "SubPathString": ""
+        },
+        "ItemName_Override": {
+          "CultureInvariantString": null
+        },
+        "ActivityHeadIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1074/Fashion_1074_0/Banner_Fashion_1074_0.Banner_Fashion_1074_0",
+          "SubPathString": ""
+        },
+        "MaterialTexture": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1074/Fashion_1074_0/Banner_Fashion_1074_0.Banner_Fashion_1074_0",
+          "SubPathString": ""
+        },
+        "OutlineColor": {
+          "R": 0.057805,
+          "G": 0.0865,
+          "B": 0.791298,
+          "A": 1.0,
+          "Hex": "4453E6"
+        },
+        "BloomColor": {
+          "R": 0.057805,
+          "G": 0.0865,
+          "B": 0.791298,
+          "A": 1.0,
+          "Hex": "4453E6"
+        }
+      },
+      "1078": {
+        "ItemIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_0/1024_Fashion_1078_0.1024_Fashion_1078_0",
+          "SubPathString": ""
+        },
+        "CharacterSequence": {
+          "AssetPathName": "/Game/sequence_pack/cutscenes/CardDrawSettlement/Sequence_getplayer_078_Nitsa/Sequence_getplayer_078_Nitsa.Sequence_getplayer_078_Nitsa",
+          "SubPathString": ""
+        },
+        "Settings": {
+          "bAutoPlay": true,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": true,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": true,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        },
+        "GameplaySettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": true,
+          "bHideCursor": true,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": true,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": true,
+          "bBestViewDistanceQuality": true,
+          "CantSkipTime": 2.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": false,
+          "bIsSequenceFadeIn": true,
+          "bIsSequenceFadeOut": true,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": true,
+          "bResetCamera": false,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 50,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "DelayShouUITime": 17.0,
+        "SequenceSpawnOffset": {
+          "X": 30000.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterSubLevel": {
+          "AssetPathName": "/Game/sequence_pack/cutscenes/CardDrawSettlement/Sequence_getplayer_078_Nitsa/mesh/DLC_Nitsa_ck.DLC_Nitsa_ck",
+          "SubPathString": ""
+        },
+        "SubLevelOffset": {
+          "X": 30000.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterBGM": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_Music_Single/Play_Music_CG_Gacha_NX.Play_Music_CG_Gacha_NX",
+          "SubPathString": ""
+        },
+        "CharacterSound": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_SFX_Char/Play_SFX_Gacha_Char_NiXia.Play_SFX_Gacha_Char_NiXia",
+          "SubPathString": ""
+        },
+        "CharacterVoice": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_Vo_Char/Play_VO_Gacha_Char_NX.Play_VO_Gacha_Char_NX",
+          "SubPathString": ""
+        },
+        "HeadIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_0/256_Fashion_1078_0.256_Fashion_1078_0",
+          "SubPathString": ""
+        },
+        "ItemName_Override": {
+          "CultureInvariantString": null
+        },
+        "ActivityHeadIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_0/Banner_Fashion_1078_0.Banner_Fashion_1078_0",
+          "SubPathString": ""
+        },
+        "MaterialTexture": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_0/Banner_Fashion_1078_0.Banner_Fashion_1078_0",
+          "SubPathString": ""
+        },
+        "OutlineColor": {
+          "R": 0.0185,
+          "G": 0.057805,
+          "B": 0.396755,
+          "A": 1.0,
+          "Hex": "2544A9"
+        },
+        "BloomColor": {
+          "R": 0.0185,
+          "G": 0.057805,
+          "B": 0.396755,
+          "A": 1.0,
+          "Hex": "2544A9"
+        }
+      },
+      "1044": {
+        "ItemIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_0/1024_Fashion_1044_0.1024_Fashion_1044_0",
+          "SubPathString": ""
+        },
+        "CharacterSequence": {
           "AssetPathName": "/Game/sequence_pack/cutscenes/CardDrawSettlement/sequence_getplayer_057_akane/sequence_getplayer_057_akane.sequence_getplayer_057_akane",
           "SubPathString": ""
         },
@@ -3755,7 +4059,7 @@
           "bCanInterruptWhenTransfer": false,
           "bIgnorDialogue": true
         },
-        "DelayShouUITime": 12.0,
+        "DelayShouUITime": 17.0,
         "SequenceSpawnOffset": {
           "X": 30000.0,
           "Y": 0.0,
@@ -3783,18 +4087,18 @@
           "SubPathString": ""
         },
         "HeadIcon": {
-          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1074/Fashion_1074_0/256_Fashion_1074_0.256_Fashion_1074_0",
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_0/256_Fashion_1044_0.256_Fashion_1044_0",
           "SubPathString": ""
         },
         "ItemName_Override": {
           "CultureInvariantString": null
         },
         "ActivityHeadIcon": {
-          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1074/Fashion_1074_0/Banner_Fashion_1074_0.Banner_Fashion_1074_0",
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_0/Banner_Fashion_1044_0.Banner_Fashion_1044_0",
           "SubPathString": ""
         },
         "MaterialTexture": {
-          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1074/Fashion_1074_0/Banner_Fashion_1074_0.Banner_Fashion_1074_0",
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_0/Banner_Fashion_1044_0.Banner_Fashion_1044_0",
           "SubPathString": ""
         },
         "OutlineColor": {
@@ -4094,7 +4398,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Glide_3_kachi",
           "SourceString": "副手的副手-滑翔翼",
-          "LocalizedString": "Underboss-of-the-Underboss Glider"
+          "LocalizedString": "副手的副手-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -4249,7 +4553,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V008_Decal_07_name",
           "SourceString": "萌虎来袭-涂装",
-          "LocalizedString": "Tiger Incoming! - Livery"
+          "LocalizedString": "萌虎来袭-涂装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -4556,7 +4860,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V016_Decal_002_name",
           "SourceString": "金风迎客来-涂装",
-          "LocalizedString": "Golden Breeze - Livery"
+          "LocalizedString": "金风迎客来-涂装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -4711,7 +5015,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V024_Decal_003_name",
           "SourceString": "秋色残影-涂装",
-          "LocalizedString": "Autumn Haze - Livery"
+          "LocalizedString": "秋色残影-涂装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -4866,7 +5170,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Glide_4_kachi",
           "SourceString": "伞-滑翔翼",
-          "LocalizedString": "Umbrella Glider"
+          "LocalizedString": "伞-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -5173,7 +5477,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V021_Decal_002_name",
           "SourceString": "番茄酱巡航-涂装",
-          "LocalizedString": "Ketchup Cruise - Livery"
+          "LocalizedString": "番茄酱巡航-涂装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -5328,7 +5632,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Glide_2_3_kachi",
           "SourceString": "好柿成双-滑翔翼",
-          "LocalizedString": "Tomato Duo Glider"
+          "LocalizedString": "好柿成双-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -12171,7 +12475,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V010_Decal_002_name",
           "SourceString": "猎犬奔袭-涂装",
-          "LocalizedString": "Hound Blitz - Livery"
+          "LocalizedString": "猎犬奔袭-涂装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -12326,7 +12630,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Kachi_Glide_4_Name",
           "SourceString": "天际猎手-滑翔翼",
-          "LocalizedString": "Skyrider - Glider"
+          "LocalizedString": "天际猎手-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -12633,7 +12937,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V024_Decal_005_name",
           "SourceString": "赤炎龙影-涂装",
-          "LocalizedString": "Hidden Dragon - Livery"
+          "LocalizedString": "赤炎龙影-涂装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -12788,7 +13092,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Glide_5_Kachi",
           "SourceString": "蔽日之影-滑翔翼",
-          "LocalizedString": "Overcast Canopy - Glider"
+          "LocalizedString": "蔽日之影-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -13095,7 +13399,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V006_Decal_003_name",
           "SourceString": "我们仨-涂装",
-          "LocalizedString": "Three's Company - Livery"
+          "LocalizedString": "我们仨-涂装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -13250,7 +13554,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Glide_6_Kachi",
           "SourceString": "小羊直升机-滑翔翼",
-          "LocalizedString": "Sheepcopter - Glider"
+          "LocalizedString": "小羊直升机-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -13557,7 +13861,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V043_skin_02_desc",
           "SourceString": "白沙幻境-涂装",
-          "LocalizedString": "Sandy Mirage - Livery"
+          "LocalizedString": "白沙幻境-涂装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -13712,7 +14016,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Glide_7_Kachi",
           "SourceString": "赤练-滑翔翼",
-          "LocalizedString": "Scarlet Sash - Glider"
+          "LocalizedString": "赤练-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -14171,7 +14475,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V013_skin_02_package_name",
           "SourceString": "高速运转的灵可-套装",
-          "LocalizedString": "Turbo Linko Set"
+          "LocalizedString": "高速运转的灵可-套装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -14326,7 +14630,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V013_skin_04_name",
           "SourceString": "音速流星-涂装",
-          "LocalizedString": "Starbeat Rush - Livery"
+          "LocalizedString": "音速流星-涂装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -14481,7 +14785,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Glide_8_Kachi",
           "SourceString": "超级恶灵！-滑翔翼",
-          "LocalizedString": "Super Specter - Glider"
+          "LocalizedString": "超级恶灵！-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -14636,7 +14940,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Glide_10_Kachi",
           "SourceString": "迷茫日-滑翔翼",
-          "LocalizedString": "Day Adrift - Glider"
+          "LocalizedString": "迷茫日-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -15095,7 +15399,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Glide_9_Kachi",
           "SourceString": "预兆鸟-滑翔翼",
-          "LocalizedString": "The Harbinger - Glider"
+          "LocalizedString": "预兆鸟-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -15402,7 +15706,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V060a_Decal_02_name",
           "SourceString": "+友情急救中心+-涂装",
-          "LocalizedString": "+Friend & Rescue+ - Livery"
+          "LocalizedString": "+友情急救中心+-涂装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -15557,7 +15861,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Fashion_Glide_1090_kachi",
           "SourceString": "出游浮标-滑翔翼",
-          "LocalizedString": "Joy Buoy - Glider"
+          "LocalizedString": "出游浮标-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -15864,7 +16168,7 @@
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V060b_Decal_02_name",
           "SourceString": "executer-涂装",
-          "LocalizedString": "executer - Livery"
+          "LocalizedString": "executer-涂装"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -16019,7 +16323,7 @@
           "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
           "Key": "Fashion_Glide_1074_kachi",
           "SourceString": "Y之手-滑翔翼",
-          "LocalizedString": "Hand of Y - Glider"
+          "LocalizedString": "Y之手-滑翔翼"
         },
         "ActivityHeadIcon": {
           "AssetPathName": "",
@@ -16042,6 +16346,1234 @@
           "B": 0.0,
           "A": 0.0,
           "Hex": "000000"
+        }
+      },
+      "Fashion_character_1078_02": {
+        "ItemIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_2/1024_Fashion_1078_2.1024_Fashion_1078_2",
+          "SubPathString": ""
+        },
+        "CharacterSequence": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "Settings": {
+          "bAutoPlay": false,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": false,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": false,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        },
+        "GameplaySettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": true,
+          "bHideCursor": true,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": true,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": true,
+          "bBestViewDistanceQuality": false,
+          "CantSkipTime": 2.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": false,
+          "bIsSequenceFadeIn": false,
+          "bIsSequenceFadeOut": false,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": false,
+          "bResetCamera": true,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 60,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "DelayShouUITime": 1.0,
+        "SequenceSpawnOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterSubLevel": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "SubLevelOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterBGM": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterSound": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterVoice": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "HeadIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_1078_2/256_Fashion_1078_2.256_Fashion_1078_2",
+          "SubPathString": ""
+        },
+        "ItemName_Override": {
+          "CultureInvariantString": null
+        },
+        "ActivityHeadIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "MaterialTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "OutlineColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "BloomColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Fashion_vehicle_1078_V027": {
+        "ItemIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_Vehicle_1078/1024_Fashion_Vehicle_1078.1024_Fashion_Vehicle_1078",
+          "SubPathString": ""
+        },
+        "CharacterSequence": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "Settings": {
+          "bAutoPlay": false,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": false,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": false,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        },
+        "GameplaySettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": true,
+          "bHideCursor": true,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": true,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": true,
+          "bBestViewDistanceQuality": false,
+          "CantSkipTime": 2.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": false,
+          "bIsSequenceFadeIn": false,
+          "bIsSequenceFadeOut": false,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": false,
+          "bResetCamera": true,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 60,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "DelayShouUITime": 1.0,
+        "SequenceSpawnOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterSubLevel": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "SubLevelOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterBGM": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterSound": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterVoice": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "HeadIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_Vehicle_1078/256_Fashion_Vehicle_1078.256_Fashion_Vehicle_1078",
+          "SubPathString": ""
+        },
+        "ItemName_Override": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V027_Decal_02_name",
+          "SourceString": "魅影幽火-涂装",
+          "LocalizedString": "魅影幽火-涂装"
+        },
+        "ActivityHeadIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "MaterialTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "OutlineColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "BloomColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Fashion_glide_1078": {
+        "ItemIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_Glide_1078/1024_Fashion_Glide_1078.1024_Fashion_Glide_1078",
+          "SubPathString": ""
+        },
+        "CharacterSequence": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "Settings": {
+          "bAutoPlay": false,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": false,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": false,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        },
+        "GameplaySettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": true,
+          "bHideCursor": true,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": true,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": true,
+          "bBestViewDistanceQuality": false,
+          "CantSkipTime": 2.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": false,
+          "bIsSequenceFadeIn": false,
+          "bIsSequenceFadeOut": false,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": false,
+          "bResetCamera": true,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 60,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "DelayShouUITime": 1.0,
+        "SequenceSpawnOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterSubLevel": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "SubLevelOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterBGM": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterSound": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterVoice": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "HeadIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1078/Fashion_Glide_1078/256_Fashion_Glide_1078.256_Fashion_Glide_1078",
+          "SubPathString": ""
+        },
+        "ItemName_Override": {
+          "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
+          "Key": "Fashion_Glide_1078_kachi",
+          "SourceString": "发散思维-滑翔翼",
+          "LocalizedString": "发散思维-滑翔翼"
+        },
+        "ActivityHeadIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "MaterialTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "OutlineColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "BloomColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Fashion_character_1044_01": {
+        "ItemIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_1/1024_Fashion_1044_1.1024_Fashion_1044_1",
+          "SubPathString": ""
+        },
+        "CharacterSequence": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "Settings": {
+          "bAutoPlay": false,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": false,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": false,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        },
+        "GameplaySettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": true,
+          "bHideCursor": true,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": true,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": true,
+          "bBestViewDistanceQuality": false,
+          "CantSkipTime": 2.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": false,
+          "bIsSequenceFadeIn": false,
+          "bIsSequenceFadeOut": false,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": false,
+          "bResetCamera": true,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 60,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "DelayShouUITime": 1.0,
+        "SequenceSpawnOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterSubLevel": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "SubLevelOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterBGM": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterSound": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterVoice": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "HeadIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_1044_1/256_Fashion_1044_1.256_Fashion_1044_1",
+          "SubPathString": ""
+        },
+        "ItemName_Override": {
+          "CultureInvariantString": null
+        },
+        "ActivityHeadIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "MaterialTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "OutlineColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "BloomColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Fashion_vehicle_1044_V031a": {
+        "ItemIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_Vehicle_1044/1024_Fashion_Vehicle_1044.1024_Fashion_Vehicle_1044",
+          "SubPathString": ""
+        },
+        "CharacterSequence": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "Settings": {
+          "bAutoPlay": false,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": false,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": false,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        },
+        "GameplaySettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": true,
+          "bHideCursor": true,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": true,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": true,
+          "bBestViewDistanceQuality": false,
+          "CantSkipTime": 2.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": false,
+          "bIsSequenceFadeIn": false,
+          "bIsSequenceFadeOut": false,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": false,
+          "bResetCamera": true,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 60,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "DelayShouUITime": 1.0,
+        "SequenceSpawnOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterSubLevel": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "SubLevelOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterBGM": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterSound": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterVoice": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "HeadIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_Vehicle_1044/256_Fashion_Vehicle_1044.256_Fashion_Vehicle_1044",
+          "SubPathString": ""
+        },
+        "ItemName_Override": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V060b_Decal_02_name",
+          "SourceString": "executer-涂装",
+          "LocalizedString": "executer-涂装"
+        },
+        "ActivityHeadIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "MaterialTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "OutlineColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "BloomColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "Fashion_glide_1044": {
+        "ItemIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_Glide_1044/1024_Fashion_Glide_1044.1024_Fashion_Glide_1044",
+          "SubPathString": ""
+        },
+        "CharacterSequence": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "Settings": {
+          "bAutoPlay": false,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": false,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": false,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        },
+        "GameplaySettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": true,
+          "bHideCursor": true,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": true,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": true,
+          "bBestViewDistanceQuality": false,
+          "CantSkipTime": 2.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": false,
+          "bIsSequenceFadeIn": false,
+          "bIsSequenceFadeOut": false,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": false,
+          "bResetCamera": true,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 60,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "DelayShouUITime": 1.0,
+        "SequenceSpawnOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterSubLevel": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "SubLevelOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterBGM": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterSound": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterVoice": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "HeadIcon": {
+          "AssetPathName": "/Game/UI/UI_Icon/Appearance/1044/Fashion_Glide_1044/256_Fashion_Glide_1044.256_Fashion_Glide_1044",
+          "SubPathString": ""
+        },
+        "ItemName_Override": {
+          "TableId": "/Game/Text/ST_Appearance.ST_Appearance",
+          "Key": "Fashion_Glide_1044_kachi",
+          "SourceString": "糖霜云迹-滑翔翼",
+          "LocalizedString": "糖霜云迹-滑翔翼"
+        },
+        "ActivityHeadIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "MaterialTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "OutlineColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        },
+        "BloomColor": {
+          "R": 0.0,
+          "G": 0.0,
+          "B": 0.0,
+          "A": 0.0,
+          "Hex": "000000"
+        }
+      },
+      "1046": {
+        "ItemIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterSequence": {
+          "AssetPathName": "/Game/sequence_pack/cutscenes/CardDrawSettlement/Sequence_getplayer_male_female/Sequence_getplayer_male_man.Sequence_getplayer_male_man",
+          "SubPathString": ""
+        },
+        "Settings": {
+          "bAutoPlay": true,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": true,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": true,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        },
+        "GameplaySettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": true,
+          "bHideCursor": true,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": true,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": true,
+          "bBestViewDistanceQuality": true,
+          "CantSkipTime": 2.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": false,
+          "bIsSequenceFadeIn": true,
+          "bIsSequenceFadeOut": true,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": true,
+          "bResetCamera": false,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 50,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "DelayShouUITime": 17.0,
+        "SequenceSpawnOffset": {
+          "X": 30000.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterSubLevel": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "SubLevelOffset": {
+          "X": 30000.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterBGM": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_Music_Single/Play_Music_CG_Gacha_Ling.Play_Music_CG_Gacha_Ling",
+          "SubPathString": ""
+        },
+        "CharacterSound": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_SFX_Char/Play_SFX_Gacha_Char_Male.Play_SFX_Gacha_Char_Male",
+          "SubPathString": ""
+        },
+        "CharacterVoice": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_Vo_Char/Play_VO_Gacha_Char_M_Zero.Play_VO_Gacha_Char_M_Zero",
+          "SubPathString": ""
+        },
+        "HeadIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ItemName_Override": {
+          "CultureInvariantString": null
+        },
+        "ActivityHeadIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "MaterialTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "OutlineColor": {
+          "R": 0.057805,
+          "G": 0.0865,
+          "B": 0.791298,
+          "A": 1.0,
+          "Hex": "4453E6"
+        },
+        "BloomColor": {
+          "R": 0.057805,
+          "G": 0.0865,
+          "B": 0.791298,
+          "A": 1.0,
+          "Hex": "4453E6"
+        }
+      },
+      "1051": {
+        "ItemIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "CharacterSequence": {
+          "AssetPathName": "/Game/sequence_pack/cutscenes/CardDrawSettlement/Sequence_getplayer_male_female/Sequence_getplayer_male_female.Sequence_getplayer_male_female",
+          "SubPathString": ""
+        },
+        "Settings": {
+          "bAutoPlay": true,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": true,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": true,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        },
+        "GameplaySettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": true,
+          "bHideCursor": true,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": true,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": true,
+          "bBestViewDistanceQuality": true,
+          "CantSkipTime": 2.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": false,
+          "bIsSequenceFadeIn": true,
+          "bIsSequenceFadeOut": true,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": true,
+          "bResetCamera": false,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 50,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "DelayShouUITime": 17.0,
+        "SequenceSpawnOffset": {
+          "X": 30000.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterSubLevel": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "SubLevelOffset": {
+          "X": 30000.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "CharacterBGM": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_Music_Single/Play_Music_CG_Gacha_Ling.Play_Music_CG_Gacha_Ling",
+          "SubPathString": ""
+        },
+        "CharacterSound": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_SFX_Char/Play_SFX_Gacha_Char_Female.Play_SFX_Gacha_Char_Female",
+          "SubPathString": ""
+        },
+        "CharacterVoice": {
+          "AssetPathName": "/Game/WwiseAudio/Events/CG/Gacha/Gacha_Vo_Char/Play_VO_Gacha_Char_F_Zero.Play_VO_Gacha_Char_F_Zero",
+          "SubPathString": ""
+        },
+        "HeadIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "ItemName_Override": {
+          "CultureInvariantString": null
+        },
+        "ActivityHeadIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "MaterialTexture": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "OutlineColor": {
+          "R": 0.057805,
+          "G": 0.0865,
+          "B": 0.791298,
+          "A": 1.0,
+          "Hex": "4453E6"
+        },
+        "BloomColor": {
+          "R": 0.057805,
+          "G": 0.0865,
+          "B": 0.791298,
+          "A": 1.0,
+          "Hex": "4453E6"
         }
       }
     }

@@ -3443,6 +3443,270 @@
           "AssetPathName": "",
           "SubPathString": ""
         }
+      },
+      "Nitsa_Breakthrough_0": {
+        "MaxCharacterLevel": 20,
+        "NeedMaxWorldLevel": 0,
+        "NeedItems": "",
+        "NeedGolds": "",
+        "ModifyPackID": "Nitsa_stage_0",
+        "RewardItems": [],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Nitsa_Breakthrough_1": {
+        "MaxCharacterLevel": 30,
+        "NeedMaxWorldLevel": 1,
+        "NeedItems": "OrdinaryMonMaterial_04_lv1:5",
+        "NeedGolds": "gold:25000",
+        "ModifyPackID": "Nitsa_stage_1",
+        "RewardItems": [
+          {
+            "UniqueID": {
+              "solt": 0,
+              "serial": 0
+            },
+            "ItemID": "DiceNormal",
+            "Amount": 1,
+            "bHiddenAmount": false,
+            "bIsReplaceItem": false,
+            "ExtraItemNetInfo": {
+              "RandomBaseModifyData": [],
+              "RandomModifyData": []
+            },
+            "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+          }
+        ],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Nitsa_Breakthrough_2": {
+        "MaxCharacterLevel": 40,
+        "NeedMaxWorldLevel": 2,
+        "NeedItems": "OrdinaryMonMaterial_04_lv1:12,Worldboss_material_05:2",
+        "NeedGolds": "gold:50000",
+        "ModifyPackID": "Nitsa_stage_2",
+        "RewardItems": [],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Nitsa_Breakthrough_3": {
+        "MaxCharacterLevel": 50,
+        "NeedMaxWorldLevel": 3,
+        "NeedItems": "OrdinaryMonMaterial_04_lv2:6,Worldboss_material_05:8",
+        "NeedGolds": "gold:75000",
+        "ModifyPackID": "Nitsa_stage_3",
+        "RewardItems": [
+          {
+            "UniqueID": {
+              "solt": 0,
+              "serial": 0
+            },
+            "ItemID": "DiceNormal",
+            "Amount": 1,
+            "bHiddenAmount": false,
+            "bIsReplaceItem": false,
+            "ExtraItemNetInfo": {
+              "RandomBaseModifyData": [],
+              "RandomModifyData": []
+            },
+            "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+          }
+        ],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Nitsa_Breakthrough_4": {
+        "MaxCharacterLevel": 60,
+        "NeedMaxWorldLevel": 4,
+        "NeedItems": "OrdinaryMonMaterial_04_lv2:12,Worldboss_material_05:16",
+        "NeedGolds": "gold:100000",
+        "ModifyPackID": "Nitsa_stage_4",
+        "RewardItems": [],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Nitsa_Breakthrough_5": {
+        "MaxCharacterLevel": 70,
+        "NeedMaxWorldLevel": 5,
+        "NeedItems": "OrdinaryMonMaterial_04_lv3:6,Worldboss_material_05:24",
+        "NeedGolds": "gold:125000",
+        "ModifyPackID": "Nitsa_stage_5",
+        "RewardItems": [
+          {
+            "UniqueID": {
+              "solt": 0,
+              "serial": 0
+            },
+            "ItemID": "DiceNormal",
+            "Amount": 1,
+            "bHiddenAmount": false,
+            "bIsReplaceItem": false,
+            "ExtraItemNetInfo": {
+              "RandomBaseModifyData": [],
+              "RandomModifyData": []
+            },
+            "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+          }
+        ],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Nitsa_Breakthrough_6": {
+        "MaxCharacterLevel": 80,
+        "NeedMaxWorldLevel": 6,
+        "NeedItems": "OrdinaryMonMaterial_04_lv3:9,Worldboss_material_05:36",
+        "NeedGolds": "gold:150000",
+        "ModifyPackID": "Nitsa_stage_6",
+        "RewardItems": [],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Eri_Breakthrough_0": {
+        "MaxCharacterLevel": 20,
+        "NeedMaxWorldLevel": 0,
+        "NeedItems": "",
+        "NeedGolds": "",
+        "ModifyPackID": "Eri_stage_0",
+        "RewardItems": [],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Eri_Breakthrough_1": {
+        "MaxCharacterLevel": 30,
+        "NeedMaxWorldLevel": 1,
+        "NeedItems": "OrdinaryMonMaterial_03_lv1:5",
+        "NeedGolds": "gold:25000",
+        "ModifyPackID": "Eri_stage_1",
+        "RewardItems": [
+          {
+            "UniqueID": {
+              "solt": 0,
+              "serial": 0
+            },
+            "ItemID": "DiceNormal",
+            "Amount": 1,
+            "bHiddenAmount": false,
+            "bIsReplaceItem": false,
+            "ExtraItemNetInfo": {
+              "RandomBaseModifyData": [],
+              "RandomModifyData": []
+            },
+            "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+          }
+        ],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Eri_Breakthrough_2": {
+        "MaxCharacterLevel": 40,
+        "NeedMaxWorldLevel": 2,
+        "NeedItems": "OrdinaryMonMaterial_03_lv1:12,Worldboss_material_06:2",
+        "NeedGolds": "gold:50000",
+        "ModifyPackID": "Eri_stage_2",
+        "RewardItems": [],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Eri_Breakthrough_3": {
+        "MaxCharacterLevel": 50,
+        "NeedMaxWorldLevel": 3,
+        "NeedItems": "OrdinaryMonMaterial_03_lv2:6,Worldboss_material_06:8",
+        "NeedGolds": "gold:75000",
+        "ModifyPackID": "Eri_stage_3",
+        "RewardItems": [
+          {
+            "UniqueID": {
+              "solt": 0,
+              "serial": 0
+            },
+            "ItemID": "DiceNormal",
+            "Amount": 1,
+            "bHiddenAmount": false,
+            "bIsReplaceItem": false,
+            "ExtraItemNetInfo": {
+              "RandomBaseModifyData": [],
+              "RandomModifyData": []
+            },
+            "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+          }
+        ],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Eri_Breakthrough_4": {
+        "MaxCharacterLevel": 60,
+        "NeedMaxWorldLevel": 4,
+        "NeedItems": "OrdinaryMonMaterial_03_lv2:12,Worldboss_material_06:16",
+        "NeedGolds": "gold:100000",
+        "ModifyPackID": "Eri_stage_4",
+        "RewardItems": [],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Eri_Breakthrough_5": {
+        "MaxCharacterLevel": 70,
+        "NeedMaxWorldLevel": 5,
+        "NeedItems": "OrdinaryMonMaterial_03_lv3:6,Worldboss_material_06:24",
+        "NeedGolds": "gold:125000",
+        "ModifyPackID": "Eri_stage_5",
+        "RewardItems": [
+          {
+            "UniqueID": {
+              "solt": 0,
+              "serial": 0
+            },
+            "ItemID": "DiceNormal",
+            "Amount": 1,
+            "bHiddenAmount": false,
+            "bIsReplaceItem": false,
+            "ExtraItemNetInfo": {
+              "RandomBaseModifyData": [],
+              "RandomModifyData": []
+            },
+            "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+          }
+        ],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
+      },
+      "Eri_Breakthrough_6": {
+        "MaxCharacterLevel": 80,
+        "NeedMaxWorldLevel": 6,
+        "NeedItems": "OrdinaryMonMaterial_03_lv3:9,Worldboss_material_06:36",
+        "NeedGolds": "gold:150000",
+        "ModifyPackID": "Eri_stage_6",
+        "RewardItems": [],
+        "AudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        }
       }
     }
   }

@@ -8292,6 +8292,496 @@
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
+      "drop_weeklyclone_a05_lv1_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_HunterLvExp",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 300,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv1_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a05_01",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv1_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv1_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv1_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 10800,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv1_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_unlock",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv1_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_UpMaterial",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv2_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_HunterLvExp",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 300,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv2_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a05_01",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 2,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv2_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 4,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv2_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 4,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv2_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 16000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv2_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_unlock",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv2_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_UpMaterial",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv3_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_HunterLvExp",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 300,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv3_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a05_01",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv3_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 6,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv3_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 6,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv3_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 21200,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv3_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_unlock",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv3_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_UpMaterial",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv4_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_HunterLvExp",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 300,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv4_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a05_01",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv4_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 7,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv4_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 7,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv4_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 25400,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv4_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_unlock",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv4_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_UpMaterial",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv5_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_HunterLvExp",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 300,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv5_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a05_01",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv5_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv5_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv5_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 28800,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv5_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_unlock",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv5_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_UpMaterial",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv6_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_HunterLvExp",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 300,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv6_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a05_01",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv6_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 9,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv6_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 9,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv6_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 32000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv6_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_unlock",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv6_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_UpMaterial",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv7_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_HunterLvExp",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 300,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv7_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a05_01",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv7_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 10,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv7_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 10,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv7_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 34000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv7_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_unlock",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklyclone_a05_lv7_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Visions_furniture_05_UpMaterial",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
       "drop_weeklyclone01_mapshow_0": {
         "MinLevel": 0,
         "MaxLevel": 100,
@@ -28792,6 +29282,346 @@
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
+      "drop_Monopoly_normal_Nitsa_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_1078",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.002,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_normal_Nitsa_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_dustbin",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.1996,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_normal_Nitsa_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_nonos",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.1996,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_normal_Nitsa_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_vine",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.1996,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_normal_Nitsa_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_Prokaryon",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.1996,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_normal_Nitsa_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_appliance",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.1996,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Nitsa_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_1078",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.03,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Nitsa_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_dustbin",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.194,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Nitsa_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_nonos",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.194,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Nitsa_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_vine",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.194,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Nitsa_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_Prokaryon",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.194,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Nitsa_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_appliance",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.194,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Nitsa_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Dice_ticket_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 2,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_gold_Nitsa_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_1078",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_fashion_character_Nitsa_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fashion_character_1078",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_fashion_vehicle_Nitsa_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fashion_vehicle_1078",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_fashion_glide_Nitsa_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fashion_glide_1078",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_normal_Eri_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_1044",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.002,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_normal_Eri_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_dustbin",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.1996,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_normal_Eri_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_nonos",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.1996,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_normal_Eri_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_vine",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.1996,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_normal_Eri_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_Prokaryon",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.1996,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_normal_Eri_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_appliance",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.1996,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Eri_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_1044",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.03,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Eri_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_dustbin",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.194,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Eri_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_nonos",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.194,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Eri_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_vine",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.194,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Eri_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_Prokaryon",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.194,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Eri_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_appliance",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.194,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_rare_Eri_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Dice_ticket_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 2,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_gold_Eri_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_1044",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_fashion_character_Eri_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fashion_character_1044",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_fashion_vehicle_Eri_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fashion_vehicle_1044",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Monopoly_fashion_glide_Eri_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fashion_glide_1044",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
       "drop_ForkPull_Nanali_0": {
         "MinLevel": 0,
         "MaxLevel": 100,
@@ -29143,6 +29973,66 @@
         "DropConditions": []
       },
       "drop_ForkPull_Exe_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_ForkPull_blue",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.9,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_ForkPull_Nitsa_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_ForkPull_gold_Nitsa",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.03,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_ForkPull_Nitsa_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_ForkPull_purple",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.07,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_ForkPull_Nitsa_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_ForkPull_blue",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.9,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_ForkPull_Eri_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_ForkPull_gold_Eri",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.03,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_ForkPull_Eri_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_ForkPull_purple",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.07,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_ForkPull_Eri_2": {
         "MinLevel": 0,
         "MaxLevel": 100,
         "SequenceId": "droplist_ForkPull_blue",
@@ -29732,6 +30622,56 @@
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
+      "drop_weeklycloneboss_selectbox_04_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a01_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklycloneboss_selectbox_04_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a02_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklycloneboss_selectbox_04_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a03_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklycloneboss_selectbox_04_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a04_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_weeklycloneboss_selectbox_04_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_weeklycloneboss_a05_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
       "drop_testrolebox_0": {
         "MinLevel": 0,
         "MaxLevel": 100,
@@ -30213,6 +31153,286 @@
         "DropConditions": []
       },
       "drop_AbyssStar_limit_12_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 100000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_1_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 75,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_1_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Abyss_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 60,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_2_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 75,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_2_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Abyss_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 60,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_3_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 75,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_3_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Abyss_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 60,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_4_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 75,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_4_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Abyss_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 60,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_5_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 75,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_5_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Abyss_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 80,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_6_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 75,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_6_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Abyss_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 80,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_7_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 75,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_7_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Abyss_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 100,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_8_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 75,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_8_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Abyss_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 100,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_9_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_9_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Abyss_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 120,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_10_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_10_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Abyss_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 120,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_11_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_11_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 100000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_12_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_12_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_13_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_13_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_14_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_AbyssStar_limit2_14_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
         "SequenceId": "droplist_Fons",
@@ -33043,6 +34263,66 @@
         "DropConditions": []
       },
       "drop_combat_unlock_08_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 500000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_combat_unlock_09_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Combat_Avatar_09",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_combat_unlock_09_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Combat_Frame_09",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_combat_unlock_09_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Combat_BussinessCard_09",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_combat_unlock_09_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_combat_unlock_09_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_SpecialGift_letter",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_combat_unlock_09_5": {
         "MinLevel": 0,
         "MaxLevel": 100,
         "SequenceId": "droplist_Fons",
@@ -40622,6 +41902,26 @@
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
+      "drop_Affection_50_1078_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Affection_50_1078",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Affection_50_1044_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Affection_50_1044",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
       "drop_mug_show_0": {
         "MinLevel": 0,
         "MaxLevel": 100,
@@ -46792,6 +48092,506 @@
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
+      "drop_Likeability_1078_lv1_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv1_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv1_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv1_1",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv2_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv2_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv2_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv2_1",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv2_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv2_2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv3_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv3_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv3_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv3_1",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv4_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv4_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv4_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv4_1",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv4_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv4_2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv5_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv5_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv5_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv5_1",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv6_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv6_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv6_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv6_1",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv6_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv6_2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv7_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv7_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv7_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv7_1",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv8_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv8_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv8_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv8_1",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv8_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv8_2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv9_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv9_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv9_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv9_1",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv10_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv10_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv10_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv10_1",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1078_lv10_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1078_lv10_2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv1_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv1_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv1_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv1_1",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv2_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv2_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv2_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv2_1",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv2_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv2_2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv3_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv3_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv3_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv3_1",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv4_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv4_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv4_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv4_1",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv4_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv4_2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv5_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv5_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv5_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv5_1",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv6_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv6_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv6_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv6_1",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv6_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv6_2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv7_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv7_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv7_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv7_1",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv8_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv8_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv8_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv8_1",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv8_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv8_2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv9_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv9_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv9_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv9_1",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv10_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv10_0",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv10_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv10_1",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_Likeability_1044_lv10_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Likeability_1044_lv10_2",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
       "drop_Prison_comic_0": {
         "MinLevel": 0,
         "MaxLevel": 100,
@@ -47363,6 +49163,36 @@
         "DropConditions": []
       },
       "drop_birthday_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Stamina",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_birthday_2027_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Birthday_cake_2027",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_birthday_2027_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CityStamina_addpotion",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_birthday_2027_2": {
         "MinLevel": 0,
         "MaxLevel": 100,
         "SequenceId": "droplist_Stamina",
@@ -48202,6 +50032,46 @@
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
+      "drop_BusinessCard_Characterawaken_Nitsa_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_BusinessCard_Characterawaken_Nitsa",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_BusinessCard_Characterawaken_Nitsa_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Figure_Nitsa_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_BusinessCard_Characterawaken_Eri_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_BusinessCard_Characterawaken_Eri",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_BusinessCard_Characterawaken_Eri_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Figure_Eri_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
       "drop_Actbond_exp_10_0": {
         "MinLevel": 0,
         "MaxLevel": 100,
@@ -48259,6 +50129,596 @@
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
         "ModifyNum": 200,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv1_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv1_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv1_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv2_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 10,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv2_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv2_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv3_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv3_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv3_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv4_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 10,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv4_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv4_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv5_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv5_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv5_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv6_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 10,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv6_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv6_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv7_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv7_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv7_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv8_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 10,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv8_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv8_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv9_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv9_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv9_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv10_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv10_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv10_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv11_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv11_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv11_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv12_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv12_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv12_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv13_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv13_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv13_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv14_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv14_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv14_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv15_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv15_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv15_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv16_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv16_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv16_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv17_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv17_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv17_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv18_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv18_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_lv18_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_once_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_once_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_once_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 24,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_once_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_S2_once_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 8,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -48848,21 +51308,11 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 400,
+        "ModifyNum": 200,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
       "drop_opact_show_1": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
-        "SequenceId": "droplist_SpecialGift_ticket",
-        "HiddenCounts": false,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 3,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_opact_show_2": {
         "MinLevel": 0,
         "MaxLevel": 100,
         "SequenceId": "droplist_Fons",
@@ -48872,33 +51322,63 @@
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
+      "drop_opact_show_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 64,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
       "drop_opact_show_3": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 87,
+        "ModifyNum": 20,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
       "drop_opact_show_4": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 87,
+        "ModifyNum": 20,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
       "drop_opact_show_5": {
         "MinLevel": 0,
         "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 40,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_show_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 40,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_opact_show_7": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 97500,
+        "ModifyNum": 305000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -49866,6 +52346,126 @@
         "MinLevel": 0,
         "MaxLevel": 100,
         "SequenceId": "droplist_fork_exe",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.25,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_nitsa_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_forkchoose_Butterfly",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.15,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_nitsa_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_forkchoose_mofeikesi",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.15,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_nitsa_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_forkchoose_BlackBook",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.15,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_nitsa_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_wushoutieyu",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.15,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_nitsa_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_forkchoose_jingmotingyuan",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.15,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_nitsa_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_nitsa",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.25,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_eri_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_forkchoose_Butterfly",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.15,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_eri_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_forkchoose_mofeikesi",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.15,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_eri_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_forkchoose_BlackBook",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.15,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_eri_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_wushoutieyu",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.15,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_eri_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_forkchoose_jingmotingyuan",
+        "HiddenCounts": false,
+        "SequenceWeight": 0.15,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_forkchoose_eri_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_fork_ellie",
         "HiddenCounts": false,
         "SequenceWeight": 0.25,
         "ModifyNum": 1,
@@ -53225,10 +55825,10 @@
       "drop_activesignin_orange3_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_EquipmentUpMaterial_lv3",
+        "SequenceId": "droplist_Common_material_01",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5,
+        "ModifyNum": 3,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -53245,10 +55845,10 @@
       "drop_activesignin_orange4_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_EquipmentUpMaterial_lv3",
+        "SequenceId": "droplist_Common_material_01",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5,
+        "ModifyNum": 3,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -53268,7 +55868,7 @@
         "SequenceId": "droplist_Common_material_01",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 10,
+        "ModifyNum": 4,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -54235,16 +56835,6 @@
       "drop_activesignin_preview_4": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_EquipmentUpMaterial_lv3",
-        "HiddenCounts": true,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 10,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_activesignin_preview_5": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
         "SequenceId": "droplist_gold",
         "HiddenCounts": true,
         "SequenceWeight": 1.0,
@@ -54449,6 +57039,16 @@
         "HiddenCounts": true,
         "SequenceWeight": 1.0,
         "ModifyNum": 15,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_EriLifeSkillReward_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_02",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -56346,6 +58946,26 @@
         "MinLevel": 0,
         "MaxLevel": 100,
         "SequenceId": "droplist_CharacterBirthday_1074",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_CharacterBirthday_1078_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterBirthday_1078",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_CharacterBirthday_1044_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterBirthday_1044",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
         "ModifyNum": 1,
@@ -63765,10 +66385,10 @@
       "drop_BalatroInGame1_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "SequenceId": "droplist_Fons",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 3,
+        "ModifyNum": 25000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63778,7 +66398,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 20000,
+        "ModifyNum": 30000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63825,10 +66445,10 @@
       "drop_BalatroInGame3_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_Fons",
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 25000,
+        "ModifyNum": 6,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63855,10 +66475,10 @@
       "drop_BalatroInGame4_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "SequenceId": "droplist_Fons",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5,
+        "ModifyNum": 30000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63868,7 +66488,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 20000,
+        "ModifyNum": 30000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63885,10 +66505,10 @@
       "drop_BalatroInGame5_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_Fons",
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 30000,
+        "ModifyNum": 6,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63898,7 +66518,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 20000,
+        "ModifyNum": 25000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63918,7 +66538,7 @@
         "SequenceId": "droplist_CharacterUpMaterial_lv3",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 8,
+        "ModifyNum": 6,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63928,7 +66548,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 15000,
+        "ModifyNum": 20000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63945,10 +66565,10 @@
       "drop_BalatroInGame7_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "SequenceId": "droplist_Fons",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 3,
+        "ModifyNum": 30000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63958,17 +66578,17 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 15000,
+        "ModifyNum": 30000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
       "drop_BalatroInGame8_0": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_Fons",
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 30000,
+        "ModifyNum": 6,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63978,7 +66598,7 @@
         "SequenceId": "droplist_CharacterUpMaterial_lv3",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 4,
+        "ModifyNum": 6,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63988,7 +66608,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 15000,
+        "ModifyNum": 25000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -63998,7 +66618,7 @@
         "SequenceId": "droplist_CharacterUpMaterial_lv3",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 4,
+        "ModifyNum": 6,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64008,7 +66628,7 @@
         "SequenceId": "droplist_WeaponUpMaterial_lv3",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 3,
+        "ModifyNum": 6,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64018,7 +66638,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 10000,
+        "ModifyNum": 20000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64038,7 +66658,7 @@
         "SequenceId": "droplist_WeaponUpMaterial_lv3",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 3,
+        "ModifyNum": 8,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64048,7 +66668,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 15000,
+        "ModifyNum": 25000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64078,7 +66698,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 10000,
+        "ModifyNum": 20000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64108,7 +66728,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 10000,
+        "ModifyNum": 15000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64138,7 +66758,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 15000,
+        "ModifyNum": 25000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64148,7 +66768,7 @@
         "SequenceId": "droplist_CharacterUpMaterial_lv2",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 8,
+        "ModifyNum": 6,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64168,7 +66788,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 10000,
+        "ModifyNum": 20000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64198,97 +66818,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5000,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_BalatroInGame16_0": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
-        "SequenceId": "droplist_CharacterUpMaterial_lv2",
-        "HiddenCounts": false,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 8,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_BalatroInGame16_1": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
-        "SequenceId": "droplist_WeaponUpMaterial_lv2",
-        "HiddenCounts": false,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 5,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_BalatroInGame16_2": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
-        "SequenceId": "droplist_gold",
-        "HiddenCounts": false,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 5000,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_BalatroInGame17_0": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
-        "SequenceId": "droplist_CharacterUpMaterial_lv2",
-        "HiddenCounts": false,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 6,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_BalatroInGame17_1": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
-        "SequenceId": "droplist_WeaponUpMaterial_lv2",
-        "HiddenCounts": false,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 5,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_BalatroInGame17_2": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
-        "SequenceId": "droplist_gold",
-        "HiddenCounts": false,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 5000,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_BalatroInGame18_0": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
-        "SequenceId": "droplist_CharacterUpMaterial_lv2",
-        "HiddenCounts": false,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 6,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_BalatroInGame18_1": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
-        "SequenceId": "droplist_WeaponUpMaterial_lv2",
-        "HiddenCounts": false,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 5,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_BalatroInGame18_2": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
-        "SequenceId": "droplist_gold",
-        "HiddenCounts": false,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 5000,
+        "ModifyNum": 15000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64508,7 +67038,7 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 25,
+        "ModifyNum": 30,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64528,7 +67058,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 6000,
+        "ModifyNum": 5500,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64538,7 +67068,7 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 25,
+        "ModifyNum": 30,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64558,7 +67088,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5000,
+        "ModifyNum": 5500,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64568,7 +67098,7 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 25,
+        "ModifyNum": 30,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64588,7 +67118,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5000,
+        "ModifyNum": 4000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64598,7 +67128,7 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 25,
+        "ModifyNum": 30,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64618,7 +67148,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5000,
+        "ModifyNum": 4000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64628,7 +67158,7 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 25,
+        "ModifyNum": 30,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64648,7 +67178,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 3000,
+        "ModifyNum": 4000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64658,7 +67188,7 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 25,
+        "ModifyNum": 30,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64668,7 +67198,7 @@
         "SequenceId": "droplist_Common_material_02",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5,
+        "ModifyNum": 4,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64678,7 +67208,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 3000,
+        "ModifyNum": 3500,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64688,17 +67218,17 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 25,
+        "ModifyNum": 10,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
       "drop_BalatroNPC7_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_Common_material_01",
+        "SequenceId": "droplist_Common_material_02",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 3,
+        "ModifyNum": 4,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64708,7 +67238,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 3000,
+        "ModifyNum": 3500,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64718,17 +67248,17 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 25,
+        "ModifyNum": 10,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
       "drop_BalatroNPC8_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_Common_material_02",
+        "SequenceId": "droplist_Common_material_01",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5,
+        "ModifyNum": 4,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64748,17 +67278,17 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 15,
+        "ModifyNum": 25,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
       "drop_BalatroCollection1_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_Common_material_01",
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 3,
+        "ModifyNum": 5,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64768,7 +67298,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 4000,
+        "ModifyNum": 3500,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64778,7 +67308,7 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 15,
+        "ModifyNum": 25,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64798,7 +67328,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 4000,
+        "ModifyNum": 3500,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64808,17 +67338,17 @@
         "SequenceId": "droplist_Annulith",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 15,
+        "ModifyNum": 20,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
       "drop_BalatroCollection3_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "SequenceId": "droplist_Common_material_01",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5,
+        "ModifyNum": 3,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64828,7 +67358,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 4000,
+        "ModifyNum": 3000,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64848,7 +67378,7 @@
         "SequenceId": "droplist_Common_material_02",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5,
+        "ModifyNum": 3,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64858,7 +67388,7 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 2000,
+        "ModifyNum": 2500,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64888,27 +67418,27 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 2000,
+        "ModifyNum": 2500,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
       "drop_BalatroCollection6_0": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_Annulith",
+        "SequenceId": "droplist_Common_material_02",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 15,
+        "ModifyNum": 3,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
       "drop_BalatroCollection6_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
-        "SequenceId": "droplist_Common_material_02",
+        "SequenceId": "droplist_Common_material_01",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 5,
+        "ModifyNum": 3,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
@@ -64918,21 +67448,11 @@
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 2000,
+        "ModifyNum": 2500,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
       "drop_BalatroCollection7_0": {
-        "MinLevel": 0,
-        "MaxLevel": 100,
-        "SequenceId": "droplist_Annulith",
-        "HiddenCounts": false,
-        "SequenceWeight": 1.0,
-        "ModifyNum": 10,
-        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
-        "DropConditions": []
-      },
-      "drop_BalatroCollection7_1": {
         "MinLevel": 0,
         "MaxLevel": 100,
         "SequenceId": "droplist_Title_BalatroLike",
@@ -64942,13 +67462,1503 @@
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       },
+      "drop_BalatroCollection7_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
       "drop_BalatroCollection7_2": {
         "MinLevel": 0,
         "MaxLevel": 100,
         "SequenceId": "droplist_gold",
         "HiddenCounts": false,
         "SequenceWeight": 1.0,
-        "ModifyNum": 2000,
+        "ModifyNum": 2500,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward1_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward1_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 80,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward1_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward2_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 12,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward2_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 12,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward2_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_SpecialGift_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward3_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_02",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 4,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward3_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 6,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward3_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 40000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward4_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward4_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 80,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward4_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward5_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 12,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward5_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 12,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward5_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_SpecialGift_ticket",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward6_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_02",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 4,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward6_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 6,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward6_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 40000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward7_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward7_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 80,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward7_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward8_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 12,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward8_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 12,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward8_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 90000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward9_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_02",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 4,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward9_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 6,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward9_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 40000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward10_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward10_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 80,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward10_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward11_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 12,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward11_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 12,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward11_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 90000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward12_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_02",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 4,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward12_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 6,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward12_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 40000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward13_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward13_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 80,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward13_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward14_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 12,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward14_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 12,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward14_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 90000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward15_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_02",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 4,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward15_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 6,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "FunnyBikeAward15_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 40000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_funnybike_preview_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_funnybike_preview_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_funnybike_preview_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_SpecialGift_ticket",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_funnybike_preview_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_funnybike_preview_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv3",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_funnybike_preview_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv3",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_funnybike_preview_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Gold",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleDisplayReward_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Title_StowageTussle_001",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleDisplayReward_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DiceNormal",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleDisplayReward_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleDisplayReward_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Fons",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleDisplayReward_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_SpecialGift_ticket",
+        "HiddenCounts": true,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward1_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 10,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward2_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 50,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward3_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 150,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward4_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 250,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward5_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 400,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward6_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 550,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward7_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 800,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward8_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward9_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1200,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward10_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1400,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward11_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1600,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_StowageTussleAward12_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_StowageTussleCoin",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1800,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_032",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_031",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_033",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_3": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_029",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_4": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_039",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_5": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_030",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_6": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_007",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_7": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_016",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_8": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_008",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_9": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_010",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 2,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_10": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_009",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_11": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_022",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_12": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_001",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_13": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_002",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_14": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_023",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_15": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_013",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_16": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_015",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_17": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_034",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_18": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_024",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_19": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_004",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_20": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_035",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 2,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_21": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_018",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 2,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_22": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_019",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 2,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_23": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_027",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 3,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "bag_Furniture_camping_24": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Furniture_camping_025",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 4,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award1_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award1_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award1_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award2_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award2_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award2_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award3_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award3_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award3_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award4_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award4_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award4_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award5_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award5_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award5_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award6_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award6_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 10,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award6_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award7_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award7_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award7_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award8_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award8_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award8_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award9_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award9_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award9_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award10_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award10_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award10_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award11_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award11_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award11_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award12_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 30,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award12_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 10,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award12_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award13_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_DIceNormal",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 1,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award13_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award13_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award14_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award14_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award14_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award15_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award15_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award15_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award16_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award16_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award16_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_gold",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 15000,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award17_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award17_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award17_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_CharacterUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award18_0": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Annulith",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 20,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award18_1": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_Common_material_01",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 10,
+        "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
+        "DropConditions": []
+      },
+      "drop_TreasureHunting_Award18_2": {
+        "MinLevel": 0,
+        "MaxLevel": 100,
+        "SequenceId": "droplist_WeaponUpMaterial_lv2",
+        "HiddenCounts": false,
+        "SequenceWeight": 1.0,
+        "ModifyNum": 5,
         "DropGroupLevelType": "EDropGroupLevelType::DROPGROUPLEVELTYPE_CHARACTERLEVEL",
         "DropConditions": []
       }

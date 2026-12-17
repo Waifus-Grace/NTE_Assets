@@ -1,0 +1,2194 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "1078FileDataTable",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Character/File/1078FileDataTable",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'CharacterFileData'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "1078": {
+        "CVNameArr": [
+          {
+            "AudioType": "EAudioCultureType::Audio_Chinese",
+            "CVName": {
+              "CultureInvariantString": "孙艳琦"
+            }
+          },
+          {
+            "AudioType": "EAudioCultureType::Audio_English",
+            "CVName": {
+              "CultureInvariantString": "Madeline Dorroh"
+            }
+          },
+          {
+            "AudioType": "EAudioCultureType::Audio_Japanese",
+            "CVName": {
+              "CultureInvariantString": "若山詩音"
+            }
+          },
+          {
+            "AudioType": "EAudioCultureType::Audio_Korean",
+            "CVName": {
+              "CultureInvariantString": "권선영"
+            }
+          }
+        ],
+        "Birthday": {
+          "TableId": "/Game/Text/ST_File.ST_File",
+          "Key": "F_NPC031_002",
+          "SourceString": "4月2日",
+          "LocalizedString": "4月2日"
+        },
+        "BirthdaySkillName": {
+          "TableId": "/Game/Text/ST_File.ST_File",
+          "Key": "skillname_001",
+          "SourceString": "异能：",
+          "LocalizedString": "异能："
+        },
+        "HomePlace": {
+          "TableId": "/Game/Text/ST_File.ST_File",
+          "Key": "F_NPC031_006",
+          "SourceString": "/",
+          "LocalizedString": "/"
+        },
+        "AbilityName": {
+          "TableId": "/Game/Text/ST_File.ST_File",
+          "Key": "F_NPC031_005",
+          "SourceString": "「可塑性自我」",
+          "LocalizedString": "「可塑性自我」"
+        },
+        "Introduction": {
+          "TableId": "/Game/Text/ST_File.ST_File",
+          "Key": "F_NPC031_007",
+          "SourceString": "认真执拗的少女，你的拼图上欠缺的最后一片。",
+          "LocalizedString": "认真执拗的少女，你的拼图上欠缺的最后一片。"
+        },
+        "DetailContent": [
+          {
+            "ID": "detail01",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_information",
+              "SourceString": "详细情报",
+              "LocalizedString": "详细情报"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "F_NPC031_011",
+              "SourceString": "妮夏并非出身于海特洛。她的故乡是一个寒冷的城市，但她拥有一个温暖的家庭。她的医生父母很早就发现，她对人际互动表现出异乎寻常的迟钝。家人与爱，对年幼的妮夏而言，是难以理解的东西。她知道面前的两个人对她很好，但她却不知道为什么，更不知道该如何回应。\n\n好在妮夏是个聪明的孩子，她的父母也深爱着她。她的父母请求作为心理医生的旧友帮助妮夏，重新构建对世界的认知，而二人则担任起妮夏的家教，让她在学校之外也能掌握必要的知识。待到年纪稍长，妮夏已经有能力逐渐融入社会时，她通过考试进入了学校，开始接触这个世界。\n在蹒跚学步的跌跌撞撞中，妮夏渐渐成为了同学眼中有点怪的好学生，也结识了不少朋友。如果一切能持续下去，她就能实现自己的心愿，像普通人一样生活。\n\n然而，突如其来的异能觉醒打乱了她的人生。妮夏对异能觉醒后那段时间的记忆，像被剪辑打乱的胶片般支离破碎。她所知道的是，自己的异能失去控制，造成了严重的事故，被管理局压制后几经辗转，最后在自己的好朋友帮助下来到海特洛，进入了E.T.D六队。\n\n海特洛是一座陌生的城市。陌生的建筑，陌生的土地，就连空气都是不一样的味道。妮夏过去的认知天翻地覆，就像被命运抛入了一个全新的世界。\n「我对这个世界一无所知。正因如此，我想要去了解。」\n摔倒了就站起身，包扎好伤口，继续向前走；犯了错就承认，弥补过失，避免再次犯错。从始至终，「试错」都是妮夏认识这个世界的方式。",
+              "LocalizedString": "妮夏并非出身于海特洛。她的故乡是一个寒冷的城市，但她拥有一个温暖的家庭。她的医生父母很早就发现，她对人际互动表现出异乎寻常的迟钝。家人与爱，对年幼的妮夏而言，是难以理解的东西。她知道面前的两个人对她很好，但她却不知道为什么，更不知道该如何回应。\n\n好在妮夏是个聪明的孩子，她的父母也深爱着她。她的父母请求作为心理医生的旧友帮助妮夏，重新构建对世界的认知，而二人则担任起妮夏的家教，让她在学校之外也能掌握必要的知识。待到年纪稍长，妮夏已经有能力逐渐融入社会时，她通过考试进入了学校，开始接触这个世界。\n在蹒跚学步的跌跌撞撞中，妮夏渐渐成为了同学眼中有点怪的好学生，也结识了不少朋友。如果一切能持续下去，她就能实现自己的心愿，像普通人一样生活。\n\n然而，突如其来的异能觉醒打乱了她的人生。妮夏对异能觉醒后那段时间的记忆，像被剪辑打乱的胶片般支离破碎。她所知道的是，自己的异能失去控制，造成了严重的事故，被管理局压制后几经辗转，最后在自己的好朋友帮助下来到海特洛，进入了E.T.D六队。\n\n海特洛是一座陌生的城市。陌生的建筑，陌生的土地，就连空气都是不一样的味道。妮夏过去的认知天翻地覆，就像被命运抛入了一个全新的世界。\n「我对这个世界一无所知。正因如此，我想要去了解。」\n摔倒了就站起身，包扎好伤口，继续向前走；犯了错就承认，弥补过失，避免再次犯错。从始至终，「试错」都是妮夏认识这个世界的方式。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "detail02",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_001",
+              "SourceString": "接收，反馈，调整",
+              "LocalizedString": "接收，反馈，调整"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "F_NPC031_012",
+              "SourceString": "在妮夏的家乡，有一则神话传说。死神会收走他所青睐的灵魂，使其无法转生为人。但死神的侍从出于怜悯，会从神明手中偷走一些可怜的灵魂，放在襁褓中顺河流而下，最终在人世间降生。\n因为没有死神的许可，这些孩子的灵魂中有一部分永远留在了冥界，显得怪异或呆傻。但死神也是奥秘之神，这些孩子因此在某些方面获得了超常的天赋。\n\n妮夏的父母没有相信过这个传说。他们两人都是医生，很早就注意到妮夏和别的孩子不太一样。对妮夏说话时，妮夏常常表现出困惑的神情，给出一些答非所问的回应。但她又足够敏锐，每当父母脸上露出诧异的神色，她就会停下，然后再次作出不同的回应，就像在测试哪一种回应是正确选项一样。\n随着年龄增长，妮夏马上就要到上学的年纪了，她的交流方式依然显得生疏而古怪。如果这样下去，她恐怕无法顺利在学校里生活。妮夏的父母决定求助现代医学，并联系了一位从事心理治疗相关研究的好友。\n\n「你好，妮夏。」\n初次见面的医生，见妮夏没有回应，便继续说了下去。\n「你好——当我说出这个词的时候，就是在表达好意，并期待你的回应。你可以用同样的词语回应我。」\n妮夏看着眼前素未谋面的陌生人，生涩地作出了回应：\n「你好。」",
+              "LocalizedString": "在妮夏的家乡，有一则神话传说。死神会收走他所青睐的灵魂，使其无法转生为人。但死神的侍从出于怜悯，会从神明手中偷走一些可怜的灵魂，放在襁褓中顺河流而下，最终在人世间降生。\n因为没有死神的许可，这些孩子的灵魂中有一部分永远留在了冥界，显得怪异或呆傻。但死神也是奥秘之神，这些孩子因此在某些方面获得了超常的天赋。\n\n妮夏的父母没有相信过这个传说。他们两人都是医生，很早就注意到妮夏和别的孩子不太一样。对妮夏说话时，妮夏常常表现出困惑的神情，给出一些答非所问的回应。但她又足够敏锐，每当父母脸上露出诧异的神色，她就会停下，然后再次作出不同的回应，就像在测试哪一种回应是正确选项一样。\n随着年龄增长，妮夏马上就要到上学的年纪了，她的交流方式依然显得生疏而古怪。如果这样下去，她恐怕无法顺利在学校里生活。妮夏的父母决定求助现代医学，并联系了一位从事心理治疗相关研究的好友。\n\n「你好，妮夏。」\n初次见面的医生，见妮夏没有回应，便继续说了下去。\n「你好——当我说出这个词的时候，就是在表达好意，并期待你的回应。你可以用同样的词语回应我。」\n妮夏看着眼前素未谋面的陌生人，生涩地作出了回应：\n「你好。」"
+            },
+            "AudioEvent": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "detail03",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_002",
+              "SourceString": "认知，分析，行动",
+              "LocalizedString": "认知，分析，行动"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "F_NPC031_013",
+              "SourceString": "认知，最优先执行信息收集，观察事物的细节，客观、真实地认识事物本真的状态；\n分析，在情报之间建立联系，用逻辑的链条联系因果，总结规律；\n行动，最后的步骤，采取措施主动干涉，以期望得到想要的结果。\n\n医生教会了妮夏，把一切视作一道待解开的「谜题」，分析最适宜当下的「解法」，而这也成为了妮夏此后认识世界的基础。与此同时，妮夏的父母教她学习学校里的课程，让她掌握了同龄人应该掌握的知识。\n就这样经过几年，妮夏通过考试进入了中等学部，这将是她第一次进入那个属于普通人的社会。\n「被骤然抛入这个广袤的世界……对你而言，将会是一段艰难的时光。」\n妮夏还记得医生说这句话时的样子。她翻阅着那份无比熟悉的档案，目光下垂，语速比平时更慢，语句中有短暂的停顿。所有这些线索都指出，她在担心。而自己应该做的是，打消这份担忧。\n「谢谢，我会照顾好自己。」",
+              "LocalizedString": "认知，最优先执行信息收集，观察事物的细节，客观、真实地认识事物本真的状态；\n分析，在情报之间建立联系，用逻辑的链条联系因果，总结规律；\n行动，最后的步骤，采取措施主动干涉，以期望得到想要的结果。\n\n医生教会了妮夏，把一切视作一道待解开的「谜题」，分析最适宜当下的「解法」，而这也成为了妮夏此后认识世界的基础。与此同时，妮夏的父母教她学习学校里的课程，让她掌握了同龄人应该掌握的知识。\n就这样经过几年，妮夏通过考试进入了中等学部，这将是她第一次进入那个属于普通人的社会。\n「被骤然抛入这个广袤的世界……对你而言，将会是一段艰难的时光。」\n妮夏还记得医生说这句话时的样子。她翻阅着那份无比熟悉的档案，目光下垂，语速比平时更慢，语句中有短暂的停顿。所有这些线索都指出，她在担心。而自己应该做的是，打消这份担忧。\n「谢谢，我会照顾好自己。」"
+            },
+            "AudioEvent": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "detail04",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_003",
+              "SourceString": "逆解构",
+              "LocalizedString": "逆解构"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "F_NPC031_014",
+              "SourceString": "他们为什么在笑？他们为什么在叹气？当他们看向自己时，他们在想什么？\n当妮夏真正步入校园，她才意识到，她对自己的能力过于乐观了。她没怎么跟陌生人打过交道，就算能观察到他们的一举一动，她也猜不出同学们的想法。更不用说，海量的信息已经超出了她观察分析的极限。\n要不要像小时候一样，通过试错建立正确的社交模式呢？可这样，会给其他人造成麻烦吧？留下了坏的印象，反而不利于以后的交流。\n在这样的纠结中，大半个学期过去了，而妮夏就像班级里的透明人一样，没有任何朋友。也就是在这个时候，她遇到了洛克茜。\n\n与妮夏不同，洛克茜善解人意又行动力极强。作为学生会成员，她和不少学生都保持着良好的关系。在意外的偶遇后，妮夏和洛克茜迅速成为了好友。洛克茜经常带着妮夏参加各种学生活动，就算妮夏做错了什么，洛克茜也会帮她救场。\n渐渐地，妮夏学会了与同学交流的方式，而她的同学也意识到了妮夏认真、敏锐、条理清晰的一面，并逐渐适应了妮夏的处事方式。",
+              "LocalizedString": "他们为什么在笑？他们为什么在叹气？当他们看向自己时，他们在想什么？\n当妮夏真正步入校园，她才意识到，她对自己的能力过于乐观了。她没怎么跟陌生人打过交道，就算能观察到他们的一举一动，她也猜不出同学们的想法。更不用说，海量的信息已经超出了她观察分析的极限。\n要不要像小时候一样，通过试错建立正确的社交模式呢？可这样，会给其他人造成麻烦吧？留下了坏的印象，反而不利于以后的交流。\n在这样的纠结中，大半个学期过去了，而妮夏就像班级里的透明人一样，没有任何朋友。也就是在这个时候，她遇到了洛克茜。\n\n与妮夏不同，洛克茜善解人意又行动力极强。作为学生会成员，她和不少学生都保持着良好的关系。在意外的偶遇后，妮夏和洛克茜迅速成为了好友。洛克茜经常带着妮夏参加各种学生活动，就算妮夏做错了什么，洛克茜也会帮她救场。\n渐渐地，妮夏学会了与同学交流的方式，而她的同学也意识到了妮夏认真、敏锐、条理清晰的一面，并逐渐适应了妮夏的处事方式。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "detail05",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_004",
+              "SourceString": "黑天鹅",
+              "LocalizedString": "黑天鹅"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "F_NPC031_015",
+              "SourceString": "在只见过白天鹅的人眼中，黑天鹅是不存在的幻想生物。当真正的黑天鹅陡然出现，往往令人猝不及防。厄运就是这样，只会在毫无防备的时刻找上门。\n妮夏的异能觉醒后，刚刚建立的人际关系瞬间崩塌。原本亲近的同学开始疏远她，又或是故意对她视而不见。恐惧、忧虑、厌恶，妮夏从她的同学脸上找到了这些情绪的蛛丝马迹，这种观察已经成为她的本能，她无法对此视而不见。\n觉醒了异能后，妮夏没有改变，依旧用往常的方式与人相处。随着异能渐渐熟练，她开始可以控制自己的头发，甚至更高效地帮助同学搬运物品、打扫卫生。妮夏以为，只要自己做得更多，就能重新取得信任。但她错了。她越是使用自己的异能，其他人越是不愿意接近她。她不理解发生在自己身上的一切，但她相信仍有一个人愿意信任她。\n直到那一天。当她最信任的人也弃她而去，她却不知道怎么挽留。\n「你究竟想要看到怎样的我？我会变成你需要的任何模样。」\n这样的想法一闪而过，大错由此铸成。",
+              "LocalizedString": "在只见过白天鹅的人眼中，黑天鹅是不存在的幻想生物。当真正的黑天鹅陡然出现，往往令人猝不及防。厄运就是这样，只会在毫无防备的时刻找上门。\n妮夏的异能觉醒后，刚刚建立的人际关系瞬间崩塌。原本亲近的同学开始疏远她，又或是故意对她视而不见。恐惧、忧虑、厌恶，妮夏从她的同学脸上找到了这些情绪的蛛丝马迹，这种观察已经成为她的本能，她无法对此视而不见。\n觉醒了异能后，妮夏没有改变，依旧用往常的方式与人相处。随着异能渐渐熟练，她开始可以控制自己的头发，甚至更高效地帮助同学搬运物品、打扫卫生。妮夏以为，只要自己做得更多，就能重新取得信任。但她错了。她越是使用自己的异能，其他人越是不愿意接近她。她不理解发生在自己身上的一切，但她相信仍有一个人愿意信任她。\n直到那一天。当她最信任的人也弃她而去，她却不知道怎么挽留。\n「你究竟想要看到怎样的我？我会变成你需要的任何模样。」\n这样的想法一闪而过，大错由此铸成。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "detail06",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_005",
+              "SourceString": "白噪音",
+              "LocalizedString": "白噪音"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "F_NPC031_016",
+              "SourceString": "如何定义一个「普通人」呢？大概是一系列普通特征的集合。几乎没有人能同时拥有所有被称为「普通」的特征，这才造就了不一样的人。人们总是能够一定程度上接纳他人的特殊之处的。相似的普通个体相互接纳，形成了最基本的人际关系，人际关系交织形成网络。网络中个体偏离「普通」的程度相互抵消，最终构成了稳定的日常，也是大多数人所能接受的社会。\n\n妮夏的手指在镜子上滑动，停在了镜中人的头发上。\n这个世界能接受一个性格奇怪的女孩吗？或许。如果她还是一个强大的异能者呢？大概不行。如果她随时都有可能失控？绝对不可能。\n偏离统计期望太多的数据，就只是一个需要被排除的噪音。\n\n「那么，要加入E.T.D吗？这里有很多奇怪的人……何况，被限制自由，总比在格赫罗斯过一辈子好吧？」\n当好友这么邀请她时，妮夏没有理由拒绝。",
+              "LocalizedString": "如何定义一个「普通人」呢？大概是一系列普通特征的集合。几乎没有人能同时拥有所有被称为「普通」的特征，这才造就了不一样的人。人们总是能够一定程度上接纳他人的特殊之处的。相似的普通个体相互接纳，形成了最基本的人际关系，人际关系交织形成网络。网络中个体偏离「普通」的程度相互抵消，最终构成了稳定的日常，也是大多数人所能接受的社会。\n\n妮夏的手指在镜子上滑动，停在了镜中人的头发上。\n这个世界能接受一个性格奇怪的女孩吗？或许。如果她还是一个强大的异能者呢？大概不行。如果她随时都有可能失控？绝对不可能。\n偏离统计期望太多的数据，就只是一个需要被排除的噪音。\n\n「那么，要加入E.T.D吗？这里有很多奇怪的人……何况，被限制自由，总比在格赫罗斯过一辈子好吧？」\n当好友这么邀请她时，妮夏没有理由拒绝。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "detail07",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_006",
+              "SourceString": "于我眼中",
+              "LocalizedString": "于我眼中"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "F_NPC031_017",
+              "SourceString": "「……」\r\n六队的队长Exe很少出现在众人面前，却又仿佛无处不在。沉默寡言，面无表情，是情报和指挥的专家。虽然看起来冷漠，但惜字如金的队长，总会在关键时刻给出必要的指示。\r\n目前看来，行动中听从队长的指挥就好，相信他已经有计划了。\r\n\r\n「机不可失，你继续想，我先行动了！」\r\n卡厄斯，行动派，有着过人的勇气和毅力。他并非无谋，但他是那种倾向于「不完美但可以立刻执行的计划」的人。就算真的发生意外，他也能靠个人能力应付过去，只为了实现他所追求的正义。\r\n劝阻是不可能的，最好是配合他的行动。与此同时，那些计划中未能关注的细节，由我来填补。\r\n\r\n「新人，这边走！」\r\n「小鬼，那边是死路！」\r\n灵可和小贞……无法理解。灵可前辈似乎总是跟随着直觉行动，对于「电波」的依赖有时到了固执的程度，但事后复盘，她往往又是对的。至于小贞，虽然她总是在做一些无关痛痒的恶作剧，但灵可的行动太过火的时候，往往又能把灵可拉回来。\r\n既然阻止不了，那就配合她们胡闹，我来避免最坏的情况发生。她们这么做，想来有自己道理，只是我还没有理解。\r\n\r\n「那么妮夏，你愿意和我们一起工作吗？」\r\n当然，毫无疑问。经历这么多波折后，加入六队已经是最好的选择，更不用说洛克茜是这里的副队长。帮助她，保护她，不要再次留下遗憾。「再次」？我的遗憾是什么……\r\n不，这并不重要。保护好洛克茜，不要让她受到伤害。\r\n\r\n「那么，我呢？你要怎么迎合「我」呢？」\r\n看向镜子的时候，妮夏能听到有人发问，但她无法作出回答。",
+              "LocalizedString": "「……」\r\n六队的队长Exe很少出现在众人面前，却又仿佛无处不在。沉默寡言，面无表情，是情报和指挥的专家。虽然看起来冷漠，但惜字如金的队长，总会在关键时刻给出必要的指示。\r\n目前看来，行动中听从队长的指挥就好，相信他已经有计划了。\r\n\r\n「机不可失，你继续想，我先行动了！」\r\n卡厄斯，行动派，有着过人的勇气和毅力。他并非无谋，但他是那种倾向于「不完美但可以立刻执行的计划」的人。就算真的发生意外，他也能靠个人能力应付过去，只为了实现他所追求的正义。\r\n劝阻是不可能的，最好是配合他的行动。与此同时，那些计划中未能关注的细节，由我来填补。\r\n\r\n「新人，这边走！」\r\n「小鬼，那边是死路！」\r\n灵可和小贞……无法理解。灵可前辈似乎总是跟随着直觉行动，对于「电波」的依赖有时到了固执的程度，但事后复盘，她往往又是对的。至于小贞，虽然她总是在做一些无关痛痒的恶作剧，但灵可的行动太过火的时候，往往又能把灵可拉回来。\r\n既然阻止不了，那就配合她们胡闹，我来避免最坏的情况发生。她们这么做，想来有自己道理，只是我还没有理解。\r\n\r\n「那么妮夏，你愿意和我们一起工作吗？」\r\n当然，毫无疑问。经历这么多波折后，加入六队已经是最好的选择，更不用说洛克茜是这里的副队长。帮助她，保护她，不要再次留下遗憾。「再次」？我的遗憾是什么……\r\n不，这并不重要。保护好洛克茜，不要让她受到伤害。\r\n\r\n「那么，我呢？你要怎么迎合「我」呢？」\r\n看向镜子的时候，妮夏能听到有人发问，但她无法作出回答。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "detail08",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_007",
+              "SourceString": "于「你」眼中",
+              "LocalizedString": "于「你」眼中"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "F_NPC031_018",
+              "SourceString": "「妮夏……是什么样的人呢？」\n「你是个奇怪的人。总是误解别人的话，总是说一些奇怪的话，惹得大家都不开心。」\n「你是个危险的人。不论你如何宣称你能控制自己的异能，你的异能终究是不稳定的风险。」\n\n少女伸出手，触摸光滑的镜面。明明与镜子里的人手掌相合，手心传来的却只有冰冷。\n\n「但你向来幸运。你的家人爱你，你的医生爱你，在很长时间里你的朋友们也爱你。即使如今，也有人愿意为你付出。」\n「而你也是个勤奋的人，你在知识和技能上都超出了很多同龄人——但你的勤奋还不够。你的观察不够敏锐、分析不够迅速，所以你才总是惹麻烦……」\n「在那决定命运的时刻……你克制住了自己。你没有伤害你的朋友，至少没有危害她的生命。如今，你在切实地弥补自己的过错，但你还要做得更多。」\n\n镜子里，少女的眼睛泛起水光。直到自己独处的时刻，那些积压的委屈和后怕，才从情绪海洋的深处慢慢上浮，在阳光下缓缓消解。\n\n「……不要担心。我是妮夏，而你就是我。异能并没有让我成为另一个人——我也不再为了迎合任何人而生存，哪怕是我自己。」\n「我决定去做正确的事。去做必须去做的事。去做让这个世界变得更好的事。」\n\n少女对着镜子，罕见地露出了笑容。那长久以来诘问内心的镜像，与她一同微笑。",
+              "LocalizedString": "「妮夏……是什么样的人呢？」\n「你是个奇怪的人。总是误解别人的话，总是说一些奇怪的话，惹得大家都不开心。」\n「你是个危险的人。不论你如何宣称你能控制自己的异能，你的异能终究是不稳定的风险。」\n\n少女伸出手，触摸光滑的镜面。明明与镜子里的人手掌相合，手心传来的却只有冰冷。\n\n「但你向来幸运。你的家人爱你，你的医生爱你，在很长时间里你的朋友们也爱你。即使如今，也有人愿意为你付出。」\n「而你也是个勤奋的人，你在知识和技能上都超出了很多同龄人——但你的勤奋还不够。你的观察不够敏锐、分析不够迅速，所以你才总是惹麻烦……」\n「在那决定命运的时刻……你克制住了自己。你没有伤害你的朋友，至少没有危害她的生命。如今，你在切实地弥补自己的过错，但你还要做得更多。」\n\n镜子里，少女的眼睛泛起水光。直到自己独处的时刻，那些积压的委屈和后怕，才从情绪海洋的深处慢慢上浮，在阳光下缓缓消解。\n\n「……不要担心。我是妮夏，而你就是我。异能并没有让我成为另一个人——我也不再为了迎合任何人而生存，哪怕是我自己。」\n「我决定去做正确的事。去做必须去做的事。去做让这个世界变得更好的事。」\n\n少女对着镜子，罕见地露出了笑容。那长久以来诘问内心的镜像，与她一同微笑。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          }
+        ],
+        "DailyContent": [
+          {
+            "ID": "Daily01",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "meet_001",
+              "SourceString": "初次见面",
+              "LocalizedString": "初次见面"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_meet_001",
+              "SourceString": "你好，我是妮夏，特长是速记和解谜。我们可以成为朋友吗？什么……已经是朋友了？什么时候……？",
+              "LocalizedString": "你好，我是妮夏，特长是速记和解谜。我们可以成为朋友吗？什么……已经是朋友了？什么时候……？"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_meet_001.Play_Vo_Char_NPC031_meet_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily02",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_chat_001_title",
+              "SourceString": "闲聊·幽默",
+              "LocalizedString": "闲聊·幽默"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_chat_001",
+              "SourceString": "我和冰箱的共同点是什么？冰箱很冷，很安静，我也很「冷静」。这是个笑话，「冷静」是双关语。不好笑吗？唔……",
+              "LocalizedString": "我和冰箱的共同点是什么？冰箱很冷，很安静，我也很「冷静」。这是个笑话，「冷静」是双关语。不好笑吗？唔……"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_chat_001.Play_Vo_Char_NPC031_chat_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily03",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_chat_002_title",
+              "SourceString": "闲聊·零食",
+              "LocalizedString": "闲聊·零食"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_chat_002",
+              "SourceString": "要一起吃零食吗？我挑选了营养丰富、口味新颖的品类，有「熔岩香辣水虱」，还有「劲爽汽水风味魔芋」……为什么摇头？",
+              "LocalizedString": "要一起吃零食吗？我挑选了营养丰富、口味新颖的品类，有「熔岩香辣水虱」，还有「劲爽汽水风味魔芋」……为什么摇头？"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_chat_002.Play_Vo_Char_NPC031_chat_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily04",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_chat_003_title",
+              "SourceString": "闲聊·头发",
+              "LocalizedString": "闲聊·头发"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_chat_003",
+              "SourceString": "我已经能控制好我的异能，不会再伤害到身边的人了。如果你不相信，要摸摸看吗？",
+              "LocalizedString": "我已经能控制好我的异能，不会再伤害到身边的人了。如果你不相信，要摸摸看吗？"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_chat_003.Play_Vo_Char_NPC031_chat_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily05",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "weather_001",
+              "SourceString": "大晴天",
+              "LocalizedString": "大晴天"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_weather_001",
+              "SourceString": "阳光正好，适合户外活动。",
+              "LocalizedString": "阳光正好，适合户外活动。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_weather_001.Play_Vo_Char_NPC031_weather_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily06",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "weather_002",
+              "SourceString": "雨天",
+              "LocalizedString": "雨天"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_weather_002",
+              "SourceString": "下雨了，和天气预报一样。",
+              "LocalizedString": "下雨了，和天气预报一样。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_weather_002.Play_Vo_Char_NPC031_weather_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily07",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "weather_003",
+              "SourceString": "寒冷",
+              "LocalizedString": "寒冷"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_weather_003",
+              "SourceString": "我喜欢冷清的环境。",
+              "LocalizedString": "我喜欢冷清的环境。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_weather_003.Play_Vo_Char_NPC031_weather_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily08",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "weather_004",
+              "SourceString": "炎热",
+              "LocalizedString": "炎热"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_weather_004",
+              "SourceString": "这种天气最好喝一罐冰汽水……",
+              "LocalizedString": "这种天气最好喝一罐冰汽水……"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_weather_004.Play_Vo_Char_NPC031_weather_004",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily09",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "greet_001",
+              "SourceString": "早上问候",
+              "LocalizedString": "早上问候"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_greet_001",
+              "SourceString": "早上好。今天的日程安排是什么？",
+              "LocalizedString": "早上好。今天的日程安排是什么？"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_greet_001.Play_Vo_Char_NPC031_greet_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily10",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "greet_002",
+              "SourceString": "中午问候",
+              "LocalizedString": "中午问候"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_greet_002",
+              "SourceString": "到午饭时间了。我带了三明治和汽水，你呢？要一起吃吗？",
+              "LocalizedString": "到午饭时间了。我带了三明治和汽水，你呢？要一起吃吗？"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_greet_002.Play_Vo_Char_NPC031_greet_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily11",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "greet_003",
+              "SourceString": "傍晚问候",
+              "LocalizedString": "傍晚问候"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_greet_003",
+              "SourceString": "你今天做了很多事，很辛苦。收尾工作交给我吧。",
+              "LocalizedString": "你今天做了很多事，很辛苦。收尾工作交给我吧。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_greet_003.Play_Vo_Char_NPC031_greet_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily12",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "greet_004",
+              "SourceString": "晚安",
+              "LocalizedString": "晚安"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_greet_004",
+              "SourceString": "不要熬夜，对健康有害。按时睡觉，为明天做好准备吧。",
+              "LocalizedString": "不要熬夜，对健康有害。按时睡觉，为明天做好准备吧。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_greet_004.Play_Vo_Char_NPC031_greet_004",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily13",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "hobby_001",
+              "SourceString": "爱好",
+              "LocalizedString": "爱好"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_hobby_001",
+              "SourceString": "我的爱好是各种「解谜游戏」。不仅仅只是谜语，还有推理、密室逃脱和各种「脑力竞技」。在我还是小孩子的时候，这些游戏是帮助我提高分析能力的工具，让我更好地理解他人的想法和意图。现在它们已经成为了我的习惯，帮助我保持思维敏锐。",
+              "LocalizedString": "我的爱好是各种「解谜游戏」。不仅仅只是谜语，还有推理、密室逃脱和各种「脑力竞技」。在我还是小孩子的时候，这些游戏是帮助我提高分析能力的工具，让我更好地理解他人的想法和意图。现在它们已经成为了我的习惯，帮助我保持思维敏锐。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_hobby_001.Play_Vo_Char_NPC031_hobby_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily14",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "vexation_001",
+              "SourceString": "烦恼",
+              "LocalizedString": "烦恼"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_vexation_001",
+              "SourceString": "烦恼吗……我不擅长沟通。说出我的真实想法常常让对方感到不适，我总要仔细思考才能明白对方真正的意图。沟通真是件复杂的事情……如果我说话时冒犯了你，随时都可以指正我。",
+              "LocalizedString": "烦恼吗……我不擅长沟通。说出我的真实想法常常让对方感到不适，我总要仔细思考才能明白对方真正的意图。沟通真是件复杂的事情……如果我说话时冒犯了你，随时都可以指正我。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_vexation_001.Play_Vo_Char_NPC031_vexation_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily15",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_talk_001_title",
+              "SourceString": "话题·朋友",
+              "LocalizedString": "话题·朋友"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_talk_001",
+              "SourceString": "你有很多朋友吗？真好。如果不算上六队成员们，我几乎没有朋友。我知道大家想要什么样的朋友，我也尝试过成为那样的人。然而现在我仍然是一个古怪的、有着危险能力的人……对于愿意承担风险，和我成为朋友的人，我只能去尽全力会回报他们的信任。",
+              "LocalizedString": "你有很多朋友吗？真好。如果不算上六队成员们，我几乎没有朋友。我知道大家想要什么样的朋友，我也尝试过成为那样的人。然而现在我仍然是一个古怪的、有着危险能力的人……对于愿意承担风险，和我成为朋友的人，我只能去尽全力会回报他们的信任。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_talk_001.Play_Vo_Char_NPC031_talk_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily16",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_talk_002_title",
+              "SourceString": "话题·电影",
+              "LocalizedString": "话题·电影"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_talk_002",
+              "SourceString": "我不喜欢悬疑电影，大多数悬疑电影都刻意隐藏了谜底的关键线索，是不公平的推理游戏。但我喜欢恐怖电影，我喜欢猜测惊吓镜头出现的时机和方式，就像在和鬼怪博弈一样，很有趣。特别是在……抱歉，我又在自说自话了。",
+              "LocalizedString": "我不喜欢悬疑电影，大多数悬疑电影都刻意隐藏了谜底的关键线索，是不公平的推理游戏。但我喜欢恐怖电影，我喜欢猜测惊吓镜头出现的时机和方式，就像在和鬼怪博弈一样，很有趣。特别是在……抱歉，我又在自说自话了。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_talk_002.Play_Vo_Char_NPC031_talk_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily17",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_talk_003_title",
+              "SourceString": "话题·异能",
+              "LocalizedString": "话题·异能"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_talk_003",
+              "SourceString": "使用异能需要支付对应的「代价」，但我因为异能失去的远比「代价」本身多得多。因为无法完全控制异能，我曾经引发过一次严重的事故，如果没有加入六队，我现在或许会被囚禁在格赫罗斯岛。我很庆幸我有第二次机会，我绝不会浪费。",
+              "LocalizedString": "使用异能需要支付对应的「代价」，但我因为异能失去的远比「代价」本身多得多。因为无法完全控制异能，我曾经引发过一次严重的事故，如果没有加入六队，我现在或许会被囚禁在格赫罗斯岛。我很庆幸我有第二次机会，我绝不会浪费。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_talk_003.Play_Vo_Char_NPC031_talk_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily18",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_self_001_title",
+              "SourceString": "关于自己·家人",
+              "LocalizedString": "关于自己·家人"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_self_001",
+              "SourceString": "我不能轻易离开海特洛，管理局需要监控我的异能，防止失控。我不会就此表达不满，毕竟我还是能跟我的父母正常通信。他们为我做了很多，是我让他们失望了。我会做得更好，再次面对父母时，我会成为一个值得他们去爱的人。",
+              "LocalizedString": "我不能轻易离开海特洛，管理局需要监控我的异能，防止失控。我不会就此表达不满，毕竟我还是能跟我的父母正常通信。他们为我做了很多，是我让他们失望了。我会做得更好，再次面对父母时，我会成为一个值得他们去爱的人。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_self_001.Play_Vo_Char_NPC031_self_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily19",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_self_002_title",
+              "SourceString": "关于自己·怕黑",
+              "LocalizedString": "关于自己·怕黑"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_self_002",
+              "SourceString": "我不怕黑。黑暗会给潜在的威胁提供掩护，也会遮蔽我的观察能力，让我失去对周围环境的掌控和判断，这会引发我的轻微焦虑和……总之，我不是怕黑，我只是……不擅长应对。",
+              "LocalizedString": "我不怕黑。黑暗会给潜在的威胁提供掩护，也会遮蔽我的观察能力，让我失去对周围环境的掌控和判断，这会引发我的轻微焦虑和……总之，我不是怕黑，我只是……不擅长应对。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_self_002.Play_Vo_Char_NPC031_self_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily20",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_self_003_title",
+              "SourceString": "关于自己·理想",
+              "LocalizedString": "关于自己·理想"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_self_003",
+              "SourceString": "我曾经想加入E.T.D，成为一名正式队员。现在……我不知道。或许和原来一样，以E.T.D为目标。或许可以成为一名异象猎人，以私人身份处理异象方面的工作。或许也可以尝试心理咨询方面的职业？有一点是确定的，我想要帮助他人。",
+              "LocalizedString": "我曾经想加入E.T.D，成为一名正式队员。现在……我不知道。或许和原来一样，以E.T.D为目标。或许可以成为一名异象猎人，以私人身份处理异象方面的工作。或许也可以尝试心理咨询方面的职业？有一点是确定的，我想要帮助他人。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_self_003.Play_Vo_Char_NPC031_self_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily21",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_about_001_title",
+              "SourceString": "关于队友·Exe",
+              "LocalizedString": "关于队友·Exe"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_about_001",
+              "SourceString": "队长很聪明，能力也很强。即使他不喜欢展露自己的想法，依然是六队的核心。不过对于洛克茜，他的态度很奇怪。种种迹象都指向……「敌意」。他们之间发生过什么事情吗？线索不足以作出推理，但我会保护洛克茜，即使是面对队长也是一样。",
+              "LocalizedString": "队长很聪明，能力也很强。即使他不喜欢展露自己的想法，依然是六队的核心。不过对于洛克茜，他的态度很奇怪。种种迹象都指向……「敌意」。他们之间发生过什么事情吗？线索不足以作出推理，但我会保护洛克茜，即使是面对队长也是一样。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_about_001.Play_Vo_Char_NPC031_about_001",
+              "SubPathString": ""
+            },
+            "Conditions": [
+              {
+                "Firendly": 0,
+                "QuestId": "q112090",
+                "CharacterFileBreakLevel": 0
+              }
+            ]
+          },
+          {
+            "ID": "Daily22",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_about_003_title",
+              "SourceString": "关于队友·「洛克茜」",
+              "LocalizedString": "关于队友·「洛克茜」"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_about_003",
+              "SourceString": "洛克茜是我最好的朋友，她总是能理解我、包容我。在我的异能引发事故后，也是她给了我另一个选择，引荐我加入了E.T.D。不论发生什么事情……我相信她。",
+              "LocalizedString": "洛克茜是我最好的朋友，她总是能理解我、包容我。在我的异能引发事故后，也是她给了我另一个选择，引荐我加入了E.T.D。不论发生什么事情……我相信她。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_about_003.Play_Vo_Char_NPC031_about_003",
+              "SubPathString": ""
+            },
+            "Conditions": [
+              {
+                "Firendly": 0,
+                "QuestId": "q112090",
+                "CharacterFileBreakLevel": 0
+              }
+            ]
+          },
+          {
+            "ID": "Daily23",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_about_005_title",
+              "SourceString": "关于队友·卡厄斯",
+              "LocalizedString": "关于队友·卡厄斯"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_about_005",
+              "SourceString": "卡厄斯前辈有着强大的信念感，这让他做成了许多看似不可能的事情。我跟卡厄斯前辈不同，我不喜欢随机应变，如果计划不够周全，我就不愿意尝试——这可能是卡厄斯前辈不信任我的原因。他的做法是对的，但我的也是，我们只是采用了最适合自己的方式去支援行动。",
+              "LocalizedString": "卡厄斯前辈有着强大的信念感，这让他做成了许多看似不可能的事情。我跟卡厄斯前辈不同，我不喜欢随机应变，如果计划不够周全，我就不愿意尝试——这可能是卡厄斯前辈不信任我的原因。他的做法是对的，但我的也是，我们只是采用了最适合自己的方式去支援行动。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_about_005.Play_Vo_Char_NPC031_about_005",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily24",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_about_006_title",
+              "SourceString": "关于队友·灵可",
+              "LocalizedString": "关于队友·灵可"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_about_006",
+              "SourceString": "灵可前辈……是个奇怪的人。她依靠「电波」认识世界，可电波是什么？是类似于直觉的东西吗？她会做出一些出乎预料的事情，让其他人觉得她在胡闹，但最后又常常导向正确的方向。这很不合常理，但我相信灵可前辈，她这么做肯定有她的道理。",
+              "LocalizedString": "灵可前辈……是个奇怪的人。她依靠「电波」认识世界，可电波是什么？是类似于直觉的东西吗？她会做出一些出乎预料的事情，让其他人觉得她在胡闹，但最后又常常导向正确的方向。这很不合常理，但我相信灵可前辈，她这么做肯定有她的道理。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_about_006.Play_Vo_Char_NPC031_about_006",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily25",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_about_007_title",
+              "SourceString": "关于队友·小贞",
+              "LocalizedString": "关于队友·小贞"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_about_007",
+              "SourceString": "小贞像是灵可前辈的监护人……监护灵？小贞一直在保护着前辈，特别是在前辈因为「电波」指引做出非常危险的举动时。虽然她们总是在吵闹，但我认为她们的关系其实很好。这种关系应该是叫做……损友？是我从来没有体验过的关系……真好。",
+              "LocalizedString": "小贞像是灵可前辈的监护人……监护灵？小贞一直在保护着前辈，特别是在前辈因为「电波」指引做出非常危险的举动时。虽然她们总是在吵闹，但我认为她们的关系其实很好。这种关系应该是叫做……损友？是我从来没有体验过的关系……真好。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_about_007.Play_Vo_Char_NPC031_about_007",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily26",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_about_008_title",
+              "SourceString": "关于绘莉",
+              "LocalizedString": "关于绘莉"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_about_008",
+              "SourceString": "绘莉总能回应他人的期待，但有些时候并非出于自愿。她一定很辛苦，但她还是选择了这样做。勇敢又坚强，这反而让人忽略了她也需要帮助。绘莉也是我的朋友，如果需要，我会帮助她的。",
+              "LocalizedString": "绘莉总能回应他人的期待，但有些时候并非出于自愿。她一定很辛苦，但她还是选择了这样做。勇敢又坚强，这反而让人忽略了她也需要帮助。绘莉也是我的朋友，如果需要，我会帮助她的。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_about_008.Play_Vo_Char_NPC031_about_008",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily27",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_about_004_title",
+              "SourceString": "关于异象管理局",
+              "LocalizedString": "关于异象管理局"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_about_004",
+              "SourceString": "如果不加干预，人们受限于自身的见识，常常会作出一些看似合理、实则糟糕的决定。而异象管理局针对异象制定了一套共通的规则和响应机制，避免了最坏的情况发生。从这一点上看，管理局的存在是正当且必要的。",
+              "LocalizedString": "如果不加干预，人们受限于自身的见识，常常会作出一些看似合理、实则糟糕的决定。而异象管理局针对异象制定了一套共通的规则和响应机制，避免了最坏的情况发生。从这一点上看，管理局的存在是正当且必要的。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_about_004.Play_Vo_Char_NPC031_about_004",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily28",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_about_009_title",
+              "SourceString": "关于E.T.D-6",
+              "LocalizedString": "关于E.T.D-6"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_about_009",
+              "SourceString": "六队像是我的……家？我很难用言语描述这种感觉。六队的成员能接受我的不同，能容忍我说错话，在我需要的时候每一个人都愿意帮助我。以前只有我的母亲和父亲愿意这样对待我……所以，六队的每一个人都是我的家人。即使离开了六队，对我来说，这一切也没有改变。",
+              "LocalizedString": "六队像是我的……家？我很难用言语描述这种感觉。六队的成员能接受我的不同，能容忍我说错话，在我需要的时候每一个人都愿意帮助我。以前只有我的母亲和父亲愿意这样对待我……所以，六队的每一个人都是我的家人。即使离开了六队，对我来说，这一切也没有改变。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_about_009.Play_Vo_Char_NPC031_about_009",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily29",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_ug_001_title",
+              "SourceString": "角色突破·I",
+              "LocalizedString": "角色突破·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_ug_001",
+              "SourceString": "又一个疑问得到解答。",
+              "LocalizedString": "又一个疑问得到解答。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_ug_001.Play_Vo_Char_NPC031_ug_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily30",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_ug_002_title",
+              "SourceString": "角色突破·II",
+              "LocalizedString": "角色突破·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_ug_002",
+              "SourceString": "自信——我知道这种感觉。",
+              "LocalizedString": "自信——我知道这种感觉。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_ug_002.Play_Vo_Char_NPC031_ug_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily31",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_ug_003_title",
+              "SourceString": "角色突破·III",
+              "LocalizedString": "角色突破·III"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_ug_003",
+              "SourceString": "掌控能力，约束能力……我不会犯相同的错误。",
+              "LocalizedString": "掌控能力，约束能力……我不会犯相同的错误。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_ug_003.Play_Vo_Char_NPC031_ug_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily32",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_gift_001_title",
+              "SourceString": "收到赠礼·1",
+              "LocalizedString": "收到赠礼·1"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_gift_001",
+              "SourceString": "很有用，我会回报你的。",
+              "LocalizedString": "很有用，我会回报你的。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_gift_001.Play_Vo_Char_NPC031_gift_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily33",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_gift_002_title",
+              "SourceString": "收到赠礼·2",
+              "LocalizedString": "收到赠礼·2"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_gift_002",
+              "SourceString": "谢谢……希望我配得上。",
+              "LocalizedString": "谢谢……希望我配得上。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_gift_002.Play_Vo_Char_NPC031_gift_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily34",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_gift_003_title",
+              "SourceString": "收到赠礼·3",
+              "LocalizedString": "收到赠礼·3"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_gift_003",
+              "SourceString": "给我的？谢谢。",
+              "LocalizedString": "给我的？谢谢。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_gift_003.Play_Vo_Char_NPC031_gift_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Daily35",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_gift_004_title",
+              "SourceString": "收到赠礼·4",
+              "LocalizedString": "收到赠礼·4"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_gift_004",
+              "SourceString": "谢谢，我收下了。",
+              "LocalizedString": "谢谢，我收下了。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_gift_004.Play_Vo_Char_NPC031_gift_004",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          }
+        ],
+        "BattleContent": [
+          {
+            "ID": "Battle01",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_skill_SE_001_title",
+              "SourceString": "变轨技能·I",
+              "LocalizedString": "变轨技能·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_skill_SE_001",
+              "SourceString": "快速压制。",
+              "LocalizedString": "快速压制。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_skill_001.Play_Vo_Char_NPC031_skill_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle02",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_skill_SE_002_title",
+              "SourceString": "变轨技能·II",
+              "LocalizedString": "变轨技能·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_skill_SE_002",
+              "SourceString": "避实击虚。",
+              "LocalizedString": "避实击虚。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_skill_002.Play_Vo_Char_NPC031_skill_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle03",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_skill_SE_003_title",
+              "SourceString": "变轨技能·III",
+              "LocalizedString": "变轨技能·III"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_skill_SE_003",
+              "SourceString": "全方位进攻。",
+              "LocalizedString": "全方位进攻。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_skill_003.Play_Vo_Char_NPC031_skill_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle04",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_skill_PSK_001_title",
+              "SourceString": "进入强化状态",
+              "LocalizedString": "进入强化状态"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_skill_PSK_001",
+              "SourceString": "那么，推至极限吧……",
+              "LocalizedString": "那么，推至极限吧……"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_skill_PSK_001.Play_Vo_Char_NPC031_skill_PSK_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle05",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_skill_PSK_002_title",
+              "SourceString": "强化技能·IV",
+              "LocalizedString": "强化技能·IV"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_skill_PSK_002",
+              "SourceString": "恐惧凝结的同我。",
+              "LocalizedString": "恐惧凝结的同我。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_skill_PSK_002.Play_Vo_Char_NPC031_skill_PSK_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle06",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_skill_PSK_003_title",
+              "SourceString": "强化技能·V",
+              "LocalizedString": "强化技能·V"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_skill_PSK_003",
+              "SourceString": "揭去文明的面具。",
+              "LocalizedString": "揭去文明的面具。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_skill_PSK_003.Play_Vo_Char_NPC031_skill_PSK_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle07",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_skill_PSK_004_title",
+              "SourceString": "强化技能·VI",
+              "LocalizedString": "强化技能·VI"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_skill_PSK_004",
+              "SourceString": "显化内心的阴影。",
+              "LocalizedString": "显化内心的阴影。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_skill_PSK_004.Play_Vo_Char_NPC031_skill_PSK_004",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle08",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_skill_PSK_005_title",
+              "SourceString": "退出强化状态",
+              "LocalizedString": "退出强化状态"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_skill_PSK_005",
+              "SourceString": "……该冷静下来了。",
+              "LocalizedString": "……该冷静下来了。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_skill_PSK_005.Play_Vo_Char_NPC031_skill_PSK_005",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle09",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_ultraskill_001_title",
+              "SourceString": "极轨终结·I",
+              "LocalizedString": "极轨终结·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_ultraskill_001",
+              "SourceString": "凝视情绪的深渊。",
+              "LocalizedString": "凝视情绪的深渊。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_ultraskill_UI_001.Play_Vo_Char_NPC031_ultraskill_UI_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle10",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_ultraskill_002_title",
+              "SourceString": "极轨终结·II",
+              "LocalizedString": "极轨终结·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_ultraskill_002",
+              "SourceString": "解放心中的困兽。",
+              "LocalizedString": "解放心中的困兽。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_ultraskill_UI_002.Play_Vo_Char_NPC031_ultraskill_UI_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle11",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_ultraskill_003_title",
+              "SourceString": "极轨终结·III",
+              "LocalizedString": "极轨终结·III"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_ultraskill_003",
+              "SourceString": "正视恐惧，或被其吞噬。",
+              "LocalizedString": "正视恐惧，或被其吞噬。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_ultraskill_UI_003.Play_Vo_Char_NPC031_ultraskill_UI_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle12",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_containment_001_title",
+              "SourceString": "收容异象·I",
+              "LocalizedString": "收容异象·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_containment_001",
+              "SourceString": "好，可以填写报告了。",
+              "LocalizedString": "好，可以填写报告了。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_containment_001.Play_Vo_Char_NPC031_containment_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle13",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_containment_002_title",
+              "SourceString": "收容异象·II",
+              "LocalizedString": "收容异象·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_containment_002",
+              "SourceString": "去你该去的地方。",
+              "LocalizedString": "去你该去的地方。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_containment_002.Play_Vo_Char_NPC031_containment_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle14",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_anomaly_003_title",
+              "SourceString": "泯除异象·I",
+              "LocalizedString": "泯除异象·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_anomaly_003",
+              "SourceString": "这是必要的手段。",
+              "LocalizedString": "这是必要的手段。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_anomaly_003.Play_Vo_Char_NPC031_anomaly_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle15",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_anomaly_004_title",
+              "SourceString": "泯除异象·II",
+              "LocalizedString": "泯除异象·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_anomaly_004",
+              "SourceString": "结束了吗？嗯，结束了。",
+              "LocalizedString": "结束了吗？嗯，结束了。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_anomaly_004.Play_Vo_Char_NPC031_anomaly_004",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle16",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_windfall_001_title",
+              "SourceString": "意外收获·I",
+              "LocalizedString": "意外收获·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_windfall_001",
+              "SourceString": "细心观察，必有回报。",
+              "LocalizedString": "细心观察，必有回报。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_windfall_001.Play_Vo_Char_NPC031_windfall_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle17",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_windfall_002_title",
+              "SourceString": "意外收获·II",
+              "LocalizedString": "意外收获·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_windfall_002",
+              "SourceString": "预料之外的发现。",
+              "LocalizedString": "预料之外的发现。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_windfall_002.Play_Vo_Char_NPC031_windfall_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle18",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_windfall_003_title",
+              "SourceString": "意外收获·III",
+              "LocalizedString": "意外收获·III"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_windfall_003",
+              "SourceString": "是寻宝游戏的一环吗？",
+              "LocalizedString": "是寻宝游戏的一环吗？"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_windfall_003.Play_Vo_Char_NPC031_windfall_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle19",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_windfall_004_title",
+              "SourceString": "意外收获·IV",
+              "LocalizedString": "意外收获·IV"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_windfall_004",
+              "SourceString": "居然在这种地方……",
+              "LocalizedString": "居然在这种地方……"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_windfall_004.Play_Vo_Char_NPC031_windfall_004",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle20",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_windfall_005_title",
+              "SourceString": "意外收获·V",
+              "LocalizedString": "意外收获·V"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_windfall_005",
+              "SourceString": "看来这就是「谜底」了。",
+              "LocalizedString": "看来这就是「谜底」了。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_windfall_005.Play_Vo_Char_NPC031_windfall_005",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle21",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_windfall_006_title",
+              "SourceString": "意外收获·VI",
+              "LocalizedString": "意外收获·VI"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_windfall_006",
+              "SourceString": "是叫「幸运日」……对吗？",
+              "LocalizedString": "是叫「幸运日」……对吗？"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_windfall_006.Play_Vo_Char_NPC031_windfall_006",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle22",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_hp_001_title",
+              "SourceString": "生命值低·I",
+              "LocalizedString": "生命值低·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_hp_001",
+              "SourceString": "必须……坚强起来。",
+              "LocalizedString": "必须……坚强起来。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_hp_001.Play_Vo_Char_NPC031_hp_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle23",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_hp_002_title",
+              "SourceString": "生命值低·II",
+              "LocalizedString": "生命值低·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_hp_002",
+              "SourceString": "懦弱只会徒增愧悔。",
+              "LocalizedString": "懦弱只会徒增愧悔。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_hp_002.Play_Vo_Char_NPC031_hp_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle24",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_hp_003_title",
+              "SourceString": "生命值低·III",
+              "LocalizedString": "生命值低·III"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_hp_003",
+              "SourceString": "不用在意我……任务优先。",
+              "LocalizedString": "不用在意我……任务优先。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_hp_003.Play_Vo_Char_NPC031_hp_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle25",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_fh_001_title",
+              "SourceString": "恢复生命·I",
+              "LocalizedString": "恢复生命·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_fh_001",
+              "SourceString": "支援及时，我们继续。",
+              "LocalizedString": "支援及时，我们继续。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_fh_001.Play_Vo_Char_NPC031_fh_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle26",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_fh_002_title",
+              "SourceString": "恢复生命·II",
+              "LocalizedString": "恢复生命·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_fh_002",
+              "SourceString": "把损失的时间追回来。",
+              "LocalizedString": "把损失的时间追回来。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_fh_002.Play_Vo_Char_NPC031_fh_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle27",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_dead_001_title",
+              "SourceString": "力竭·I",
+              "LocalizedString": "力竭·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_dead_001",
+              "SourceString": "这是恐惧……还是遗憾呢……",
+              "LocalizedString": "这是恐惧……还是遗憾呢……"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_dead_001.Play_Vo_Char_NPC031_dead_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle28",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_dead_002_title",
+              "SourceString": "力竭·II",
+              "LocalizedString": "力竭·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_dead_002",
+              "SourceString": "浪费了……第二次机会……",
+              "LocalizedString": "浪费了……第二次机会……"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_dead_002.Play_Vo_Char_NPC031_dead_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle29",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_dead_003_title",
+              "SourceString": "力竭·III",
+              "LocalizedString": "力竭·III"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_dead_003",
+              "SourceString": "不想……一个人……",
+              "LocalizedString": "不想……一个人……"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_dead_003.Play_Vo_Char_NPC031_dead_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle30",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_kill_001_title",
+              "SourceString": "击败怪物·I",
+              "LocalizedString": "击败怪物·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_kill_001",
+              "SourceString": "让开。",
+              "LocalizedString": "让开。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_kill_001.Play_Vo_Char_NPC031_kill_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle31",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_kill_002_title",
+              "SourceString": "击败怪物·II",
+              "LocalizedString": "击败怪物·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_kill_002",
+              "SourceString": "别浪费时间。",
+              "LocalizedString": "别浪费时间。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_kill_002.Play_Vo_Char_NPC031_kill_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle32",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_struck_001_title",
+              "SourceString": "普通受击·I",
+              "LocalizedString": "普通受击·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_struck_001",
+              "SourceString": "可以接受的误差。",
+              "LocalizedString": "可以接受的误差。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_struck_001.Play_Vo_Char_NPC031_struck_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle33",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_struck_002_title",
+              "SourceString": "普通受击·II",
+              "LocalizedString": "普通受击·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_struck_002",
+              "SourceString": "嘶，是没想到的招式……",
+              "LocalizedString": "嘶，是没想到的招式……"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_struck_002.Play_Vo_Char_NPC031_struck_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle34",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_hstruck_001_title",
+              "SourceString": "重受击·I",
+              "LocalizedString": "重受击·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_hstruck_001",
+              "SourceString": "疼……需要调整策略……",
+              "LocalizedString": "疼……需要调整策略……"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_hstruck_001.Play_Vo_Char_NPC031_hstruck_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle35",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_hstruck_002_title",
+              "SourceString": "重受击·II",
+              "LocalizedString": "重受击·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_hstruck_002",
+              "SourceString": "呃……必须弥补我的失误……！",
+              "LocalizedString": "呃……必须弥补我的失误……！"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_hstruck_002.Play_Vo_Char_NPC031_hstruck_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle36",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_deploy_001_title",
+              "SourceString": "上阵·I",
+              "LocalizedString": "上阵·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_deploy_001",
+              "SourceString": "乐意效劳。",
+              "LocalizedString": "乐意效劳。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_deploy_001.Play_Vo_Char_NPC031_deploy_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle37",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_deploy_002_title",
+              "SourceString": "上阵·II",
+              "LocalizedString": "上阵·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_deploy_002",
+              "SourceString": "这次的「谜题」会是什么呢？",
+              "LocalizedString": "这次的「谜题」会是什么呢？"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_deploy_002.Play_Vo_Char_NPC031_deploy_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle38",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_QTE_001_title",
+              "SourceString": "协同技·I",
+              "LocalizedString": "协同技·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_QTE_001",
+              "SourceString": "抓住破绽。",
+              "LocalizedString": "抓住破绽。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_QTE_001.Play_Vo_Char_NPC031_QTE_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle39",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_QTE_002_title",
+              "SourceString": "协同技·II",
+              "LocalizedString": "协同技·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_QTE_002",
+              "SourceString": "谜底揭晓。",
+              "LocalizedString": "谜底揭晓。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_QTE_002.Play_Vo_Char_NPC031_QTE_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle40",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_QTE_003_title",
+              "SourceString": "协同技·III",
+              "LocalizedString": "协同技·III"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_QTE_003",
+              "SourceString": "双倍效率。",
+              "LocalizedString": "双倍效率。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_QTE_003.Play_Vo_Char_NPC031_QTE_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle41",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_Fly_001_title",
+              "SourceString": "滑翔·I",
+              "LocalizedString": "滑翔·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_Fly_001",
+              "SourceString": "气流稳定，视野清晰。",
+              "LocalizedString": "气流稳定，视野清晰。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_Fly_001.Play_Vo_Char_NPC031_Fly_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle42",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_Fly_002_title",
+              "SourceString": "滑翔·II",
+              "LocalizedString": "滑翔·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_Fly_002",
+              "SourceString": "飞得高，看得远。",
+              "LocalizedString": "飞得高，看得远。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_Fly_002.Play_Vo_Char_NPC031_Fly_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle43",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_Switch_001_title",
+              "SourceString": "切换·I",
+              "LocalizedString": "切换·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_Switch_001",
+              "SourceString": "效率优先。",
+              "LocalizedString": "效率优先。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_Switch_001.Play_Vo_Char_NPC031_Switch_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle44",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_Switch_002_title",
+              "SourceString": "切换·II",
+              "LocalizedString": "切换·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_Switch_002",
+              "SourceString": "我知道该做什么。",
+              "LocalizedString": "我知道该做什么。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_Switch_002.Play_Vo_Char_NPC031_Switch_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle45",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_Switch_003_title",
+              "SourceString": "切换·III",
+              "LocalizedString": "切换·III"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_Switch_003",
+              "SourceString": "「合作」，没问题。",
+              "LocalizedString": "「合作」，没问题。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_Switch_003.Play_Vo_Char_NPC031_Switch_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle46",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_SSC_ZERO_001_title",
+              "SourceString": "特殊切换·零",
+              "LocalizedString": "特殊切换·零"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_SSC_ZERO_001",
+              "SourceString": "鉴定师，我来帮你。",
+              "LocalizedString": "鉴定师，我来帮你。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_SSC_ZERO_001.Play_Vo_Char_NPC031_SSC_ZERO_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle47",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_SSC_KES_002_title",
+              "SourceString": "特殊切换·卡厄斯",
+              "LocalizedString": "特殊切换·卡厄斯"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_SSC_KES_002",
+              "SourceString": "卡厄斯前辈，相信我。",
+              "LocalizedString": "卡厄斯前辈，相信我。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_SSC_KES_002.Play_Vo_Char_NPC031_SSC_KES_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle48",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_SSC_LK_001_title",
+              "SourceString": "特殊切换·灵可I",
+              "LocalizedString": "特殊切换·灵可I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_SSC_LK_001",
+              "SourceString": "灵可前辈，站在我身后。",
+              "LocalizedString": "灵可前辈，站在我身后。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_SSC_LK_001.Play_Vo_Char_NPC031_SSC_LK_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle49",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_SSC_XZ_002_title",
+              "SourceString": "特殊切换·灵可II",
+              "LocalizedString": "特殊切换·灵可II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_SSC_XZ_002",
+              "SourceString": "小贞，做得好。",
+              "LocalizedString": "小贞，做得好。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_SSC_XZ_002.Play_Vo_Char_NPC031_SSC_XZ_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle50",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_SSC_EXE_001_title",
+              "SourceString": "特殊切换·Exe",
+              "LocalizedString": "特殊切换·Exe"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_SSC_EXE_001",
+              "SourceString": "各司其职？收到。",
+              "LocalizedString": "各司其职？收到。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_SSC_EXE_001.Play_Vo_Char_NPC031_SSC_EXE_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle51",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_SSC_YEM_002_title",
+              "SourceString": "特殊切换·曳尔沐",
+              "LocalizedString": "特殊切换·曳尔沐"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_SSC_YEM_002",
+              "SourceString": "副队长，保护好自己。",
+              "LocalizedString": "副队长，保护好自己。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_SSC_YEM_002.Play_Vo_Char_NPC031_SSC_YEM_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle52",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_SSC_HL_002_title",
+              "SourceString": "特殊切换·绘莉",
+              "LocalizedString": "特殊切换·绘莉"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_SSC_HL_002",
+              "SourceString": "绘莉，不要勉强。",
+              "LocalizedString": "绘莉，不要勉强。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_SSC_HL_002.Play_Vo_Char_NPC031_SSC_HL_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle53",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_TeammateDown_001_title",
+              "SourceString": "队友倒下·曳尔沐",
+              "LocalizedString": "队友倒下·曳尔沐"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_TeammateDown_001",
+              "SourceString": "怎么会这样……",
+              "LocalizedString": "怎么会这样……"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_TeammateDown_001.Play_Vo_Char_NPC031_TeammateDown_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle54",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_TeammateDown_002_title",
+              "SourceString": "队友倒下·灵可",
+              "LocalizedString": "队友倒下·灵可"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_TeammateDown_002",
+              "SourceString": "小贞，保护前辈！",
+              "LocalizedString": "小贞，保护前辈！"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_TeammateDown_002.Play_Vo_Char_NPC031_TeammateDown_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle55",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_TeammateDown_003_title",
+              "SourceString": "队友倒下·卡厄斯",
+              "LocalizedString": "队友倒下·卡厄斯"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_TeammateDown_003",
+              "SourceString": "让我连你的份一起做好。",
+              "LocalizedString": "让我连你的份一起做好。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_TeammateDown_003.Play_Vo_Char_NPC031_TeammateDown_003",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle56",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_TeammateDown_004_title",
+              "SourceString": "队友倒下·Exe",
+              "LocalizedString": "队友倒下·Exe"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_TeammateDown_004",
+              "SourceString": "这次，我来弥补漏洞。",
+              "LocalizedString": "这次，我来弥补漏洞。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_TeammateDown_004.Play_Vo_Char_NPC031_TeammateDown_004",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle57",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_TeammateDown_005_title",
+              "SourceString": "队友倒下·绘莉",
+              "LocalizedString": "队友倒下·绘莉"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_TeammateDown_005",
+              "SourceString": "你不擅长战斗，让我来。",
+              "LocalizedString": "你不擅长战斗，让我来。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_TeammateDown_005.Play_Vo_Char_NPC031_TeammateDown_005",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle58",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_TeammateDown_006_title",
+              "SourceString": "队友倒下·零",
+              "LocalizedString": "队友倒下·零"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_TeammateDown_006",
+              "SourceString": "你会安全的。我保证。",
+              "LocalizedString": "你会安全的。我保证。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_TeammateDown_006.Play_Vo_Char_NPC031_TeammateDown_006",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle59",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_Parry_001_title",
+              "SourceString": "弹反·I",
+              "LocalizedString": "弹反·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_Parry_001",
+              "SourceString": "轨迹，无偏差。",
+              "LocalizedString": "轨迹，无偏差。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_Parry_001.Play_Vo_Char_NPC031_Parry_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle60",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_Parry_002_title",
+              "SourceString": "弹反·II",
+              "LocalizedString": "弹反·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_Parry_002",
+              "SourceString": "时机，刚刚好。",
+              "LocalizedString": "时机，刚刚好。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_Parry_002.Play_Vo_Char_NPC031_Parry_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle61",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_DodgeCombo_001_title",
+              "SourceString": "连续极限闪避成功·I",
+              "LocalizedString": "连续极限闪避成功·I"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_DodgeCombo_001",
+              "SourceString": "单调的思考。",
+              "LocalizedString": "单调的思考。"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_DodgeCombo_001.Play_Vo_Char_NPC031_DodgeCombo_001",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          },
+          {
+            "ID": "Battle62",
+            "Title": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "file_NPC031_DodgeCombo_002_title",
+              "SourceString": "连续极限闪避成功·II",
+              "LocalizedString": "连续极限闪避成功·II"
+            },
+            "Content": {
+              "TableId": "/Game/Text/ST_File.ST_File",
+              "Key": "NPC031_DodgeCombo_002",
+              "SourceString": "没有其他招式了吗？",
+              "LocalizedString": "没有其他招式了吗？"
+            },
+            "AudioEvent": {
+              "AssetPathName": "/Game/WwiseAudio/Events/Voice/Char/NPC031/Play_Vo_Char_NPC031_DodgeCombo_002.Play_Vo_Char_NPC031_DodgeCombo_002",
+              "SubPathString": ""
+            },
+            "Conditions": []
+          }
+        ],
+        "CharacterPassByAudioEvents": []
+      }
+    }
+  }
+]

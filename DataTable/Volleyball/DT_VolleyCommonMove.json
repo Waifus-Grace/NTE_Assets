@@ -1,0 +1,41 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_VolleyCommonMove",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Volleyball/DT_VolleyCommonMove",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'VolleyCommonMoveRow'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "DoubleCurveCruise": {
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "PreviewImage": {
+          "AssetPathName": "/Game/UI/UI_Icon/item_100/Volleyball_01_100.Volleyball_01_100",
+          "SubPathString": ""
+        }
+      },
+      "SwallowReturn": {
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "PreviewImage": {
+          "AssetPathName": "/Game/UI/UI_Icon/item_100/Volleyball_02_100.Volleyball_02_100",
+          "SubPathString": ""
+        }
+      }
+    }
+  }
+]

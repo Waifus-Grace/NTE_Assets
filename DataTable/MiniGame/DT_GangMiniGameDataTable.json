@@ -1,0 +1,1850 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_GangMiniGameDataTable",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/MiniGame/DT_GangMiniGameDataTable",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'HTGangMiniGameConfig'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "Disco": {
+        "GameType": "EHTGangMiniGameType::Disco",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "9F1656734F0A9AABD35D0189A5EB29CA",
+          "SourceString": "歌舞厅",
+          "LocalizedString": "歌舞厅"
+        },
+        "Description": {
+          "Namespace": "",
+          "Key": "8DA799BD41656828330A10ACF8C043F7",
+          "SourceString": "Disco",
+          "LocalizedString": "Disco"
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": false,
+        "SettlementStatKey": "Score",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "lvqq_level",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "DCD7872340FEFD5AA10BFE88FEABD65B",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "DiscoPractice_1",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 40,
+              "NpcName": {
+                "Namespace": "",
+                "Key": "9C69120746D94ECB27EB29B964426137",
+                "SourceString": "舞王",
+                "LocalizedString": "舞王"
+              },
+              "NpcAvatarID": "1051",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "44C6F72B47FFCB888AEC389CA6290C5C",
+              "SourceString": "普通",
+              "LocalizedString": "普通"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "DiscoPractice_2",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 40,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "D9BE72E54F71F63F6D5ECFB2B2A9D0C1",
+              "SourceString": "困难",
+              "LocalizedString": "困难"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "DiscoPractice_3",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 40,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "D7DB4C004DD4C98214D1878E34AF5203",
+              "SourceString": "大师",
+              "LocalizedString": "大师"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "DiscoPractice_4",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 40,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          }
+        ],
+        "MainWidgetExtensionID": "GangDiscoMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -13190.0,
+            "Y": 13740.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": true,
+        "bSelectDifficultyBeforeMultiplayer": true,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -10680.0,
+            "Y": 13370.0,
+            "Z": 50.0001
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "BigEater": {
+        "GameType": "EHTGangMiniGameType::BigEater",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "F3B3301C490F930B9F94F791883C7D4D",
+          "SourceString": "大胃王",
+          "LocalizedString": "大胃王"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": false,
+        "SettlementStatKey": "None",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "lty_TestMap",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "F02576C0412BA9ACD0E450B9D52E4444",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": {
+              "BigEaterMatchID": "BigEater_Easy",
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "59AB904141CC2D5F67FC70B531CE5FCC",
+              "SourceString": "普通",
+              "LocalizedString": "普通"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": {
+              "BigEaterMatchID": "BigEater_Difficult",
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "4AA784654CE85B9D2A04B3A67DBA0AB1",
+              "SourceString": "困难",
+              "LocalizedString": "困难"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": {
+              "BigEaterMatchID": "BigEater_Difficult",
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          }
+        ],
+        "MainWidgetExtensionID": "GangBigEaterPlayMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 220.0,
+            "Y": -1200.0,
+            "Z": -40.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": false,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "BarDartDuel": {
+        "GameType": "EHTGangMiniGameType::BarDart",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "01117CB6415C133B1DFC1DB0DF94DD11",
+          "SourceString": "飞镖对战",
+          "LocalizedString": "飞镖对战"
+        },
+        "Description": {
+          "Namespace": "",
+          "Key": "DFE6C4F94B13B9D6D20C73994B2A737A",
+          "SourceString": "酒吧对战小游戏：飞镖对战",
+          "LocalizedString": "酒吧对战小游戏：飞镖对战"
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": false,
+        "SettlementStatKey": "None",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "TestMap_zhanghao_wp",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "DCD7872340FEFD5AA10BFE88FEABD65B",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "NpcSkillID": "Rookie",
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "CultureInvariantString": null
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "NpcSkillID": "Amateur",
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "CultureInvariantString": null
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "NpcSkillID": "Veteran",
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "CultureInvariantString": null
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "NpcSkillID": "Master",
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          }
+        ],
+        "MainWidgetExtensionID": "GangBarDartDuelMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 920.0,
+            "Y": 820.0,
+            "Z": 72.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": true,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 950.0,
+            "Y": 1030.0,
+            "Z": 72.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "BarRPSDrinkDuel": {
+        "GameType": "EHTGangMiniGameType::BarRPSDrink",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "A0976C7C4E15F559F2EBF18004FB3C4D",
+          "SourceString": "猜拳喝酒",
+          "LocalizedString": "猜拳喝酒"
+        },
+        "Description": {
+          "Namespace": "",
+          "Key": "6E2BC2F94848E6BB45F6FCACB1770247",
+          "SourceString": "酒吧对战小游戏：石头剪刀布，然后喝酒",
+          "LocalizedString": "酒吧对战小游戏：石头剪刀布，然后喝酒"
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": false,
+        "SettlementStatKey": "None",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "TestMap_zhanghao_wp",
+        "Difficulties": [
+          {
+            "Name": {
+              "CultureInvariantString": null
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "None",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          }
+        ],
+        "MainWidgetExtensionID": "GangBarRPSDrinkMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -472.0,
+            "Y": 865.0,
+            "Z": 100.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": true,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 1.0,
+            "W": 6.123234E-17,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -208.0,
+            "Y": 865.0,
+            "Z": 100.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "BarDice12Duel": {
+        "GameType": "EHTGangMiniGameType::BarDice12",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "B8FE82334DEB04CE596174BFB728E8A0",
+          "SourceString": "凑12点",
+          "LocalizedString": "凑12点"
+        },
+        "Description": {
+          "Namespace": "",
+          "Key": "1A0861B84D98243FAE0422A8BE6A7EFE",
+          "SourceString": "酒吧对战小游戏：掷骰子，凑12点",
+          "LocalizedString": "酒吧对战小游戏：掷骰子，凑12点"
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": false,
+        "SettlementStatKey": "None",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "TestMap_zhanghao_wp",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "DCD7872340FEFD5AA10BFE88FEABD65B",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "None",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          }
+        ],
+        "MainWidgetExtensionID": "GangBarDice12DuelMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 920.0,
+            "Y": 820.0,
+            "Z": 72.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": true,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 950.0,
+            "Y": 1030.0,
+            "Z": 72.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "GymPullUp": {
+        "GameType": "EHTGangMiniGameType::PullUp",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "9A957215401483AA42188980093EF412",
+          "SourceString": "<!>引体向上",
+          "LocalizedString": "<!>引体向上"
+        },
+        "Description": {
+          "Namespace": "",
+          "Key": "6B27DC1A4F5E970ABD23BC89891C6F5E",
+          "SourceString": "<!>引体向上描述",
+          "LocalizedString": "<!>引体向上描述"
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": true,
+        "SettlementStatKey": "None",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": false,
+        "LevelName": "lvqq_level",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "DCD7872340FEFD5AA10BFE88FEABD65B",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "None",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "44C6F72B47FFCB888AEC389CA6290C5C",
+              "SourceString": "普通",
+              "LocalizedString": "普通"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "None",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "D9BE72E54F71F63F6D5ECFB2B2A9D0C1",
+              "SourceString": "困难",
+              "LocalizedString": "困难"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "None",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "D7DB4C004DD4C98214D1878E34AF5203",
+              "SourceString": "大师",
+              "LocalizedString": "大师"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "None",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          }
+        ],
+        "MainWidgetExtensionID": "GymPullUpMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -13190.0,
+            "Y": 13740.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": false,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -15770.0,
+            "Y": 13450.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "Bowling": {
+        "GameType": "EHTGangMiniGameType::Bowling",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "DDC0DE1A4B8B65B52C1E55A5428D2A56",
+          "SourceString": "保龄球",
+          "LocalizedString": "保龄球"
+        },
+        "Description": {
+          "Namespace": "",
+          "Key": "951827894764903F553ECC8A774D96D0",
+          "SourceString": "保龄球对战 玩家 vs NPC",
+          "LocalizedString": "保龄球对战 玩家 vs NPC"
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": true,
+        "SettlementStatKey": "None",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "TestMap_pupil",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "C4EBE980430E799FDAC99F82458E9282",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          }
+        ],
+        "MainWidgetExtensionID": "GangBowlingMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -1539.0,
+            "Y": 1299.0,
+            "Z": 123.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": false,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "BigEater_xswtest": {
+        "GameType": "EHTGangMiniGameType::BigEater",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "6859B9D244D2396DC4CA24B84555B3ED",
+          "SourceString": "大胃王测试",
+          "LocalizedString": "大胃王测试"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": false,
+        "SettlementStatKey": "None",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "TestMap_BigEater_xsw",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "F02576C0412BA9ACD0E450B9D52E4444",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": {
+              "BigEaterMatchID": "BigEater_Easy",
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "59AB904141CC2D5F67FC70B531CE5FCC",
+              "SourceString": "普通",
+              "LocalizedString": "普通"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": {
+              "BigEaterMatchID": "BigEater_Difficult",
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "4AA784654CE85B9D2A04B3A67DBA0AB1",
+              "SourceString": "困难",
+              "LocalizedString": "困难"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": {
+              "BigEaterMatchID": "BigEater_Difficult",
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          }
+        ],
+        "MainWidgetExtensionID": "GangBigEaterPlayMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.707107,
+            "W": 0.707107,
+            "IsNormalized": true,
+            "Size": 1.0000002,
+            "SizeSquared": 1.0000006
+          },
+          "Translation": {
+            "X": 784.42,
+            "Y": -1450.0,
+            "Z": 90.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": false,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "Disco2": {
+        "GameType": "EHTGangMiniGameType::Disco",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "9F1656734F0A9AABD35D0189A5EB29CA",
+          "SourceString": "歌舞厅",
+          "LocalizedString": "歌舞厅"
+        },
+        "Description": {
+          "Namespace": "",
+          "Key": "8DA799BD41656828330A10ACF8C043F7",
+          "SourceString": "Disco",
+          "LocalizedString": "Disco"
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": false,
+        "SettlementStatKey": "None",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "lvqq_level",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "DCD7872340FEFD5AA10BFE88FEABD65B",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "None",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "44C6F72B47FFCB888AEC389CA6290C5C",
+              "SourceString": "普通",
+              "LocalizedString": "普通"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "None",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "D9BE72E54F71F63F6D5ECFB2B2A9D0C1",
+              "SourceString": "困难",
+              "LocalizedString": "困难"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "None",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "D7DB4C004DD4C98214D1878E34AF5203",
+              "SourceString": "大师",
+              "LocalizedString": "大师"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "drop_Mon_EliteMonMaterial_04",
+            "RuleConfig": {
+              "SongId": "None",
+              "NpcSuccessChance": 0.8,
+              "NpcMoveIntervalSeconds": 0.08,
+              "TimeLimitSeconds": 0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          }
+        ],
+        "MainWidgetExtensionID": "GangDiscoMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -13190.0,
+            "Y": 13740.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": true,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -10680.0,
+            "Y": 13370.0,
+            "Z": 50.0001
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "Billiards": {
+        "GameType": "EHTGangMiniGameType::Billiards",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "60D8D33445416C8B422E909ABF5E5C7D",
+          "SourceString": "台球",
+          "LocalizedString": "台球"
+        },
+        "Description": {
+          "Namespace": "",
+          "Key": "EE3BBF1346502516149D0881C80FB9B9",
+          "SourceString": "台球 NPC对战和PVP模式",
+          "LocalizedString": "台球 NPC对战和PVP模式"
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": true,
+        "SettlementStatKey": "None",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "TestMap_Billiards",
+        "Difficulties": [
+          {
+            "Name": {
+              "CultureInvariantString": null
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": {
+              "InteractionNpcID": "Billiards_npc_1",
+              "NpcName": {
+                "Namespace": "",
+                "Key": "FF2C5811451BBA5FDD42579C620C68BE",
+                "SourceString": "测试员",
+                "LocalizedString": "测试员"
+              },
+              "NpcAvatarID": "1074",
+              "NpcAvatarFrameID": "Frame_1003"
+            }
+          }
+        ],
+        "MainWidgetExtensionID": "GangBilliardsMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": -0.0,
+            "Y": 0.0,
+            "Z": -0.707107,
+            "W": 0.707107,
+            "IsNormalized": true,
+            "Size": 1.0000002,
+            "SizeSquared": 1.0000006
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 200.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": true,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "GymSquat": {
+        "GameType": "EHTGangMiniGameType::GymSquat",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "221643C64AB116A7C7EAB0B22826EF79",
+          "SourceString": "健身房-深蹲",
+          "LocalizedString": "健身房-深蹲"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": true,
+        "SettlementStatKey": "GymCommonScore",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "lty_TestMap",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "F02576C0412BA9ACD0E450B9D52E4444",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": null
+          }
+        ],
+        "MainWidgetExtensionID": "GymCommonMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": -39.9999
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": false,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "GymChestFly": {
+        "GameType": "EHTGangMiniGameType::GymChestFly",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "DDE0CCFE46F3B518AE7C5997262CF2C4",
+          "SourceString": "健身房-扩胸运动",
+          "LocalizedString": "健身房-扩胸运动"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": true,
+        "SettlementStatKey": "GymCommonScore",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "lty_TestMap",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "F02576C0412BA9ACD0E450B9D52E4444",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": null
+          }
+        ],
+        "MainWidgetExtensionID": "GymCommonMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 80.0,
+            "Y": -670.0,
+            "Z": -40.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": false,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "GymBike": {
+        "GameType": "EHTGangMiniGameType::GymBike",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "389F9B52416C2F9D82EF53BF4FE20F10",
+          "SourceString": "健身房-动感单车",
+          "LocalizedString": "健身房-动感单车"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": true,
+        "SettlementStatKey": "GymCommonScore",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "lty_TestMap",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "F02576C0412BA9ACD0E450B9D52E4444",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": null
+          }
+        ],
+        "MainWidgetExtensionID": "GymCommonMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": -39.9999
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": false,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "GymTreadmill": {
+        "GameType": "EHTGangMiniGameType::GymTreadmill",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "3C2BC0AB4F25BAA620EC47B4FDBE8D71",
+          "SourceString": "健身房-跑步机",
+          "LocalizedString": "健身房-跑步机"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": true,
+        "SettlementStatKey": "GymCommonScore",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "lty_TestMap",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "F02576C0412BA9ACD0E450B9D52E4444",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": null
+          }
+        ],
+        "MainWidgetExtensionID": "GymCommonMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": -39.9999
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": false,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "ShootingRange": {
+        "GameType": "EHTGangMiniGameType::ShootingRange",
+        "DisplayName": {
+          "Namespace": "",
+          "Key": "613DA3EB4971C521A5EDACA823F1DE84",
+          "SourceString": "靶场",
+          "LocalizedString": "靶场"
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": false,
+        "SettlementStatKey": "None",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "Testmap_liuyang",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "F02576C0412BA9ACD0E450B9D52E4444",
+              "SourceString": "简单",
+              "LocalizedString": "简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": null
+          }
+        ],
+        "MainWidgetExtensionID": "None",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": false,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      },
+      "BaseBall": {
+        "GameType": "EHTGangMiniGameType::BaseBall",
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "RulesText": {
+          "CultureInvariantString": null
+        },
+        "ExtraEntryText": {
+          "Namespace": "",
+          "Key": "0D233BC24288786B622113AF08436934",
+          "SourceString": "<!>排行榜",
+          "LocalizedString": "<!>排行榜"
+        },
+        "ExtraEntryUIClassID": "None",
+        "bAllowClientSettlement": false,
+        "SettlementStatKey": "None",
+        "bHigherStatIsBetter": true,
+        "bShowSettlementRanking": true,
+        "LevelName": "Map_MaruiTest",
+        "Difficulties": [
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "0A71C31145DBB5FF5FF489BF9FF9DB87",
+              "SourceString": "<!>简单",
+              "LocalizedString": "<!>简单"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": {
+              "BaseBallSpeed": 0.0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          },
+          {
+            "Name": {
+              "Namespace": "",
+              "Key": "7C0CD05445F841FC0516518FF061CBBC",
+              "SourceString": "<!>困难",
+              "LocalizedString": "<!>困难"
+            },
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "FirstClearDropID": "None",
+            "RuleConfig": {
+              "BaseBallSpeed": 0.0,
+              "NpcName": {
+                "CultureInvariantString": null
+              },
+              "NpcAvatarID": "None",
+              "NpcAvatarFrameID": "None"
+            }
+          }
+        ],
+        "MainWidgetExtensionID": "GangBaseBallMain",
+        "bBlockOriginalInput": true,
+        "EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 1.0,
+            "W": 8.726646E-09,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 3221.9429,
+            "Y": 4609.622,
+            "Z": 91.50002
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "bSupportsMultiplayer": false,
+        "bSelectDifficultyBeforeMultiplayer": false,
+        "Player2EntryTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      }
+    }
+  }
+]

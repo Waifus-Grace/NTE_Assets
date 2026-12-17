@@ -1,0 +1,56 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_BigEaterMatchConfig",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/BigEater/DT_BigEaterMatchConfig",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'BigEaterMatchConfig'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "BigEater_Easy": {
+        "MatchID": "BigEater_Easy",
+        "Difficulty": "EBigEaterDifficulty::Easy",
+        "MatchTypeTag": {
+          "TagName": "MiniGame.BigEater.MatchType.BigEater"
+        },
+        "duration": 75.0,
+        "NpcID1": "AFei",
+        "NpcID2": "XiaoMan",
+        "NpcID3": "XiaoMei",
+        "PlayFashionID": "None",
+        "FoodGroupID": "BigEater_Default"
+      },
+      "BigEater_Normal": {
+        "MatchID": "BigEater_Normal",
+        "Difficulty": "EBigEaterDifficulty::Normal",
+        "MatchTypeTag": {
+          "TagName": "MiniGame.BigEater.MatchType.BigEater"
+        },
+        "duration": 75.0,
+        "NpcID1": "Ali",
+        "NpcID2": "XiaoMei",
+        "NpcID3": "Tieta",
+        "PlayFashionID": "None",
+        "FoodGroupID": "BonusBurgers"
+      },
+      "BigEater_Difficult": {
+        "MatchID": "BigEater_Difficult",
+        "Difficulty": "EBigEaterDifficulty::Difficult",
+        "MatchTypeTag": {
+          "TagName": "MiniGame.BigEater.MatchType.BigEater"
+        },
+        "duration": 75.0,
+        "NpcID1": "Ali",
+        "NpcID2": "AYe",
+        "NpcID3": "Tieta",
+        "PlayFashionID": "None",
+        "FoodGroupID": "BonusBurgers"
+      }
+    }
+  }
+]

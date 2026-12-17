@@ -503,6 +503,42 @@
           "SubPathString": ""
         },
         "bIgnoreDamageCD": true
+      },
+      "GE_GangSeatRifleShot": {
+        "BaseDamageValue": 0.0,
+        "WorldDamageCoefficientMap": [],
+        "BossCoefficient": 1.0,
+        "BigWorldVehicleDamageCoefficient": 0.05,
+        "TankBattleVehicleDamageCoefficient": 0.05,
+        "Coefficients": [],
+        "Effects": [],
+        "HitNiagaraEffect": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "HitAudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "bIgnoreDamageCD": false
+      },
+      "GE_GangPassengerShot": {
+        "BaseDamageValue": 0.0,
+        "WorldDamageCoefficientMap": [],
+        "BossCoefficient": 1.0,
+        "BigWorldVehicleDamageCoefficient": 0.05,
+        "TankBattleVehicleDamageCoefficient": 0.05,
+        "Coefficients": [],
+        "Effects": [],
+        "HitNiagaraEffect": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "HitAudioEvent": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "bIgnoreDamageCD": false
       }
     }
   }

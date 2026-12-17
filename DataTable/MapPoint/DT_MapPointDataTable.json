@@ -3932,6 +3932,34 @@
         "BelongsFloorArea": "None",
         "floor": 0
       },
+      "HTRoomVolume_11F_Exit": {
+        "Comment": "管理局11f电梯入口（地下到地上的走廊）",
+        "BelongsLevel": "XL_map_bigworld_test",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 3969.2825,
+            "Y": 273577.56,
+            "Z": -3295.5881
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0
+      },
       "Vehicle045": {
         "Comment": "",
         "BelongsLevel": "XL_map_bigworld_test",
@@ -3949,6 +3977,146 @@
             "X": 0.0,
             "Y": 0.0,
             "Z": -400000.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0
+      },
+      "DLC_MainQuestPUKA": {
+        "Comment": "PUKA乐园副本",
+        "BelongsLevel": "XL_map_bigworld_test",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 63460.434,
+            "Y": 151888.1,
+            "Z": 3388.3052
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0
+      },
+      "DLC_Lamp_Story3": {
+        "Comment": "钨丝3",
+        "BelongsLevel": "DLC_Lamp_Story3",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -14.0,
+            "Y": 24239.0,
+            "Z": -964.9999
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0
+      },
+      "DLC_Lamp_Story3_Entry": {
+        "Comment": "钨丝3入口",
+        "BelongsLevel": "DLC_Lamp_Story3",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 56.19607,
+            "Y": 1738.4529,
+            "Z": 489.78867
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0
+      },
+      "DLC_Lamp_Story3_Exit": {
+        "Comment": "钨丝3出口",
+        "BelongsLevel": "XL_map_bigworld_test",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 26180.361,
+            "Y": 120732.195,
+            "Z": 7101.004
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0
+      },
+      "BigWorld_to_Lamp_Story3": {
+        "Comment": "",
+        "BelongsLevel": "XL_map_bigworld_test",
+        "PointTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 26304.25,
+            "Y": 121270.94,
+            "Z": 7225.7563
           },
           "Scale3D": {
             "X": 1.0,

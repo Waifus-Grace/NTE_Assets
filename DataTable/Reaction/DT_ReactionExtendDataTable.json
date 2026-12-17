@@ -513,7 +513,7 @@
           {
             "TargetGEClass": {
               "ObjectName": "BlueprintGeneratedClass'Buff_Reaction_4_new_1070_C'",
-              "ObjectPath": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction4/New/Buff_Reaction_4_new_1070.1"
+              "ObjectPath": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction4/New/Buff_Reaction_4_new_1070.0"
             },
             "ReactionAbilityID": "GA_Mitsuki_Passive1",
             "ConditionArray": [
@@ -711,7 +711,7 @@
             },
             "ReapplyDarkStarGEClass": {
               "ObjectName": "BlueprintGeneratedClass'Buff_Reaction_4_new_C'",
-              "ObjectPath": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction4/New/Buff_Reaction_4_new.1"
+              "ObjectPath": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction4/New/Buff_Reaction_4_new.2"
             },
             "ReactionAbilityID": "GA_BlackBird_Passive_1",
             "ConditionArray": [
@@ -749,7 +749,6 @@
             "DamageIncPerSecond": 0.2,
             "DamageRatioCap": 1.6,
             "DamageCooldownPerTarget": 1.0,
-            "SlomoDurationExtend": 7.0,
             "AutoApplyPresentationGEClass": {
               "ObjectName": "BlueprintGeneratedClass'Buff_Akane_Skill_Passive1_display_C'",
               "ObjectPath": "/Game/Blueprints/Abilities/Player/Ability_057_Akane/Buff/Buff_Akane_Skill_Passive1_display.0"
@@ -815,6 +814,93 @@
         ],
         "Desc": {
           "CultureInvariantString": "队伍中任意角色对目标施加延滞时，曳尔沐会在x秒后对该目标追加一次延滞。该效果每x秒至多触发一次，且通过该效果施加的延滞不会再次触发该效果.每次触发盈蓄为全队提供5%光属性伤害提升，持续3秒，可叠加8层，重复触发延长持续时间"
+        }
+      },
+      "1074": {
+        "Name": {
+          "CultureInvariantString": "Exe"
+        },
+        "ReactionDataArray": [
+          {
+            "ReactionAbilityID": "GA_Exe_Passive_1",
+            "ConditionArray": []
+          }
+        ],
+        "Desc": {
+          "CultureInvariantString": "前台角色获得充能时，后台角色获得等量充能。"
+        }
+      },
+      "1078": {
+        "Name": {
+          "CultureInvariantString": "妮夏"
+        },
+        "ReactionDataArray": [
+          {
+            "DamageBuffClass": {
+              "ObjectName": "BlueprintGeneratedClass'Buff_Nitsa078_Passive1_DamUp_C'",
+              "ObjectPath": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/Buff_Nitsa078_Passive1_DamUp.0"
+            },
+            "FrontDamageGEClass": {
+              "ObjectName": "BlueprintGeneratedClass'GE_Player_Nitsa_Passive1_Damage_C'",
+              "ObjectPath": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/GE_Player_Nitsa_Passive1_Damage.1"
+            },
+            "BackgroundDamageGEClass": {
+              "ObjectName": "BlueprintGeneratedClass'GE_Player_Nitsa_Passive1_1_Damage_C'",
+              "ObjectPath": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/GE_Player_Nitsa_Passive1_1_Damage.1"
+            },
+            "TriggerCooldown": 18.0,
+            "ReactionAbilityID": "GA_Nitsa_Passive_1",
+            "ConditionArray": [
+              {
+                "GEConditionArray": [
+                  {
+                    "ObjectName": "BlueprintGeneratedClass'Buff_Nitsa078_Passive1_C'",
+                    "ObjectPath": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/Buff_Nitsa078_Passive1.0"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "CumulativeDamageRatio": 0.12,
+            "BaseAtkCapRatio": 800.0,
+            "PsycheDamageGEClass": {
+              "ObjectName": "BlueprintGeneratedClass'GE_Reaction_4_new_1042_Damage_C'",
+              "ObjectPath": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction4/New/GE_Reaction_4_new_1042_Damage.1"
+            },
+            "ReapplyDarkStarGEClass": {
+              "ObjectName": "BlueprintGeneratedClass'Buff_Reaction_4_new_C'",
+              "ObjectPath": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction4/New/Buff_Reaction_4_new.2"
+            },
+            "ReactionAbilityID": "GA_Nitsa_Passive_1",
+            "ConditionArray": [
+              {
+                "GEConditionArray": [
+                  {
+                    "ObjectName": "BlueprintGeneratedClass'Buff_Nitsa078_Passive1_C'",
+                    "ObjectPath": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/Buff_Nitsa078_Passive1.0"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "Desc": {
+          "CultureInvariantString": "每次通过QTE触发魂相关反应时，前台角色和妮夏各获得20%魂伤害和心灵伤害加成，持续20秒至多叠加2层。效果有5秒的冷却时间。黯星强化：每个黯星效果结束结算伤害时，前台角色和妮夏各对目标怪物额外造成2次100%角色攻击力的心灵伤害。这个效果对每只怪物有12秒的冷却时间。冷却均受时停影响"
+        }
+      },
+      "1044": {
+        "Name": {
+          "CultureInvariantString": "绘莉"
+        },
+        "ReactionDataArray": [
+          {
+            "ReactionAbilityID": "GA_Eri044_Passive1",
+            "ConditionArray": []
+          }
+        ],
+        "Desc": {
+          "CultureInvariantString": "浊燃造成伤害时，绘莉额外独立获得4点喝彩，每秒至多触发1次。"
         }
       }
     }

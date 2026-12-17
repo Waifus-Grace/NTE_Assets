@@ -1,0 +1,107 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_VolleySpecialMovePractise",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Volleyball/DT_VolleySpecialMovePractise",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'VolleyPractiseItemRow'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "DoubleBall": {
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "PreviewImage": {
+          "AssetPathName": "/Game/UI/UI/Volleyball/icon/PQ_icon_PAOQ.PQ_icon_PAOQ",
+          "SubPathString": ""
+        },
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default"
+      },
+      "CurveBall": {
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "PreviewImage": {
+          "AssetPathName": "/Game/UI/UI/Volleyball/icon/PQ_icon_FAQ.PQ_icon_FAQ",
+          "SubPathString": ""
+        },
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default"
+      },
+      "TeamAttack": {
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "PreviewImage": {
+          "AssetPathName": "/Game/UI/UI/Volleyball/icon/PQ_icon_CHUANQ.PQ_icon_CHUANQ",
+          "SubPathString": ""
+        },
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default"
+      },
+      "NetBall": {
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "PreviewImage": {
+          "AssetPathName": "/Game/UI/UI/Volleyball/icon/YH_UI_PQ_icon_lanw.YH_UI_PQ_icon_lanw",
+          "SubPathString": ""
+        },
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default"
+      },
+      "ShadowBall": {
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "PreviewImage": {
+          "AssetPathName": "/Game/UI/UI/Volleyball/icon/PQ_icon_KOUQ.PQ_icon_KOUQ",
+          "SubPathString": ""
+        },
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default"
+      },
+      "Thunder": {
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "PreviewImage": {
+          "AssetPathName": "/Game/UI/UI/Volleyball/icon/PQ_icon_KOUS.PQ_icon_KOUS",
+          "SubPathString": ""
+        },
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default"
+      },
+      "TimeStop": {
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "PreviewImage": {
+          "AssetPathName": "/Game/UI/UI/Volleyball/icon/PQ_icon_JDZ.PQ_icon_JDZ",
+          "SubPathString": ""
+        },
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default"
+      },
+      "SwallowReturn": {
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "PreviewImage": {
+          "AssetPathName": "/Game/UI/UI/Volleyball/icon/PQ_icon_JIUQ.PQ_icon_JIUQ",
+          "SubPathString": ""
+        },
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default"
+      },
+      "CruiseBall": {
+        "DisplayName": {
+          "CultureInvariantString": null
+        },
+        "PreviewImage": {
+          "AssetPathName": "/Game/UI/UI/Volleyball/icon/PQ_icon_PAOQ.PQ_icon_PAOQ",
+          "SubPathString": ""
+        },
+        "TrainingMode": "EVolleySuperpowerTrainingMode::Default"
+      }
+    }
+  }
+]

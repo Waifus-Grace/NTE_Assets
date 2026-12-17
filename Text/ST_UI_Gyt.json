@@ -1,0 +1,31 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_UI_Gyt",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Text/ST_UI_Gyt",
+    "StringTable": {
+      "TableNamespace": "NewStringTable",
+      "KeysToEntries": {
+        "BicycleRacing_Name": "德沃夏克超级杯赛",
+        "BicycleRacing_Desc": "由德沃夏克家族赞助的海特洛超级杯赛。据了解，是为了纪念乔望尼先生与其爱人的约会骑行而举办的活动，乔望尼先生也想让大众体验他特色骑行情感「路线」。",
+        "BPUI_BicycleRacing_Overview": "赛事总览",
+        "BPUI_BicycleRacing_PerfectPassLabel": "完美通关",
+        "BPUI_BicycleRacing_CoinsLabel": "收集纪念币：",
+        "BPUI_BicycleRacing_RecordLabel1": "最快纪录：",
+        "BPUI_BicycleRacing_RecordLabel2": "最快纪录",
+        "BPUI_BicycleRacing_Prepare": "准备比赛",
+        "BicycleRacing_Condition1_Finish": "<!>限时抵达终点",
+        "BicycleRacing_Condition2_Coins1": "<!>收集20枚纪念币",
+        "BicycleRacing_Condition3_Coins2": "<!>收集30枚纪念币",
+        "BicycleRacing_Race1_Name": "环蓝羽鸦骑行线",
+        "BicycleRacing_Race2_Name": "金花路骑行线",
+        "BicycleRacing_Race3_Name": "维拉尔角骑行线",
+        "BicycleRacing_Race4_Name": "<!>赛道4",
+        "BicycleRacing_Race5_Name": "<!>赛道5"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

@@ -88505,7 +88505,7 @@
         "MiniMapRotateAngle": 0.0,
         "MiniMapRenderScaleData": {
           "MinViewFieldWidth": 0.0,
-          "MaxViewFieldWidth": 16000.0
+          "MaxViewFieldWidth": 23000.0
         },
         "BigMapRenderScaleData": {
           "MinViewFieldWidth": 59000.0,
@@ -152319,6 +152319,363 @@
           "MaxViewFieldWidth": 220000.0
         },
         "bUseRadar": true
+      },
+      "testmap_sjm_br_WP": {
+        "bGatherInShipping": false,
+        "bShowMiniMap": true,
+        "MiniMapBackgroundRenderData": {
+          "BackgroundRenderRule": {
+            "BackgroundTileDatas": [
+              {
+                "ZoomRange": {
+                  "LowerBound": {
+                    "Type": "ERangeBoundTypes::Inclusive",
+                    "Value": 0.0
+                  },
+                  "UpperBound": {
+                    "Type": "ERangeBoundTypes::Inclusive",
+                    "Value": 1.0
+                  }
+                },
+                "TileCountX": 1,
+                "TileCountY": 1,
+                "TileImageDatas": [
+                  {
+                    "TileImage": {
+                      "AssetPathName": "",
+                      "SubPathString": ""
+                    },
+                    "TileColor": {
+                      "R": 0.005605,
+                      "G": 0.005605,
+                      "B": 0.006049,
+                      "A": 1.0,
+                      "Hex": "111112"
+                    }
+                  }
+                ]
+              }
+            ],
+            "BackgroundTileDatasMobile": [],
+            "BlendMode": "EBlendMode::BLEND_Masked"
+          },
+          "ThumbnailImage": {
+            "AssetPathName": "/Engine/EngineResources/Black.Black",
+            "SubPathString": ""
+          },
+          "MiniMapCenterLocation": {
+            "X": 13000.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "MiniMapEdgeSize": {
+            "X": 32000.0,
+            "Y": 32000.0,
+            "Z": 1.0
+          }
+        },
+        "BigMapBackgroundRenderData": {
+          "BackgroundRenderRule": {
+            "BackgroundTileDatas": [],
+            "BackgroundTileDatasMobile": [],
+            "BlendMode": "EBlendMode::BLEND_Masked"
+          },
+          "ThumbnailImage": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "MiniMapCenterLocation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "MiniMapEdgeSize": {
+            "X": 1000.0,
+            "Y": 1000.0,
+            "Z": 1.0
+          }
+        },
+        "ExploreBackgroundRenderData": {
+          "BackgroundRenderRule": {
+            "BackgroundTileDatas": [],
+            "BackgroundTileDatasMobile": [],
+            "BlendMode": "EBlendMode::BLEND_Masked"
+          },
+          "ThumbnailImage": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "MiniMapCenterLocation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "MiniMapEdgeSize": {
+            "X": 1000.0,
+            "Y": 1000.0,
+            "Z": 1.0
+          }
+        },
+        "bShowFog": false,
+        "bCanAddCustomMarkIcon": false,
+        "DisplayPointZeroMappingWorldLocation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "DisplaySizeMapping": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MiniMapRotateAngle": 0.0,
+        "MiniMapRenderScaleData": {
+          "MinViewFieldWidth": 2000.0,
+          "MaxViewFieldWidth": 5000.0
+        },
+        "BigMapRenderScaleData": {
+          "MinViewFieldWidth": 10000.0,
+          "MaxViewFieldWidth": 40000.0
+        },
+        "bUseRadar": true
+      },
+      "DLC_BossRush_FB": {
+        "bGatherInShipping": false,
+        "bShowMiniMap": true,
+        "MiniMapBackgroundRenderData": {
+          "BackgroundRenderRule": {
+            "BackgroundTileDatas": [
+              {
+                "ZoomRange": {
+                  "LowerBound": {
+                    "Type": "ERangeBoundTypes::Inclusive",
+                    "Value": 0.0
+                  },
+                  "UpperBound": {
+                    "Type": "ERangeBoundTypes::Inclusive",
+                    "Value": 1.0
+                  }
+                },
+                "TileCountX": 1,
+                "TileCountY": 1,
+                "TileImageDatas": [
+                  {
+                    "TileImage": {
+                      "AssetPathName": "/Game/UI/UI/minimap/bigmap_total.bigmap_total",
+                      "SubPathString": ""
+                    },
+                    "TileColor": {
+                      "R": 0.0,
+                      "G": 0.0,
+                      "B": 0.0,
+                      "A": 0.0,
+                      "Hex": "000000"
+                    }
+                  }
+                ]
+              }
+            ],
+            "BackgroundTileDatasMobile": [],
+            "BlendMode": "EBlendMode::BLEND_Masked"
+          },
+          "ThumbnailImage": {
+            "AssetPathName": "/Game/UI/UI/minimap/bigmap_total.bigmap_total",
+            "SubPathString": ""
+          },
+          "MiniMapCenterLocation": {
+            "X": 202644.08,
+            "Y": -33926.07,
+            "Z": 3746.9526
+          },
+          "MiniMapEdgeSize": {
+            "X": 200000.0,
+            "Y": 200000.0,
+            "Z": 1.0
+          }
+        },
+        "BigMapBackgroundRenderData": {
+          "BackgroundRenderRule": {
+            "BackgroundTileDatas": [],
+            "BackgroundTileDatasMobile": [],
+            "BlendMode": "EBlendMode::BLEND_Masked"
+          },
+          "ThumbnailImage": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "MiniMapCenterLocation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "MiniMapEdgeSize": {
+            "X": 1000.0,
+            "Y": 1000.0,
+            "Z": 1.0
+          }
+        },
+        "ExploreBackgroundRenderData": {
+          "BackgroundRenderRule": {
+            "BackgroundTileDatas": [],
+            "BackgroundTileDatasMobile": [],
+            "BlendMode": "EBlendMode::BLEND_Masked"
+          },
+          "ThumbnailImage": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "MiniMapCenterLocation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "MiniMapEdgeSize": {
+            "X": 1000.0,
+            "Y": 1000.0,
+            "Z": 1.0
+          }
+        },
+        "bShowFog": true,
+        "bCanAddCustomMarkIcon": false,
+        "DisplayPointZeroMappingWorldLocation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "DisplaySizeMapping": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MiniMapRotateAngle": 0.0,
+        "MiniMapRenderScaleData": {
+          "MinViewFieldWidth": 0.0,
+          "MaxViewFieldWidth": 1.0
+        },
+        "BigMapRenderScaleData": {
+          "MinViewFieldWidth": 0.0,
+          "MaxViewFieldWidth": 0.0
+        },
+        "bUseRadar": false
+      },
+      "DLC_HeiYu_Week": {
+        "bGatherInShipping": false,
+        "bShowMiniMap": true,
+        "MiniMapBackgroundRenderData": {
+          "BackgroundRenderRule": {
+            "BackgroundTileDatas": [
+              {
+                "ZoomRange": {
+                  "LowerBound": {
+                    "Type": "ERangeBoundTypes::Inclusive",
+                    "Value": 0.0
+                  },
+                  "UpperBound": {
+                    "Type": "ERangeBoundTypes::Inclusive",
+                    "Value": 1.0
+                  }
+                },
+                "TileCountX": 1,
+                "TileCountY": 1,
+                "TileImageDatas": [
+                  {
+                    "TileImage": {
+                      "AssetPathName": "/Game/UI/UI/minimap/bigmap_total.bigmap_total",
+                      "SubPathString": ""
+                    },
+                    "TileColor": {
+                      "R": 0.0,
+                      "G": 0.0,
+                      "B": 0.0,
+                      "A": 0.0,
+                      "Hex": "000000"
+                    }
+                  }
+                ]
+              }
+            ],
+            "BackgroundTileDatasMobile": [],
+            "BlendMode": "EBlendMode::BLEND_Masked"
+          },
+          "ThumbnailImage": {
+            "AssetPathName": "/Game/UI/UI/minimap/bigmap_total.bigmap_total",
+            "SubPathString": ""
+          },
+          "MiniMapCenterLocation": {
+            "X": 191893.0,
+            "Y": -42945.703,
+            "Z": 31820.066
+          },
+          "MiniMapEdgeSize": {
+            "X": 200000.0,
+            "Y": 200000.0,
+            "Z": 1.0
+          }
+        },
+        "BigMapBackgroundRenderData": {
+          "BackgroundRenderRule": {
+            "BackgroundTileDatas": [],
+            "BackgroundTileDatasMobile": [],
+            "BlendMode": "EBlendMode::BLEND_Masked"
+          },
+          "ThumbnailImage": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "MiniMapCenterLocation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "MiniMapEdgeSize": {
+            "X": 1000.0,
+            "Y": 1000.0,
+            "Z": 1.0
+          }
+        },
+        "ExploreBackgroundRenderData": {
+          "BackgroundRenderRule": {
+            "BackgroundTileDatas": [],
+            "BackgroundTileDatasMobile": [],
+            "BlendMode": "EBlendMode::BLEND_Masked"
+          },
+          "ThumbnailImage": {
+            "AssetPathName": "",
+            "SubPathString": ""
+          },
+          "MiniMapCenterLocation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "MiniMapEdgeSize": {
+            "X": 1000.0,
+            "Y": 1000.0,
+            "Z": 1.0
+          }
+        },
+        "bShowFog": true,
+        "bCanAddCustomMarkIcon": false,
+        "DisplayPointZeroMappingWorldLocation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        },
+        "DisplaySizeMapping": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        },
+        "MiniMapRotateAngle": 0.0,
+        "MiniMapRenderScaleData": {
+          "MinViewFieldWidth": 0.0,
+          "MaxViewFieldWidth": 1.0
+        },
+        "BigMapRenderScaleData": {
+          "MinViewFieldWidth": 0.0,
+          "MaxViewFieldWidth": 0.0
+        },
+        "bUseRadar": false
       }
     }
   }

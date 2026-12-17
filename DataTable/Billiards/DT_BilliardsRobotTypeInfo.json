@@ -1,0 +1,73 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_BilliardsRobotTypeInfo",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Billiards/DT_BilliardsRobotTypeInfo",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'BilliardsRobotTypeInfo'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "1": {
+        "RobotType": "EBilliardsRobotType::Rookie",
+        "AimingError": 1.8,
+        "PowerNoise": 0.05,
+        "MaxCutAngle": 70.0,
+        "MaxDistance": 420.0,
+        "CandidateSize": 3,
+        "ScoreJitter": 0.18,
+        "DefendThreshold": 0.3,
+        "PositionWeight": 0.35,
+        "FoulRate": 0.05,
+        "FullPowerDistance": 500.0,
+        "CueTravelScale": 100.0
+      },
+      "2": {
+        "RobotType": "EBilliardsRobotType::Normal",
+        "AimingError": 1.8,
+        "PowerNoise": 0.05,
+        "MaxCutAngle": 70.0,
+        "MaxDistance": 420.0,
+        "CandidateSize": 3,
+        "ScoreJitter": 0.18,
+        "DefendThreshold": 0.3,
+        "PositionWeight": 0.35,
+        "FoulRate": 0.05,
+        "FullPowerDistance": 500.0,
+        "CueTravelScale": 100.0
+      },
+      "3": {
+        "RobotType": "EBilliardsRobotType::Expert",
+        "AimingError": 1.8,
+        "PowerNoise": 0.05,
+        "MaxCutAngle": 70.0,
+        "MaxDistance": 420.0,
+        "CandidateSize": 3,
+        "ScoreJitter": 0.18,
+        "DefendThreshold": 0.3,
+        "PositionWeight": 0.35,
+        "FoulRate": 0.05,
+        "FullPowerDistance": 500.0,
+        "CueTravelScale": 100.0
+      },
+      "4": {
+        "RobotType": "EBilliardsRobotType::Master",
+        "AimingError": 1.8,
+        "PowerNoise": 0.05,
+        "MaxCutAngle": 70.0,
+        "MaxDistance": 420.0,
+        "CandidateSize": 3,
+        "ScoreJitter": 0.18,
+        "DefendThreshold": 0.3,
+        "PositionWeight": 0.35,
+        "FoulRate": 0.05,
+        "FullPowerDistance": 500.0,
+        "CueTravelScale": 100.0
+      }
+    }
+  }
+]

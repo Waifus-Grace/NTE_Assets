@@ -1,0 +1,281 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "1044AwakenEffect",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Character/Awaken/1044AwakenEffect",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'CharacterAwakenEffectData'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "1044": {
+        "AwakenEffectStructList": [
+          {
+            "EffectID": "Effect1",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star1_name",
+              "SourceString": "序幕：很久很久以前",
+              "LocalizedString": "序幕：很久很久以前"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1044_1.1044_1",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Upgrade/Level1/Buff_Ellie044_Level1.Buff_Ellie044_Level1_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star1_des",
+              "SourceString": "<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>存续期间，持有者伤害增加<NumGreen>20%</>。",
+              "LocalizedString": "<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>存续期间，持有者伤害增加<NumGreen>20%</>。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect2",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star2_name",
+              "SourceString": "第一幕：孤独的国度",
+              "LocalizedString": "第一幕：孤独的国度"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1044_2.1044_2",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Upgrade/Level2/Buff_Ellie044_Level2.Buff_Ellie044_Level2_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star2_des",
+              "SourceString": "为自身提供<NumGreen>36%</>治疗加成；<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>存续期间，每隔<NumGreen>2</>秒，按档位为全队角色回复<NumGreen>2%</>/<NumGreen>2.5%</>/<NumGreen>3%</>/<NumGreen>3.5%</>生命值，并为处于<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>的角色额外回复<NumGreen>1%</>/<NumGreen>1.25%</>/<NumGreen>1.5%</>/<NumGreen>1.75%</>生命值。",
+              "LocalizedString": "为自身提供<NumGreen>36%</>治疗加成；<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>存续期间，每隔<NumGreen>2</>秒，按档位为全队角色回复<NumGreen>2%</>/<NumGreen>2.5%</>/<NumGreen>3%</>/<NumGreen>3.5%</>生命值，并为处于<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>的角色额外回复<NumGreen>1%</>/<NumGreen>1.25%</>/<NumGreen>1.5%</>/<NumGreen>1.75%</>生命值。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect3",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star3_name",
+              "SourceString": "幕间：被遗忘的故事",
+              "LocalizedString": "幕间：被遗忘的故事"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1044_3.1044_3",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Upgrade/Level3/Buff_Ellie044_Level3.Buff_Ellie044_Level3_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star3_des",
+              "SourceString": "绘莉处于后台时，每隔<NumGreen>1</>秒获得<NumGreen>5</>点<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_Cheers\">「喝彩」</>。",
+              "LocalizedString": "绘莉处于后台时，每隔<NumGreen>1</>秒获得<NumGreen>5</>点<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_Cheers\">「喝彩」</>。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect4",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star4_name",
+              "SourceString": "第二幕：讲故事的人",
+              "LocalizedString": "第二幕：讲故事的人"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1044_4.1044_4",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Upgrade/Level4/Buff_Ellie044_Level4.Buff_Ellie044_Level4_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star4_des",
+              "SourceString": "<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpreadDamage\">「提线剧场」</>伤害系数从 <NumGreen>2</>/<NumGreen>4</>/<NumGreen>6</>/<NumGreen>8%</> 提升至 <NumGreen>3</>/<NumGreen>6</>/<NumGreen>9</>/<NumGreen>12%</>。",
+              "LocalizedString": "<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpreadDamage\">「提线剧场」</>伤害系数从 <NumGreen>2</>/<NumGreen>4</>/<NumGreen>6</>/<NumGreen>8%</> 提升至 <NumGreen>3</>/<NumGreen>6</>/<NumGreen>9</>/<NumGreen>12%</>。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect5",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star5_name",
+              "SourceString": "第三幕：繁花的合唱",
+              "LocalizedString": "第三幕：繁花的合唱"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1044_5.1044_5",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Upgrade/Level5/Buff_Ellie044_Level5.Buff_Ellie044_Level5_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star5_des",
+              "SourceString": "「极轨终结：提线者之舞」造成的伤害提升<NumGreen>30%</>。\n释放「变轨技能：幕间曲」后，可立即释放「极轨终结：提线者之舞」。该效果不为队友的极轨终结技能提供充能，且<NumGreen>16</>秒内至多触发<NumGreen>1</>次。",
+              "LocalizedString": "「极轨终结：提线者之舞」造成的伤害提升<NumGreen>30%</>。\n释放「变轨技能：幕间曲」后，可立即释放「极轨终结：提线者之舞」。该效果不为队友的极轨终结技能提供充能，且<NumGreen>16</>秒内至多触发<NumGreen>1</>次。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "Effect6",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star6_name",
+              "SourceString": "尾声：从此幸福永久",
+              "LocalizedString": "尾声：从此幸福永久"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1044_6.1044_6",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Upgrade/Level6/Buff_Ellie044_Level6.Buff_Ellie044_Level6_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Effect",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_star6_des",
+              "SourceString": "<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>存续期间，<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_Actors\">「聚光」</>目标死亡时，会将<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_Actors\">「聚光」</>标记传递给附近的一名未被标记的敌人，并将<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_Actors\">「聚光」</>的持续时间刷新至<NumGreen>20</>秒。通过该方式传递的<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_Actors\">「聚光」</>标记无法再次传递。",
+              "LocalizedString": "<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>存续期间，<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_Actors\">「聚光」</>目标死亡时，会将<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_Actors\">「聚光」</>标记传递给附近的一名未被标记的敌人，并将<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_Actors\">「聚光」</>的持续时间刷新至<NumGreen>20</>秒。通过该方式传递的<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_Actors\">「聚光」</>标记无法再次传递。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "resonance_3",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_starExtra1_name",
+              "SourceString": "我们是构成梦的材料",
+              "LocalizedString": "我们是构成梦的材料"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1009_2.1009_2",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "SkillName": "GA_Eri044_Melee",
+                "SkillLevel": 1
+              },
+              {
+                "SkillName": "GA_Eri044_Skill",
+                "SkillLevel": 1
+              },
+              {
+                "SkillName": "GA_Eri044_UltraSkill",
+                "SkillLevel": 1
+              },
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Upgrade/LevelExtra/Buff_Ellie044_LevelExtra1.Buff_Ellie044_LevelExtra1_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Resonance",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_starExtra1_des",
+              "SourceString": "「普通攻击：牵丝」「变轨技能：幕间曲」「极轨终结：提线者之舞」的技能等级提升<NumGreen>1</>级。\r\n<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpreadDamage\">「提线剧场」</>的伤害上限提升至绘莉自身基础攻击力的<NumGreen>10000%</>。\r\n可记录的伤害类型扩展至所有伤害类型（不包含结算伤害），但<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpreadDamage\">「提线剧场」</>自身造成的<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpreadDamage\">「提线伤害」</>仍不参与记录，沿用当前伤害公式。\r\n入战后，为绘莉自身提供<NumGreen>300%</>治疗加成，持续<NumGreen>20</>秒。该效果冷却时间为<NumGreen>10</>分钟。",
+              "LocalizedString": "「普通攻击：牵丝」「变轨技能：幕间曲」「极轨终结：提线者之舞」的技能等级提升<NumGreen>1</>级。\r\n<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpreadDamage\">「提线剧场」</>的伤害上限提升至绘莉自身基础攻击力的<NumGreen>10000%</>。\r\n可记录的伤害类型扩展至所有伤害类型（不包含结算伤害），但<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpreadDamage\">「提线剧场」</>自身造成的<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpreadDamage\">「提线伤害」</>仍不参与记录，沿用当前伤害公式。\r\n入战后，为绘莉自身提供<NumGreen>300%</>治疗加成，持续<NumGreen>20</>秒。该效果冷却时间为<NumGreen>10</>分钟。"
+            },
+            "GEIdArray": []
+          },
+          {
+            "EffectID": "resonance_6",
+            "AwakenUnlockQuest": "None",
+            "Title": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_starExtra2_name",
+              "SourceString": "整个世界是一座舞台",
+              "LocalizedString": "整个世界是一座舞台"
+            },
+            "AwakenIcon": {
+              "AssetPathName": "/Game/UI/UI/player/YH_UI_juexingICON/1009_2.1009_2",
+              "SubPathString": ""
+            },
+            "ModifyDataList": [
+              {
+                "Buff": {
+                  "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Upgrade/LevelExtra/Buff_Ellie044_LevelExtra2.Buff_Ellie044_LevelExtra2_C",
+                  "SubPathString": ""
+                },
+                "bReliveNeedAddAgain": false
+              }
+            ],
+            "AwakenType": "EAwakenEffect::Awaken_Resonance",
+            "Desc": {
+              "TableId": "/Game/Text/PlayerSkillDes/Ellie_SkillDes.Ellie_SkillDes",
+              "Key": "GA_Ellie_starExtra2_des",
+              "SourceString": "「变轨技能：幕间曲」和「极轨终结：提线者之舞」的最后一击暴击伤害提高<NumGreen>100%</>。\n<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_ChangeScene\">「换幕」</>效果可由当前处于<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>的角色触发。\n<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>存续期间，可随当前主控角色切换无限次传递。",
+              "LocalizedString": "「变轨技能：幕间曲」和「极轨终结：提线者之舞」的最后一击暴击伤害提高<NumGreen>100%</>。\n<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_ChangeScene\">「换幕」</>效果可由当前处于<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>的角色触发。\n<hot textstyle=\"TextEXPL\" param=\"nouns&Ellie_SpotLight\">「高光时刻」</>存续期间，可随当前主控角色切换无限次传递。"
+            },
+            "GEIdArray": []
+          }
+        ]
+      }
+    }
+  }
+]

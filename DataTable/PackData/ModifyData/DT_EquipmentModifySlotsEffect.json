@@ -297,6 +297,28 @@
             "SortKey": 0
           }
         ]
+      },
+      "SlotsEffect_nitsa": {
+        "ConditionArray": [],
+        "ModifyData": [
+          {
+            "PropName": "AtkUp",
+            "PropValue": 0.075,
+            "ModifierOp": "EModifyModOp::MODIFY_MODOP_ADDITIVE",
+            "SortKey": 0
+          }
+        ]
+      },
+      "SlotsEffect_ellie": {
+        "ConditionArray": [],
+        "ModifyData": [
+          {
+            "PropName": "HPMaxUp",
+            "PropValue": 0.1,
+            "ModifierOp": "EModifyModOp::MODIFY_MODOP_ADDITIVE",
+            "SortKey": 0
+          }
+        ]
       }
     }
   }

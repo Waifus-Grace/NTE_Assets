@@ -1,0 +1,31 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_Bowling",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Text/ST_Bowling",
+    "StringTable": {
+      "TableNamespace": "ST_Bowling",
+      "KeysToEntries": {
+        "Preparing": "准备中",
+        "Legend": "每轮：投球记录 | 累计分　（– 表示尚未确定）",
+        "Controls": "A / D 或左摇杆：站位　← / → 或右摇杆：方向\n按住空格或手柄底部键蓄力，松开发球",
+        "Charge": "蓄力",
+        "Frame": "第 {0} 轮",
+        "PlayerFrame": "玩家 {0}",
+        "NpcFrame": "对手 {0}",
+        "Direction": "方向：{0}°",
+        "FrameResult": "{0}  |  {1}",
+        "Paused": "比赛暂停",
+        "Finished": "比赛结束",
+        "Player": "玩家",
+        "Npc": "对手",
+        "CurrentTurn": "第 {0} 轮  ·  {1}回合",
+        "Strike": "{0}  全中！",
+        "Spare": "{0}  补中！"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

@@ -11,6 +11,286 @@
         "ObjectPath": "/Script/HTGame"
       }
     },
-    "Rows": {}
+    "Rows": {
+      "Buff_RecoverReducation": {
+        "BuffTitle": {
+          "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
+          "Key": "Buff_RecoverReducation",
+          "SourceString": "<Orange>疾病</>：每层降低1%回血量",
+          "LocalizedString": "<Orange>疾病</>：每层降低1%回血量"
+        },
+        "BuffIcon": {
+          "AssetPathName": "/Game/UI/UI/Activity/StowageTussle/YH_UI_icon_debuff_jb.YH_UI_icon_debuff_jb",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": false,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_RecoverReducation_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_RecoverReducation.1"
+        },
+        "bCanBuffStack": true
+      },
+      "Buff_BeDamaged_Reduction": {
+        "BuffTitle": {
+          "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
+          "Key": "Buff_BeDamaged_Reduction",
+          "SourceString": "<Orange>减伤</>：每层减伤使受到的伤害减少1%",
+          "LocalizedString": "<Orange>减伤</>：每层减伤使受到的伤害减少1%"
+        },
+        "BuffIcon": {
+          "AssetPathName": "/Game/UI/UI/Activity/StowageTussle/YH_UI_icon_buff_js.YH_UI_icon_buff_js",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": true,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_BeDamaged_Reduction_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_BeDamaged_Reduction.1"
+        },
+        "bCanBuffStack": true
+      },
+      "Buff_Damage_Up": {
+        "BuffTitle": {
+          "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
+          "Key": "Buff_Damage_Up",
+          "SourceString": "<Orange>强化</>：每层强化使造成的伤害增加1%",
+          "LocalizedString": "<Orange>强化</>：每层强化使造成的伤害增加1%"
+        },
+        "BuffIcon": {
+          "AssetPathName": "/Game/UI/UI/Activity/StowageTussle/YH_UI_icon_buff_qh.YH_UI_icon_buff_qh",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": true,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_Damage_Up_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Damage_Up.1"
+        },
+        "bCanBuffStack": true
+      },
+      "Buff_HP_Steal": {
+        "BuffTitle": {
+          "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
+          "Key": "Buff_HP_Steal",
+          "SourceString": "<Orange>吸血</>：每层吸血可在造成伤害后恢复1%所造成伤害的血量",
+          "LocalizedString": "<Orange>吸血</>：每层吸血可在造成伤害后恢复1%所造成伤害的血量"
+        },
+        "BuffIcon": {
+          "AssetPathName": "/Game/UI/UI/Activity/StowageTussle/YH_UI_icon_buff_xx.YH_UI_icon_buff_xx",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": true,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_HP_Steal_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_HP_Steal.1"
+        },
+        "bCanBuffStack": true
+      },
+      "Buff_Thorns": {
+        "BuffTitle": {
+          "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
+          "Key": "Buff_Thorns",
+          "SourceString": "<Orange>荆棘</>：受到攻击时，每层荆棘对攻击者造成1点固定伤害",
+          "LocalizedString": "<Orange>荆棘</>：受到攻击时，每层荆棘对攻击者造成1点固定伤害"
+        },
+        "BuffIcon": {
+          "AssetPathName": "/Game/UI/UI/Activity/StowageTussle/YH_UI_icon_buff_jj.YH_UI_icon_buff_jj",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": true,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_Thorns_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Thorns.1"
+        },
+        "bCanBuffStack": true
+      },
+      "Buff_BeDamaged_UP": {
+        "BuffTitle": {
+          "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
+          "Key": "Buff_BeDamaged_UP",
+          "SourceString": "<Orange>易伤</>：每层易伤使受到的伤害增加1%",
+          "LocalizedString": "<Orange>易伤</>：每层易伤使受到的伤害增加1%"
+        },
+        "BuffIcon": {
+          "AssetPathName": "/Game/UI/UI/Activity/StowageTussle/YH_UI_icon_debuff_ys.YH_UI_icon_debuff_ys",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": false,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_BeDamaged_UP_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_BeDamaged_UP.1"
+        },
+        "bCanBuffStack": true
+      },
+      "Buff_Damage_Reducation": {
+        "BuffTitle": {
+          "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
+          "Key": "Buff_Damage_Reducation",
+          "SourceString": "<Orange>虚弱</>：每层虚弱使造成的伤害减少1%",
+          "LocalizedString": "<Orange>虚弱</>：每层虚弱使造成的伤害减少1%"
+        },
+        "BuffIcon": {
+          "AssetPathName": "/Game/UI/UI/Activity/StowageTussle/YH_UI_icon_debuff_xr.YH_UI_icon_debuff_xr",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": false,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_Damage_Reducation_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Damage_Reducation.1"
+        },
+        "bCanBuffStack": true
+      },
+      "Buff_Poison": {
+        "BuffTitle": {
+          "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
+          "Key": "Buff_Poison",
+          "SourceString": "<Orange>中毒</>：每层中毒每秒对目标造成1点固定伤害",
+          "LocalizedString": "<Orange>中毒</>：每层中毒每秒对目标造成1点固定伤害"
+        },
+        "BuffIcon": {
+          "AssetPathName": "/Game/UI/UI/Activity/StowageTussle/YH_UI_icon_debuff_zd.YH_UI_icon_debuff_zd",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
+          "Key": "Buff_Poison",
+          "SourceString": "<Orange>中毒</>：每层中毒每秒对目标造成1点固定伤害",
+          "LocalizedString": "<Orange>中毒</>：每层中毒每秒对目标造成1点固定伤害"
+        },
+        "bGainBuff": false,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_Poison_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Poison.1"
+        },
+        "bCanBuffStack": true
+      },
+      "Buff_Reaction_1_Bag": {
+        "BuffTitle": {
+          "CultureInvariantString": null
+        },
+        "BuffIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": true,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_Reaction_1_Bag_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_1_Bag.0"
+        },
+        "bCanBuffStack": false
+      },
+      "Buff_Reaction_2_Bag": {
+        "BuffTitle": {
+          "CultureInvariantString": null
+        },
+        "BuffIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": false,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_Reaction_2_Bag_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_2_Bag.0"
+        },
+        "bCanBuffStack": false
+      },
+      "Buff_Reaction_3_Bag": {
+        "BuffTitle": {
+          "CultureInvariantString": null
+        },
+        "BuffIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": false,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_Reaction_3_Bag_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_3_Bag.0"
+        },
+        "bCanBuffStack": false
+      },
+      "Buff_Reaction_4_Bag": {
+        "BuffTitle": {
+          "CultureInvariantString": null
+        },
+        "BuffIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": false,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_Reaction_4_Bag_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_4_Bag.0"
+        },
+        "bCanBuffStack": false
+      },
+      "Buff_Reaction_5_Bag": {
+        "BuffTitle": {
+          "CultureInvariantString": null
+        },
+        "BuffIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": false,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_Reaction_5_Bag_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_5_Bag.0"
+        },
+        "bCanBuffStack": false
+      },
+      "Buff_Reaction_6_Bag": {
+        "BuffTitle": {
+          "CultureInvariantString": null
+        },
+        "BuffIcon": {
+          "AssetPathName": "",
+          "SubPathString": ""
+        },
+        "BuffDescription": {
+          "CultureInvariantString": null
+        },
+        "bGainBuff": false,
+        "BuffEffect": {
+          "ObjectName": "BlueprintGeneratedClass'Buff_Reaction_6_Bag_C'",
+          "ObjectPath": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_6_Bag.0"
+        },
+        "bCanBuffStack": false
+      }
+    }
   }
 ]

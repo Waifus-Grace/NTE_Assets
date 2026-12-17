@@ -1,0 +1,564 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_BigEaterNpcConfig",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/BigEater/DT_BigEaterNpcConfig",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'BigEaterNpcConfig'",
+        "ObjectPath": "/Script/HTGame"
+      },
+      "ImportKeyField": "RowName"
+    },
+    "Rows": {
+      "Ali": {
+        "Name": "<!>猛冲·阿力",
+        "NpcActorClass": {
+          "ObjectName": "BlueprintGeneratedClass'BP_BigEaterNpc_C'",
+          "ObjectPath": "/Game/Blueprints/Actors/BigEater/BP_BigEaterNpc.0"
+        },
+        "AnimSet": {
+          "IdleLoopMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMontages": [
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+            },
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_end_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_end_Montage.0"
+            }
+          ],
+          "ChokeMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "VomitMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "ColaMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMinInterval": 0.3,
+          "EatPlayRateInBonus": 1.35,
+          "ChokeWarnRatio": 0.6,
+          "ChokeDangerRatio": 0.85,
+          "ColaDetectDropValue": 30.0
+        },
+        "RelativeTransform": {
+          "Rotation": {
+            "X": -0.0,
+            "Y": 0.0,
+            "Z": -0.70710677,
+            "W": 0.70710677,
+            "IsNormalized": true,
+            "Size": 0.99999994,
+            "SizeSquared": 0.99999994
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 90.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "EatRate": 1.85,
+        "RandomEatDelay": 0.0,
+        "EatSlowDelay": 30.0,
+        "EatSlowRatio": 0.55,
+        "MaxStomach": 200.0,
+        "NpcStomachReduceSpeed": 0.0,
+        "NpcChokeReduceSpeed": 14.0,
+        "BonusEatRate": 2.5,
+        "NpcVomitDuration": 2.4,
+        "ColaThreshold": 75.0,
+        "ColaChance": 0.35,
+        "NpcChokeGain": 16.0,
+        "FoodWeights": [
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          }
+        ]
+      },
+      "XiaoMei": {
+        "Name": "<!>稳健·小梅",
+        "NpcActorClass": {
+          "ObjectName": "BlueprintGeneratedClass'BP_BigEaterNpc_C'",
+          "ObjectPath": "/Game/Blueprints/Actors/BigEater/BP_BigEaterNpc.0"
+        },
+        "AnimSet": {
+          "IdleLoopMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMontages": [
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+            },
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_end_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_end_Montage.0"
+            }
+          ],
+          "ChokeMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "VomitMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "ColaMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMinInterval": 0.3,
+          "EatPlayRateInBonus": 1.35,
+          "ChokeWarnRatio": 0.6,
+          "ChokeDangerRatio": 0.85,
+          "ColaDetectDropValue": 30.0
+        },
+        "RelativeTransform": {
+          "Rotation": {
+            "X": -0.0,
+            "Y": 0.0,
+            "Z": -0.707107,
+            "W": 0.707107,
+            "IsNormalized": true,
+            "Size": 1.0000002,
+            "SizeSquared": 1.0000006
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 90.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "EatRate": 1.35,
+        "RandomEatDelay": 0.0,
+        "EatSlowDelay": 999.0,
+        "EatSlowRatio": 1.0,
+        "MaxStomach": 200.0,
+        "NpcStomachReduceSpeed": 0.0,
+        "NpcChokeReduceSpeed": 16.0,
+        "BonusEatRate": 2.5,
+        "NpcVomitDuration": 2.0,
+        "ColaThreshold": 80.0,
+        "ColaChance": 0.5,
+        "NpcChokeGain": 9.0,
+        "FoodWeights": [
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          }
+        ]
+      },
+      "Tieta": {
+        "Name": "<!>大胃·铁塔",
+        "NpcActorClass": {
+          "ObjectName": "BlueprintGeneratedClass'BP_BigEaterNpc_C'",
+          "ObjectPath": "/Game/Blueprints/Actors/BigEater/BP_BigEaterNpc.0"
+        },
+        "AnimSet": {
+          "IdleLoopMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMontages": [
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+            },
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_end_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_end_Montage.0"
+            }
+          ],
+          "ChokeMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "VomitMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "ColaMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMinInterval": 0.3,
+          "EatPlayRateInBonus": 1.35,
+          "ChokeWarnRatio": 0.6,
+          "ChokeDangerRatio": 0.85,
+          "ColaDetectDropValue": 30.0
+        },
+        "RelativeTransform": {
+          "Rotation": {
+            "X": -0.0,
+            "Y": 0.0,
+            "Z": -0.707107,
+            "W": 0.707107,
+            "IsNormalized": true,
+            "Size": 1.0000002,
+            "SizeSquared": 1.0000006
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 90.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "EatRate": 1.6,
+        "RandomEatDelay": 0.0,
+        "EatSlowDelay": 999.0,
+        "EatSlowRatio": 1.0,
+        "MaxStomach": 250.0,
+        "NpcStomachReduceSpeed": 0.35,
+        "NpcChokeReduceSpeed": 14.0,
+        "BonusEatRate": 4.0,
+        "NpcVomitDuration": 2.5,
+        "ColaThreshold": 75.0,
+        "ColaChance": 0.4,
+        "NpcChokeGain": 12.0,
+        "FoodWeights": [
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          }
+        ]
+      },
+      "AFei": {
+        "Name": "<!>慢热·阿飞",
+        "NpcActorClass": {
+          "ObjectName": "BlueprintGeneratedClass'BP_BigEaterNpc_C'",
+          "ObjectPath": "/Game/Blueprints/Actors/BigEater/BP_BigEaterNpc.0"
+        },
+        "AnimSet": {
+          "IdleLoopMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMontages": [
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+            },
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_end_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_end_Montage.0"
+            }
+          ],
+          "ChokeMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "VomitMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "ColaMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMinInterval": 0.3,
+          "EatPlayRateInBonus": 1.35,
+          "ChokeWarnRatio": 0.6,
+          "ChokeDangerRatio": 0.85,
+          "ColaDetectDropValue": 30.0
+        },
+        "RelativeTransform": {
+          "Rotation": {
+            "X": -0.0,
+            "Y": 0.0,
+            "Z": -0.707107,
+            "W": 0.707107,
+            "IsNormalized": true,
+            "Size": 1.0000002,
+            "SizeSquared": 1.0000006
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 90.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "EatRate": 1.15,
+        "RandomEatDelay": 0.0,
+        "EatSlowDelay": 20.0,
+        "EatSlowRatio": 0.75,
+        "MaxStomach": 200.0,
+        "NpcStomachReduceSpeed": 0.0,
+        "NpcChokeReduceSpeed": 14.0,
+        "BonusEatRate": 2.5,
+        "NpcVomitDuration": 2.5,
+        "ColaThreshold": 75.0,
+        "ColaChance": 0.35,
+        "NpcChokeGain": 12.0,
+        "FoodWeights": [
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          }
+        ]
+      },
+      "XiaoMan": {
+        "Name": "<!>素心·小满",
+        "NpcActorClass": {
+          "ObjectName": "BlueprintGeneratedClass'BP_BigEaterNpc_C'",
+          "ObjectPath": "/Game/Blueprints/Actors/BigEater/BP_BigEaterNpc.0"
+        },
+        "AnimSet": {
+          "IdleLoopMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMontages": [
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+            },
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_end_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_end_Montage.0"
+            }
+          ],
+          "ChokeMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "VomitMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "ColaMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMinInterval": 0.3,
+          "EatPlayRateInBonus": 1.35,
+          "ChokeWarnRatio": 0.6,
+          "ChokeDangerRatio": 0.85,
+          "ColaDetectDropValue": 30.0
+        },
+        "RelativeTransform": {
+          "Rotation": {
+            "X": -0.0,
+            "Y": 0.0,
+            "Z": -0.707107,
+            "W": 0.707107,
+            "IsNormalized": true,
+            "Size": 1.0000002,
+            "SizeSquared": 1.0000006
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 90.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "EatRate": 1.25,
+        "RandomEatDelay": 0.0,
+        "EatSlowDelay": 999.0,
+        "EatSlowRatio": 1.0,
+        "MaxStomach": 200.0,
+        "NpcStomachReduceSpeed": 0.0,
+        "NpcChokeReduceSpeed": 15.0,
+        "BonusEatRate": 2.5,
+        "NpcVomitDuration": 2.2,
+        "ColaThreshold": 55.0,
+        "ColaChance": 0.8,
+        "NpcChokeGain": 11.0,
+        "FoodWeights": [
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          }
+        ]
+      },
+      "AYe": {
+        "Name": "<!>狂客·阿野",
+        "NpcActorClass": {
+          "ObjectName": "BlueprintGeneratedClass'BP_BigEaterNpc_C'",
+          "ObjectPath": "/Game/Blueprints/Actors/BigEater/BP_BigEaterNpc.0"
+        },
+        "AnimSet": {
+          "IdleLoopMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMontages": [
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+            },
+            {
+              "ObjectName": "AnimMontage'npc_mint_data_eating_end_Montage'",
+              "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_end_Montage.0"
+            }
+          ],
+          "ChokeMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "VomitMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "ColaMontage": {
+            "ObjectName": "AnimMontage'npc_mint_data_eating_loop_Montage'",
+            "ObjectPath": "/Game/Characters/Npc/NPC_001/Date/npc_mint_data_eating_loop_Montage.0"
+          },
+          "EatMinInterval": 0.3,
+          "EatPlayRateInBonus": 1.35,
+          "ChokeWarnRatio": 0.6,
+          "ChokeDangerRatio": 0.85,
+          "ColaDetectDropValue": 30.0
+        },
+        "RelativeTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "EatRate": 2.05,
+        "RandomEatDelay": 0.0,
+        "EatSlowDelay": 999.0,
+        "EatSlowRatio": 1.0,
+        "MaxStomach": 200.0,
+        "NpcStomachReduceSpeed": 0.0,
+        "NpcChokeReduceSpeed": 13.0,
+        "BonusEatRate": 3.5,
+        "NpcVomitDuration": 2.5,
+        "ColaThreshold": 60.0,
+        "ColaChance": 0.8,
+        "NpcChokeGain": 16.0,
+        "FoodWeights": [
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          },
+          {
+            "FoodId": "",
+            "Weight": 0.0
+          }
+        ]
+      }
+    }
+  }
+]

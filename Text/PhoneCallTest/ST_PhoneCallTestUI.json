@@ -1,0 +1,27 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_PhoneCallTestUI",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Text/PhoneCallTest/ST_PhoneCallTestUI",
+    "StringTable": {
+      "TableNamespace": "ST_PhoneCallTestUI",
+      "KeysToEntries": {
+        "Title": "电联 · 功能测试",
+        "Incoming": "来电中 · 自动接通",
+        "Playing": "通话中",
+        "Closing": "通话结束",
+        "CallerPlaceholder": "测试联络员",
+        "SpeakerPlaceholder": "当前说话人",
+        "SubtitlePlaceholder": "语音接通后，此处显示配置字幕。",
+        "PortraitPlaceholder": "联络员",
+        "Hint": "无跳过 / 无主动挂断 · 默认可自由移动",
+        "ResultTitle": "电联自然完成",
+        "ResultBody": "整通电话已播放结束，OpenUI 完成事件已触发。",
+        "ResultHint": "此面板只证明界面事件触发，不代表任务或 Yahaha 服务端确认。"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

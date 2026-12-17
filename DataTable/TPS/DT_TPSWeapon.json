@@ -1,0 +1,53 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_TPSWeapon",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/TPS/DT_TPSWeapon",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'HTTPSWeaponRow'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "Rifle": {
+        "WeaponClass": {
+          "AssetPathName": "/Game/Blueprints/Weapon/Player/Gun/BP_WeaponPlayer_Gun_Rifle.BP_WeaponPlayer_Gun_Rifle_C",
+          "SubPathString": ""
+        }
+      },
+      "SCAR": {
+        "WeaponClass": {
+          "AssetPathName": "/Game/Blueprints/Weapon/Player/Gun/BP_WeaponPlayer_Gun_Rifle_Scar.BP_WeaponPlayer_Gun_Rifle_Scar_C",
+          "SubPathString": ""
+        }
+      },
+      "P320": {
+        "WeaponClass": {
+          "AssetPathName": "/Game/Blueprints/Weapon/Player/Gun/BP_WeaponPlayer_Gun_P320.BP_WeaponPlayer_Gun_P320_C",
+          "SubPathString": ""
+        }
+      },
+      "AT4": {
+        "WeaponClass": {
+          "AssetPathName": "/Game/Blueprints/Weapon/Player/Gun/BP_WeaponPlayer_Gun_RPG_AT4.BP_WeaponPlayer_Gun_RPG_AT4_C",
+          "SubPathString": ""
+        }
+      },
+      "AK": {
+        "WeaponClass": {
+          "AssetPathName": "/Game/Blueprints/Weapon/Player/Gun/BP_WeaponPlayer_Gun_Rifle_AK.BP_WeaponPlayer_Gun_Rifle_AK_C",
+          "SubPathString": ""
+        }
+      },
+      "SMG": {
+        "WeaponClass": {
+          "AssetPathName": "/Game/Blueprints/Weapon/Player/Gun/BP_WeaponPlayer_Gun_Rifle.BP_WeaponPlayer_Gun_Rifle_C",
+          "SubPathString": ""
+        }
+      }
+    }
+  }
+]

@@ -43447,13 +43447,6 @@
         },
         "UniqueIndex": 6224
       },
-      "GE_Hitout_boss_39": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_39/GE/GE_Hitout_boss_39.GE_Hitout_boss_39_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6225
-      },
       "Buff_Akane_Skill_UltraSkill_passive2addDamage": {
         "GameplayEffectClass": {
           "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_057_Akane/Buff/Buff_Akane_Skill_UltraSkill_passive2addDamage.Buff_Akane_Skill_UltraSkill_passive2addDamage_C",
@@ -44728,13 +44721,6 @@
         },
         "UniqueIndex": 6399
       },
-      "Buff_Elyms_EDur": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_090_Elyms/Buff/Buff_Elyms_EDur.Buff_Elyms_EDur_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6400
-      },
       "Buff_Elyms_Level1": {
         "GameplayEffectClass": {
           "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_090_Elyms/Upgrade/Level1/Buff_Elyms_Level1.Buff_Elyms_Level1_C",
@@ -44972,13 +44958,6 @@
           "SubPathString": ""
         },
         "UniqueIndex": 6434
-      },
-      "GE_Player_Elyms_Melee4_1_HitBack": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_090_Elyms/Effect/GE_Player_Elyms_Melee4_1_HitBack.GE_Player_Elyms_Melee4_1_HitBack_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6435
       },
       "GE_Player_Elyms_Melee3_1_HitBack": {
         "GameplayEffectClass": {
@@ -45301,13 +45280,6 @@
           "SubPathString": ""
         },
         "UniqueIndex": 6481
-      },
-      "GE_Boss_39_act08": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_39/Dam/GE_Boss_39_act08.GE_Boss_39_act08_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6482
       },
       "GE_Boss_39_act07": {
         "GameplayEffectClass": {
@@ -45882,13 +45854,6 @@
           "SubPathString": ""
         },
         "UniqueIndex": 6562
-      },
-      "Buff_Chaos_LevelEX_DmgResistDown_CheckAdd": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_071_Chaos/Upgrade/LevelExtra/Buff_Chaos_LevelEX_DmgResistDown_CheckAdd.Buff_Chaos_LevelEX_DmgResistDown_CheckAdd_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6563
       },
       "GE_Player_Nitsa_Melee5_HitBack": {
         "GameplayEffectClass": {
@@ -46858,7 +46823,7 @@
       },
       "BUFF_strife_04_2_HTER": {
         "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Strife/Exbuffs/BUFF_strife_04_2_HTER.BUFF_strife_04_2_HTER_C",
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Strife/Exbuffs/BUFF_strife_04_2_HTER.Buff_Strife_04_2_HTER_C",
           "SubPathString": ""
         },
         "UniqueIndex": 6708
@@ -46974,20 +46939,6 @@
           "SubPathString": ""
         },
         "UniqueIndex": 6724
-      },
-      "Buff_Gather_FlowerHeal4": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fantasy/Potion/Buff_Gather_Flower/Buff_Gather_FlowerHeal4.Buff_Gather_FlowerHeal4_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6725
-      },
-      "Buff_Gather_FlowerHeal3": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fantasy/Potion/Buff_Gather_Flower/Buff_Gather_FlowerHeal3.Buff_Gather_FlowerHeal3_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6726
       },
       "GE_VehicleCombatDamage_RPG_Chaos": {
         "GameplayEffectClass": {
@@ -47500,33 +47451,12 @@
         },
         "UniqueIndex": 6801
       },
-      "GE_Player_Nimo_QTE_Damage": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_QTE_Damage.GE_Player_Nimo_QTE_Damage_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6802
-      },
       "GE_Player_Nimo_PerfectEvadeAttack_Damage": {
         "GameplayEffectClass": {
           "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_PerfectEvadeAttack_Damage.GE_Player_Nimo_PerfectEvadeAttack_Damage_C",
           "SubPathString": ""
         },
         "UniqueIndex": 6803
-      },
-      "GE_Player_Nimo_Melee5_Damage": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee5_Damage.GE_Player_Nimo_Melee5_Damage_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6804
-      },
-      "GE_Player_Nimo_Melee4_Damage": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee4_Damage.GE_Player_Nimo_Melee4_Damage_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6805
       },
       "GE_Player_Nimo_Melee3_Damage": {
         "GameplayEffectClass": {
@@ -47535,26 +47465,12 @@
         },
         "UniqueIndex": 6806
       },
-      "GE_Player_Nimo_Melee2_Damage": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee2_Damage.GE_Player_Nimo_Melee2_Damage_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6807
-      },
       "GE_Player_Nimo_Melee1_Damage": {
         "GameplayEffectClass": {
           "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee1_Damage.GE_Player_Nimo_Melee1_Damage_C",
           "SubPathString": ""
         },
         "UniqueIndex": 6808
-      },
-      "GE_Player_Nimo_Branch1_Damage": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Branch1_Damage.GE_Player_Nimo_Branch1_Damage_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6809
       },
       "GE_Player_Nimo_AirAttack_Damage": {
         "GameplayEffectClass": {
@@ -48396,13 +48312,6 @@
         },
         "UniqueIndex": 6952
       },
-      "GE_Player_Nimo_Skill_Traction_Level4": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Effect/GE_Player_Nimo_Skill_Traction_Level4.GE_Player_Nimo_Skill_Traction_Level4_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6953
-      },
       "GE_Player_Nimo_Melee1_HitBack": {
         "GameplayEffectClass": {
           "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Effect/GE_Player_Nimo_Melee1_HitBack.GE_Player_Nimo_Melee1_HitBack_C",
@@ -48564,55 +48473,6 @@
         },
         "UniqueIndex": 6880
       },
-      "GE_Player_Eri044_QTE2_HitBack": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Effect/GE_Player_Eri044_QTE2_HitBack.GE_Player_Eri044_QTE2_HitBack_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6881
-      },
-      "GE_Player_Eri044_QTE1_HitBack": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Effect/GE_Player_Eri044_QTE1_HitBack.GE_Player_Eri044_QTE1_HitBack_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6882
-      },
-      "Buff_Player_Eri044_Q_Spotlight_UnbalAccrueEfficiency": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Q_Spotlight_UnbalAccrueEfficiency.Buff_Player_Eri044_Q_Spotlight_UnbalAccrueEfficiency_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6789
-      },
-      "Buff_Player_Eri044_Q_Spotlight_RecoverHP_Periodic": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Q_Spotlight_RecoverHP_Periodic.Buff_Player_Eri044_Q_Spotlight_RecoverHP_Periodic_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6790
-      },
-      "Buff_Player_Eri044_Q_Spotlight_RecoverHPInstant": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Q_Spotlight_RecoverHPInstant.Buff_Player_Eri044_Q_Spotlight_RecoverHPInstant_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6854
-      },
-      "Buff_Player_Eri044_Q_Spotlight_Duration": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Q_Spotlight_Duration.Buff_Player_Eri044_Q_Spotlight_Duration_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6883
-      },
-      "Buff_Player_Eri044_AudienceTarget_Extra": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_AudienceTarget_Extra.Buff_Player_Eri044_AudienceTarget_Extra_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6884
-      },
       "Buff_Elyms_LevelExtra6_1": {
         "GameplayEffectClass": {
           "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_090_Elyms/Upgrade/LevelExtra/Buff_Elyms_LevelExtra6_1.Buff_Elyms_LevelExtra6_1_C",
@@ -48626,13 +48486,6 @@
           "SubPathString": ""
         },
         "UniqueIndex": 6886
-      },
-      "GE_Player_Nitsa_SuperSkill_HitBack": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_SuperSkill_HitBack.GE_Player_Nitsa_SuperSkill_HitBack_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6887
       },
       "Buff_Nitsa078_Passive2": {
         "GameplayEffectClass": {
@@ -48718,13 +48571,6 @@
         },
         "UniqueIndex": 6899
       },
-      "Buff_Nitsa_Level5DamageUp": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level5/Buff_Nitsa_Level5DamageUp.Buff_Nitsa_Level5DamageUp_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6961
-      },
       "Buff_Nitsa_EnterBattle_ALL": {
         "GameplayEffectClass": {
           "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level3_EX/Buff_Nitsa_EnterBattle_ALL.Buff_Nitsa_EnterBattle_ALL_C",
@@ -48745,13 +48591,6 @@
           "SubPathString": ""
         },
         "UniqueIndex": 6964
-      },
-      "Buff_Nitsa_Level4_CritDamageUP": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level4/Buff_Nitsa_Level4_CritDamageUP.Buff_Nitsa_Level4_CritDamageUP_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6965
       },
       "Buff_Nitsa078_Xinling": {
         "GameplayEffectClass": {
@@ -48788,27 +48627,6 @@
         },
         "UniqueIndex": 6968
       },
-      "Buff_Nitsa_GSkill_PsychicallyUp": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_GSkill_PsychicallyUp.Buff_Nitsa_GSkill_PsychicallyUp_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6969
-      },
-      "Buff_Nitsa_GSkill_DefIgnore": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_GSkill_DefIgnore.Buff_Nitsa_GSkill_DefIgnore_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6970
-      },
-      "Buff_Nitsa_GSkill_CritDamageUp": {
-        "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_GSkill_CritDamageUp.Buff_Nitsa_GSkill_CritDamageUp_C",
-          "SubPathString": ""
-        },
-        "UniqueIndex": 6971
-      },
       "GE_HeistCombatRestriction": {
         "GameplayEffectClass": {
           "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Effects/GE_HeistCombatRestriction.GE_HeistCombatRestriction_C",
@@ -48823,19 +48641,3246 @@
         },
         "UniqueIndex": 6973
       },
-      "Buff_Fork_Exe_Effect_DisplayLogic": {
+      "GE_boss_40__sum_act03_Dmg_BP": {
         "GameplayEffectClass": {
-          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Exe/Buff_Fork_Exe_Effect_DisplayLogic.Buff_Fork_Exe_Effect_DisplayLogic_C",
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_40/DamageGE/GE_boss_40__sum_act03_Dmg_BP.GE_boss_40__sum_act03_Dmg_BP_C",
           "SubPathString": ""
         },
-        "UniqueIndex": 6974
+        "UniqueIndex": 6976
+      },
+      "GE_boss_40__sum_act01_1_Dmg_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_40/DamageGE/GE_boss_40__sum_act01_1_Dmg_BP.GE_boss_40__sum_act01_1_Dmg_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6977
+      },
+      "GE_Player_Eri044_PerfectEvadeAttack_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Damage/GE_Player_Eri044_PerfectEvadeAttack_Damage.GE_Player_Eri044_PerfectEvadeAttack_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6979
+      },
+      "GE_Player_Eri044_AirAttack_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Damage/GE_Player_Eri044_AirAttack_Damage.GE_Player_Eri044_AirAttack_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6981
+      },
+      "GE_Player_Eri044_Shared_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Effect/GE_Player_Eri044_Shared_HitBack.GE_Player_Eri044_Shared_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6982
+      },
+      "GE_Player_Exe_UltraSkill_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_074_Exe/Effect/GE_Player_Exe_UltraSkill_HitBack.GE_Player_Exe_UltraSkill_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6983
+      },
+      "Buff_Nitsa_ClearBlue": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Buff_Nitsa_ClearBlue.Buff_Nitsa_ClearBlue_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6984
+      },
+      "GE_Player_Nitsa_SuperSkill_End_4_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_SuperSkill_End_4_Damage.GE_Player_Nitsa_SuperSkill_End_4_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6985
+      },
+      "GE_Player_Nitsa_SuperSkill_End_3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_SuperSkill_End_3_Damage.GE_Player_Nitsa_SuperSkill_End_3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6986
+      },
+      "GE_Player_Nitsa_SuperSkill_End_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_SuperSkill_End_2_Damage.GE_Player_Nitsa_SuperSkill_End_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6987
+      },
+      "GE_Player_Nitsa_SuperSkill_End_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_SuperSkill_End_1_Damage.GE_Player_Nitsa_SuperSkill_End_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6988
+      },
+      "GE_Player_Nitsa_PerfectEvadeAttack_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_PerfectEvadeAttack_Damage.GE_Player_Nitsa_PerfectEvadeAttack_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6989
+      },
+      "GE_Player_Nitsa_PerfectEvadeAttack_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_PerfectEvadeAttack_1_Damage.GE_Player_Nitsa_PerfectEvadeAttack_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6990
+      },
+      "GE_Player_Nitsa_Skill1_2_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_Skill1_2_HitBack.GE_Player_Nitsa_Skill1_2_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6991
+      },
+      "GE_Player_Nitsa_Skill1_1_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_Skill1_1_HitBack.GE_Player_Nitsa_Skill1_1_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6992
+      },
+      "GE_Player_Nitsa_PerfectEvadeAtk_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_PerfectEvadeAtk_HitBack.GE_Player_Nitsa_PerfectEvadeAtk_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6993
+      },
+      "GE_Player_Nitsa_GSkill_HitOut": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_GSkill_HitOut.GE_Player_Nitsa_GSkill_HitOut_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6994
+      },
+      "GE_Player_Nitsa_GSkill_1_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_GSkill_1_HitBack.GE_Player_Nitsa_GSkill_1_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6995
+      },
+      "Buff_Nimo_Skill_TagA": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Buff/Buff_Nimo_Skill_TagA.Buff_Nimo_Skill_TagA_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6996
+      },
+      "Buff_Nimo_Skill_TagB": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Buff/Buff_Nimo_Skill_TagB.Buff_Nimo_Skill_TagB_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6997
+      },
+      "Buff_Nimo_Skill2": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Buff/Buff_Nimo_Skill2.Buff_Nimo_Skill2_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6998
+      },
+      "GE_Gunplay_Grenades_ExplodeDamage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/Grenades/Damage/GE_Gunplay_Grenades_ExplodeDamage.GE_Gunplay_Grenades_ExplodeDamage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6999
+      },
+      "GE_Gunplay_Grenades_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/Grenades/Damage/GE_Gunplay_Grenades_Damage.GE_Gunplay_Grenades_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7000
+      },
+      "GE_GangPassengerShot": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/GangVehicle/GE_GangPassengerShot.GE_GangPassengerShot_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7001
+      },
+      "Buff_CarWeapon_Tank_RPG_Game": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/ScrimmageWeapon/Tank/Buff_CarWeapon_Tank_RPG_Game.Buff_CarWeapon_Tank_RPG_Game_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7002
+      },
+      "Buff_Reaction_1_Bag": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_1_Bag.Buff_Reaction_1_Bag_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6225
+      },
+      "Buff_Reaction_2_Bag": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_2_Bag.Buff_Reaction_2_Bag_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6400
+      },
+      "Buff_Reaction_2_Bag_Effect": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_2_Bag_Effect.Buff_Reaction_2_Bag_Effect_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6435
+      },
+      "Buff_Reaction_3_Bag": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_3_Bag.Buff_Reaction_3_Bag_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6482
+      },
+      "Buff_Reaction_4_Bag": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_4_Bag.Buff_Reaction_4_Bag_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6563
+      },
+      "Buff_Reaction_5_Bag": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_5_Bag.Buff_Reaction_5_Bag_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6725
+      },
+      "Buff_Reaction_6_Bag": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_6_Bag.Buff_Reaction_6_Bag_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6726
       },
       "Buff_Fork_Exe_Effect_DisplayEffect": {
         "GameplayEffectClass": {
           "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Exe/Buff_Fork_Exe_Effect_DisplayEffect.Buff_Fork_Exe_Effect_DisplayEffect_C",
           "SubPathString": ""
         },
+        "UniqueIndex": 6881
+      },
+      "Buff_Fork_Exe_Effect_DisplayLogic": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Exe/Buff_Fork_Exe_Effect_DisplayLogic.Buff_Fork_Exe_Effect_DisplayLogic_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6882
+      },
+      "GE_Player_Eri044_Melee5_Traction": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Effect/GE_Player_Eri044_Melee5_Traction.GE_Player_Eri044_Melee5_Traction_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6974
+      },
+      "GE_Player_Eri044_Skill_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Effect/GE_Player_Eri044_Skill_HitBack.GE_Player_Eri044_Skill_HitBack_C",
+          "SubPathString": ""
+        },
         "UniqueIndex": 6975
+      },
+      "GE_Player_Eri044_UltraSkill_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Effect/GE_Player_Eri044_UltraSkill_HitBack.GE_Player_Eri044_UltraSkill_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6978
+      },
+      "GE_Player_Eri044_UltraSkill_HitRight": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Effect/GE_Player_Eri044_UltraSkill_HitRight.GE_Player_Eri044_UltraSkill_HitRight_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7003
+      },
+      "GE_Player_Eri044_UltraSkill_HitLeft": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Effect/GE_Player_Eri044_UltraSkill_HitLeft.GE_Player_Eri044_UltraSkill_HitLeft_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7004
+      },
+      "GE_Player_Eri044_UltraSkill_HitFront": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Effect/GE_Player_Eri044_UltraSkill_HitFront.GE_Player_Eri044_UltraSkill_HitFront_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7005
+      },
+      "GE_Player_Eri044_UltraSkill_Traction": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Effect/GE_Player_Eri044_UltraSkill_Traction.GE_Player_Eri044_UltraSkill_Traction_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7006
+      },
+      "GE_Player_Nitsa_Melee1_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_Melee1_2_Damage.GE_Player_Nitsa_Melee1_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7007
+      },
+      "GE_Player_Nitsa_Melee2_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_Melee2_2_Damage.GE_Player_Nitsa_Melee2_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7008
+      },
+      "GE_Player_Nitsa_Sup_Skill_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_Sup_Skill_2_Damage.GE_Player_Nitsa_Sup_Skill_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7009
+      },
+      "GE_Player_Nitsa_Sup_Skill_3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_Sup_Skill_3_Damage.GE_Player_Nitsa_Sup_Skill_3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7010
+      },
+      "GE_Player_Nitsa_SuperSkill_HitBack_1": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_SuperSkill_HitBack_1.GE_Player_Nitsa_SuperSkill_HitBack_1_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7011
+      },
+      "GE_Player_Nitsa_SuperSkill_HitBack_2": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_SuperSkill_HitBack_2.GE_Player_Nitsa_SuperSkill_HitBack_2_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7012
+      },
+      "GE_Player_Nitsa_SuperSkill_HitOut": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_SuperSkill_HitOut.GE_Player_Nitsa_SuperSkill_HitOut_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7013
+      },
+      "GE_Nitsa_DamageBase": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/DamageShare/GE_Nitsa_DamageBase.GE_Nitsa_DamageBase_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7014
+      },
+      "GE_TPS_AT4_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/AT4/Damage/GE_TPS_AT4_Damage.GE_TPS_AT4_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7015
+      },
+      "GE_TPS_P320_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/P320/Damage/GE_TPS_P320_Damage.GE_TPS_P320_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7016
+      },
+      "GE_TPS_Scar_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/Scarl/Damage/GE_TPS_Scar_Damage.GE_TPS_Scar_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7017
+      },
+      "Buff_Reaction_6_Bag_Effect": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_6_Bag_Effect.Buff_Reaction_6_Bag_Effect_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7018
+      },
+      "Buff_Nitsa_Gskill_Add": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Buff_Nitsa_Gskill_Add.Buff_Nitsa_Gskill_Add_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7019
+      },
+      "Buff_Nitsa_UltraSkill_PsychicallyUp": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_UltraSkill_PsychicallyUp.Buff_Nitsa_UltraSkill_PsychicallyUp_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7020
+      },
+      "Buff_Nitsa_UltraSkill_PsycheUp": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_UltraSkill_PsycheUp.Buff_Nitsa_UltraSkill_PsycheUp_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7021
+      },
+      "Buff_Nitsa_PsycheUp": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_PsycheUp.Buff_Nitsa_PsycheUp_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7022
+      },
+      "GE_ElectricElf_Transform": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/ElectricElf/GE_ElectricElf_Transform.GE_ElectricElf_Transform_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6789
+      },
+      "GE_boss_36_act10_Dmg01_Steal_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_36/dmg/GE_boss_36_act10_Dmg01_Steal_BP.GE_boss_36_act10_Dmg01_Steal_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6790
+      },
+      "GE_boss_36_2_act02_Dmg03_Steal_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_36_2/GE/GE_boss_36_2_act02_Dmg03_Steal_BP.GE_boss_36_2_act02_Dmg03_Steal_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6854
+      },
+      "GE_Boss_039_Steal": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_39/Steal/GE_Boss_039_Steal.GE_Boss_039_Steal_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6883
+      },
+      "GE_Boss_039_2_Steal": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_39_2/Steal/GE_Boss_039_2_Steal.GE_Boss_039_2_Steal_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6884
+      },
+      "Buff_Player_Eri044_Q_Spotlight_Duration": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Q_Spotlight_Duration.Buff_Player_Eri044_Q_Spotlight_Duration_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6887
+      },
+      "Buff_Player_Eri044_Passive2_Spotlight_ImmuneDeath": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Passive2_Spotlight_ImmuneDeath.Buff_Player_Eri044_Passive2_Spotlight_ImmuneDeath_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7023
+      },
+      "Buff_Player_Eri044_Passive2_Shield": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Passive2_Shield.Buff_Player_Eri044_Passive2_Shield_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7024
+      },
+      "Buff_Player_Eri044_Passive2_ImmuneDeathCooldown": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Passive2_ImmuneDeathCooldown.Buff_Player_Eri044_Passive2_ImmuneDeathCooldown_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7025
+      },
+      "Buff_Player_Eri044_E_RecoverHPInstant": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_E_RecoverHPInstant.Buff_Player_Eri044_E_RecoverHPInstant_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7027
+      },
+      "Buff_Player_Eri044_Awaken5_Cooldown": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Awaken5_Cooldown.Buff_Player_Eri044_Awaken5_Cooldown_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7028
+      },
+      "Buff_Player_Eri044_Awaken5": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Awaken5.Buff_Player_Eri044_Awaken5_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7029
+      },
+      "Buff_Player_Eri044_Awaken4_Spotlight_SuperArmor": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Awaken4_Spotlight_SuperArmor.Buff_Player_Eri044_Awaken4_Spotlight_SuperArmor_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7030
+      },
+      "Buff_Player_Eri044_Awaken3Extra_Cooldown": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Awaken3Extra_Cooldown.Buff_Player_Eri044_Awaken3Extra_Cooldown_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7031
+      },
+      "Buff_Player_Eri044_Awaken3Extra": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Awaken3Extra.Buff_Player_Eri044_Awaken3Extra_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7032
+      },
+      "Buff_Player_Eri044_Awaken2_Spotlight_RecoverHP_Periodic_MainCharacter": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Awaken2_Spotlight_RecoverHP_Periodic_MainCharacter.Buff_Player_Eri044_Awaken2_Spotlight_RecoverHP_Periodic_MainCharacter_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7033
+      },
+      "Buff_Player_Eri044_Awaken2_Spotlight_RecoverHP_Periodic": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Awaken2_Spotlight_RecoverHP_Periodic.Buff_Player_Eri044_Awaken2_Spotlight_RecoverHP_Periodic_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7034
+      },
+      "Buff_Eri044_Passive2": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/PassiveEffect/Buff_Eri044_Passive2.Buff_Eri044_Passive2_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7035
+      },
+      "Buff_Eri044_Passive1": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/PassiveEffect/Buff_Eri044_Passive1.Buff_Eri044_Passive1_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7036
+      },
+      "Buff_Nitsa_Houtai_Check": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_Houtai_Check.Buff_Nitsa_Houtai_Check_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7037
+      },
+      "GE_Player_Nitsa_UltraSkill_Damage1": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_UltraSkill_Damage1.GE_Player_Nitsa_UltraSkill_Damage1_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7038
+      },
+      "GE_Player_Nitsa_UltraSkill_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_UltraSkill_Damage.GE_Player_Nitsa_UltraSkill_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7039
+      },
+      "GE_Player_Nitsa_UltraSkill_PsychicallyDamage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_UltraSkill_PsychicallyDamage.GE_Player_Nitsa_UltraSkill_PsychicallyDamage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7040
+      },
+      "GE_Player_Nitsa_UltraSkill_PsycheDamage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_UltraSkill_PsycheDamage.GE_Player_Nitsa_UltraSkill_PsycheDamage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7041
+      },
+      "GE_Player_Nitsa_SuperSkill_End_4_Damage_Ex": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_SuperSkill_End_4_Damage_Ex.GE_Player_Nitsa_SuperSkill_End_4_Damage_Ex_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7042
+      },
+      "Buff_Nitsa078_Passive_PsychicallyAdd": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/Buff_Nitsa078_Passive_PsychicallyAdd.Buff_Nitsa078_Passive_PsychicallyAdd_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7043
+      },
+      "Buff_Nitsa078_Passive_PsycheAdd": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/Buff_Nitsa078_Passive_PsycheAdd.Buff_Nitsa078_Passive_PsycheAdd_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7044
+      },
+      "Buff_Nitsa_Level1ResistPsychically": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level1/Buff_Nitsa_Level1ResistPsychically.Buff_Nitsa_Level1ResistPsychically_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7045
+      },
+      "Buff_Nitsa_Level1ResistPsyche": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level1/Buff_Nitsa_Level1ResistPsyche.Buff_Nitsa_Level1ResistPsyche_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7046
+      },
+      "Buff_Nitsa_Level1Check_QianTai": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level1/Buff_Nitsa_Level1Check_QianTai.Buff_Nitsa_Level1Check_QianTai_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7047
+      },
+      "Buff_Nitsa_Level5_HPcover_QianTai": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level5/Buff_Nitsa_Level5_HPcover_QianTai.Buff_Nitsa_Level5_HPcover_QianTai_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7049
+      },
+      "Buff_Nitsa_Level5_HPcover": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level5/Buff_Nitsa_Level5_HPcover.Buff_Nitsa_Level5_HPcover_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7050
+      },
+      "Buff_Nitsa_Level5Check_Qiantai": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level5/Buff_Nitsa_Level5Check_Qiantai.Buff_Nitsa_Level5Check_Qiantai_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7051
+      },
+      "GE_Player_Nitsa_AirAttack_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_AirAttack_Damage.GE_Player_Nitsa_AirAttack_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7052
+      },
+      "Buff_Reaction_1_New_Bag": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_1_New_Bag.Buff_Reaction_1_New_Bag_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6961
+      },
+      "GE_mon_020_act04_Dmg03_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_020/GE/GE_mon_020_act04_Dmg03_bag_BP.GE_mon_020_act04_Dmg03_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7053
+      },
+      "GE_mon_020_act04_Dmg02_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_020/GE/GE_mon_020_act04_Dmg02_bag_BP.GE_mon_020_act04_Dmg02_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7054
+      },
+      "GE_mon_020_act04_Dmg01_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_020/GE/GE_mon_020_act04_Dmg01_bag_BP.GE_mon_020_act04_Dmg01_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7055
+      },
+      "GE_mon_020_act02_Dmg03_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_020/GE/GE_mon_020_act02_Dmg03_bag_BP.GE_mon_020_act02_Dmg03_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7056
+      },
+      "GE_mon_020_act02_Dmg02_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_020/GE/GE_mon_020_act02_Dmg02_bag_BP.GE_mon_020_act02_Dmg02_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7057
+      },
+      "GE_mon_020_act02_Dmg01_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_020/GE/GE_mon_020_act02_Dmg01_bag_BP.GE_mon_020_act02_Dmg01_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7058
+      },
+      "GE_mon_020_act01_Dmg04_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_020/GE/GE_mon_020_act01_Dmg04_bag_BP.GE_mon_020_act01_Dmg04_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7059
+      },
+      "GE_mon_020_act01_Dmg03_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_020/GE/GE_mon_020_act01_Dmg03_bag_BP.GE_mon_020_act01_Dmg03_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7060
+      },
+      "GE_mon_020_act01_Dmg02_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_020/GE/GE_mon_020_act01_Dmg02_bag_BP.GE_mon_020_act01_Dmg02_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7061
+      },
+      "GE_mon_020_act01_Dmg01_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_020/GE/GE_mon_020_act01_Dmg01_bag_BP.GE_mon_020_act01_Dmg01_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7062
+      },
+      "GE_mon_14_act05_Dmg01_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_14/GE/GE_mon_14_act05_Dmg01_bag_BP.GE_mon_14_act05_Dmg01_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7063
+      },
+      "GE_mon_14_act02_Dmg01_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_14/GE/GE_mon_14_act02_Dmg01_bag_BP.GE_mon_14_act02_Dmg01_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7064
+      },
+      "GE_mon_14_act01_Dmg02_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_14/GE/GE_mon_14_act01_Dmg02_bag_BP.GE_mon_14_act01_Dmg02_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7065
+      },
+      "GE_mon_14_act01_Dmg01_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_14/GE/GE_mon_14_act01_Dmg01_bag_BP.GE_mon_14_act01_Dmg01_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7066
+      },
+      "GE_mon_18_2_act04_Dmg01_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_18_2/GE_mon_18_2_act04_Dmg01_bag_BP.GE_mon_18_2_act04_Dmg01_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7067
+      },
+      "GE_mon_18_2_act03_Dmg03_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_18_2/GE_mon_18_2_act03_Dmg03_bag_BP.GE_mon_18_2_act03_Dmg03_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7068
+      },
+      "GE_mon_18_2_act03_Dmg02_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_18_2/GE_mon_18_2_act03_Dmg02_bag_BP.GE_mon_18_2_act03_Dmg02_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7069
+      },
+      "GE_mon_18_2_act03_Dmg01_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_18_2/GE_mon_18_2_act03_Dmg01_bag_BP.GE_mon_18_2_act03_Dmg01_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7070
+      },
+      "GE_mon_18_2_act02_Dmg02_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_18_2/GE_mon_18_2_act02_Dmg02_bag_BP.GE_mon_18_2_act02_Dmg02_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7071
+      },
+      "GE_mon_18_2_act02_Dmg01_bag_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_18_2/GE_mon_18_2_act02_Dmg01_bag_BP.GE_mon_18_2_act02_Dmg01_bag_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7072
+      },
+      "Buff_Player_Eri044_E_Trigger": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_E_Trigger.Buff_Player_Eri044_E_Trigger_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7073
+      },
+      "GE_Player_Nimo_ForceMelee_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_ForceMelee_Damage.GE_Player_Nimo_ForceMelee_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7074
+      },
+      "Buff_Nitsa_Qiantai_Check_OnlyOne": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level3/Buff_Nitsa_Qiantai_Check_OnlyOne.Buff_Nitsa_Qiantai_Check_OnlyOne_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7075
+      },
+      "Buff_Nitsa_Level3Check": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level3/Buff_Nitsa_Level3Check.Buff_Nitsa_Level3Check_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7076
+      },
+      "GE_Player_Nitsa_Level3_Houtai_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_Level3_Houtai_1_Damage.GE_Player_Nitsa_Level3_Houtai_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7078
+      },
+      "GE_Player_Nitsa_Level3_Qiantai_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_Level3_Qiantai_1_Damage.GE_Player_Nitsa_Level3_Qiantai_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7079
+      },
+      "Buff_Player_Eri044_Passive2_Shield_Display": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Passive2_Shield_Display.Buff_Player_Eri044_Passive2_Shield_Display_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7080
+      },
+      "GE_Player_Eri044_Melee4_baojun_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Damage/GE_Player_Eri044_Melee4_baojun_Damage.GE_Player_Eri044_Melee4_baojun_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7081
+      },
+      "GE_Player_Eri044_Melee4_HitFront": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Effect/GE_Player_Eri044_Melee4_HitFront.GE_Player_Eri044_Melee4_HitFront_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7082
+      },
+      "Buff_Nitsa_Level1ResistPsychically_3": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level1/Buff_Nitsa_Level1ResistPsychically_3.Buff_Nitsa_Level1ResistPsychically_3_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7083
+      },
+      "Buff_Nitsa_Level1ResistPsychically_2": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level1/Buff_Nitsa_Level1ResistPsychically_2.Buff_Nitsa_Level1ResistPsychically_2_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7084
+      },
+      "Buff_Nitsa_Level6_Ex_Check_SuiPian": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level6_EX/Buff_Nitsa_Level6_Ex_Check_SuiPian.Buff_Nitsa_Level6_Ex_Check_SuiPian_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7085
+      },
+      "Buff_Player044_AddQEnergy": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player044_AddQEnergy.Buff_Player044_AddQEnergy_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7048
+      },
+      "GE_Player_Nimo_SuiCong_Skill1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong_Skill1_Damage.GE_Player_Nimo_SuiCong_Skill1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7086
+      },
+      "GE_Player_Nitsa_Passive1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/GE_Player_Nitsa_Passive1_Damage.GE_Player_Nitsa_Passive1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7087
+      },
+      "Buff_Nitsa078_Passive1": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/Buff_Nitsa078_Passive1.Buff_Nitsa078_Passive1_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7088
+      },
+      "Buff_Nitsa078_Reaction8_Target": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/Buff_Nitsa078_Reaction8_Target.Buff_Nitsa078_Reaction8_Target_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7089
+      },
+      "Buff_Nitsa078_Passive1_TargetCD": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/Buff_Nitsa078_Passive1_TargetCD.Buff_Nitsa078_Passive1_TargetCD_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7090
+      },
+      "Buff_Nitsa078_Passive1_DamUp": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/Buff_Nitsa078_Passive1_DamUp.Buff_Nitsa078_Passive1_DamUp_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7091
+      },
+      "GE_HeistHealthPackHeal": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/GameFeatures/Heist/Effects/GE_HeistHealthPackHeal.GE_HeistHealthPackHeal_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7092
+      },
+      "GE_npc02_boxing2_atk": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc02/GE_npc02_boxing2_atk.GE_npc02_boxing2_atk_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7093
+      },
+      "GE_npc02_boxing1_atk": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc02/GE_npc02_boxing1_atk.GE_npc02_boxing1_atk_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7094
+      },
+      "GE_mon_npc02_boxing2_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc02/GE_mon_npc02_boxing2_back.GE_mon_npc02_boxing2_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7095
+      },
+      "GE_mon_npc02_boxing1_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc02/GE_mon_npc02_boxing1_back.GE_mon_npc02_boxing1_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7096
+      },
+      "GE_Player_Nitsa_UltraSkill_HitOut": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_UltraSkill_HitOut.GE_Player_Nitsa_UltraSkill_HitOut_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7097
+      },
+      "GE_Player_Nitsa_UltraSkill_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_UltraSkill_HitBack.GE_Player_Nitsa_UltraSkill_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7098
+      },
+      "GE_Player_Nitsa_AirAttack_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Effect/GE_Player_Nitsa_AirAttack_HitBack.GE_Player_Nitsa_AirAttack_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7099
+      },
+      "Buff_GA_Female_ColorlessPaint": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Level/ZHZ/Paint/Buff_GA_Female_ColorlessPaint.Buff_GA_Female_ColorlessPaint_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7026
+      },
+      "GE_boss_101_pillar_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_101/GE/GE_boss_101_pillar_Dmg01_BP.GE_boss_101_pillar_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7100
+      },
+      "GE_mon_103_act01_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_103/GE/GE_mon_103_act01_Dmg01_BP.GE_mon_103_act01_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7101
+      },
+      "GE_npc01_boxing2_atk": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc01/GE_npc01_boxing2_atk.GE_npc01_boxing2_atk_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7102
+      },
+      "GE_npc01_bagatk_atk": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc01/GE_npc01_bagatk_atk.GE_npc01_bagatk_atk_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7103
+      },
+      "GE_npc01_atk": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc01/GE_npc01_atk.GE_npc01_atk_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7104
+      },
+      "GE_mon_npc_act01_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc01/GE_mon_npc_act01_back.GE_mon_npc_act01_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7105
+      },
+      "GE_mon_npc01_boxing2_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc01/GE_mon_npc01_boxing2_back.GE_mon_npc01_boxing2_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7106
+      },
+      "GE_mon_npc01_bagatk_out": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc01/GE_mon_npc01_bagatk_out.GE_mon_npc01_bagatk_out_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7107
+      },
+      "GE_mon_npc01_bagatk_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc01/GE_mon_npc01_bagatk_back.GE_mon_npc01_bagatk_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7108
+      },
+      "Buff_Nitsa_AddEnergy": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_AddEnergy.Buff_Nitsa_AddEnergy_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7110
+      },
+      "Buff_Nitsa_AddCharge": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_AddCharge.Buff_Nitsa_AddCharge_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7111
+      },
+      "GE_mon_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc01/GE_mon_back.GE_mon_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7112
+      },
+      "GE_mon_npc01_boxing2_inner": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc01/GE_mon_npc01_boxing2_inner.GE_mon_npc01_boxing2_inner_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7113
+      },
+      "GE_mon_npc02_boxing1_inner": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc02/GE_mon_npc02_boxing1_inner.GE_mon_npc02_boxing1_inner_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7114
+      },
+      "GE_mon_npc02_boxing2_inner": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc02/GE_mon_npc02_boxing2_inner.GE_mon_npc02_boxing2_inner_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7115
+      },
+      "GE_mon_npc01_bagatk_inner": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc01/GE_mon_npc01_bagatk_inner.GE_mon_npc01_bagatk_inner_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7116
+      },
+      "GE_mon_boss41_1_act04_Out": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/Hit/GE_mon_boss41_1_act04_Out.GE_mon_boss41_1_act04_Out_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7077
+      },
+      "Buff_Player_Eri044_Q_Spotlight_RecoverHPInstant": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Q_Spotlight_RecoverHPInstant.Buff_Player_Eri044_Q_Spotlight_RecoverHPInstant_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7117
+      },
+      "Buff_Player_Eri044_Passive1_SummonDamageUp": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Passive1_SummonDamageUp.Buff_Player_Eri044_Passive1_SummonDamageUp_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7118
+      },
+      "Buff_Player_Eri044_Awaken2_Spotlight_RecoverHP_Periodic_Trigger": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Awaken2_Spotlight_RecoverHP_Periodic_Trigger.Buff_Player_Eri044_Awaken2_Spotlight_RecoverHP_Periodic_Trigger_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7119
+      },
+      "Buff_Player_Eri044_Awaken1_Spotlight_DamageUp": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_Awaken1_Spotlight_DamageUp.Buff_Player_Eri044_Awaken1_Spotlight_DamageUp_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7120
+      },
+      "GE_Player_Eri044_UltraSkill6_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Damage/GE_Player_Eri044_UltraSkill6_Damage.GE_Player_Eri044_UltraSkill6_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7121
+      },
+      "GE_Player_Eri044_UltraSkill5_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Damage/GE_Player_Eri044_UltraSkill5_Damage.GE_Player_Eri044_UltraSkill5_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7122
+      },
+      "GE_Player_Eri044_UltraSkill4_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Damage/GE_Player_Eri044_UltraSkill4_Damage.GE_Player_Eri044_UltraSkill4_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7123
+      },
+      "GE_Player_Eri044_UltraSkill3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Damage/GE_Player_Eri044_UltraSkill3_Damage.GE_Player_Eri044_UltraSkill3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7124
+      },
+      "GE_Player_Nitsa_UltraSkill_suppress": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/GE_Player_Nitsa_UltraSkill_suppress.GE_Player_Nitsa_UltraSkill_suppress_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7125
+      },
+      "Buff_mon14_ImmuneUnbal_bag": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Character/Monster/mon_14/Buff_mon14_ImmuneUnbal_bag.Buff_mon14_ImmuneUnbal_bag_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7126
+      },
+      "GE_mon_npc03_boxing1_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc03/GE_mon_npc03_boxing1_back.GE_mon_npc03_boxing1_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7129
+      },
+      "GE_mon_npc03_boxing1_inner": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc03/GE_mon_npc03_boxing1_inner.GE_mon_npc03_boxing1_inner_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7130
+      },
+      "GE_mon_npc03_boxing2_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc03/GE_mon_npc03_boxing2_back.GE_mon_npc03_boxing2_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7131
+      },
+      "GE_mon_npc03_boxing2_inner": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc03/GE_mon_npc03_boxing2_inner.GE_mon_npc03_boxing2_inner_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7132
+      },
+      "GE_npc03_boxing1_atk": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc03/GE_npc03_boxing1_atk.GE_npc03_boxing1_atk_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7133
+      },
+      "GE_npc03_boxing2_atk": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc03/GE_npc03_boxing2_atk.GE_npc03_boxing2_atk_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7134
+      },
+      "GE_mon_npc04_boxing1_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc04/GE_mon_npc04_boxing1_back.GE_mon_npc04_boxing1_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7135
+      },
+      "GE_mon_npc04_boxing1_inner": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc04/GE_mon_npc04_boxing1_inner.GE_mon_npc04_boxing1_inner_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7136
+      },
+      "GE_mon_npc04_boxing2_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc04/GE_mon_npc04_boxing2_back.GE_mon_npc04_boxing2_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7137
+      },
+      "GE_mon_npc04_boxing2_inner": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc04/GE_mon_npc04_boxing2_inner.GE_mon_npc04_boxing2_inner_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7138
+      },
+      "GE_npc04_boxing1_atk": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc04/GE_npc04_boxing1_atk.GE_npc04_boxing1_atk_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7127
+      },
+      "GE_npc04_boxing2_atk": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_npc04/GE_npc04_boxing2_atk.GE_npc04_boxing2_atk_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7128
+      },
+      "Buff_Story_RelifeRecoverHP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Character/Monster/Buff/Buff_Story_RelifeRecoverHP.Buff_Story_RelifeRecoverHP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6980
+      },
+      "Buff_Story_DeathReLife": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Character/Monster/Buff/Buff_Story_DeathReLife.Buff_Story_DeathReLife_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7109
+      },
+      "Buff_HPcut_SPE_XZ": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Character/Monster/Buff/Buff_HPcut_SPE_XZ.Buff_HPcut_SPE_XZ_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7139
+      },
+      "Buff_Nitsa_Clear_SuiPian": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Buff_Nitsa_Clear_SuiPian.Buff_Nitsa_Clear_SuiPian_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7140
+      },
+      "Buff_Nitsa_ClearCharge": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Buff_Nitsa_ClearCharge.Buff_Nitsa_ClearCharge_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7141
+      },
+      "Buff_Nimo_Skill1CD_Count": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Buff/Buff_Nimo_Skill1CD_Count.Buff_Nimo_Skill1CD_Count_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7142
+      },
+      "Buff_Nimo_Skill1CD": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Buff/Buff_Nimo_Skill1CD.Buff_Nimo_Skill1CD_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7143
+      },
+      "Buff_GangGround_shoot_percent_Dmg": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/GangVehicle/Buff_GangGround_shoot_percent_Dmg.Buff_GangGround_shoot_percent_Dmg_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7144
+      },
+      "Buff_Abyss_Phase_016": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Abyss/Phases/P16/Buff_Abyss_Phase_016.Buff_Abyss_Phase_016_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7145
+      },
+      "Buff_Nimo_SuiCong1_QTE": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Effect/Buff_Nimo_SuiCong1_QTE.Buff_Nimo_SuiCong1_QTE_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7146
+      },
+      "Buff_Exe_PlayImmuDmg": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_074_Exe/Buff/Buff_Exe_PlayImmuDmg.Buff_Exe_PlayImmuDmg_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7147
+      },
+      "Buff_Exe_PlayEnd": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_074_Exe/Buff/Buff_Exe_PlayEnd.Buff_Exe_PlayEnd_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7148
+      },
+      "Buff_Nitsa_Level5_DefUp": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level5/Buff_Nitsa_Level5_DefUp.Buff_Nitsa_Level5_DefUp_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7152
+      },
+      "AKSoundTest": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/M4A1/AKSoundTest.AKSoundTest_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7153
+      },
+      "Buff_Nitsa_GSkill_CritDamageUp": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_GSkill_CritDamageUp.Buff_Nitsa_GSkill_CritDamageUp_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6965
+      },
+      "Buff_Nitsa_GSkill_AtkUp": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_GSkill_AtkUp.Buff_Nitsa_GSkill_AtkUp_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6969
+      },
+      "Buff_Nitsa_DamageUpPsychicallyUp": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_DamageUpPsychicallyUp.Buff_Nitsa_DamageUpPsychicallyUp_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6970
+      },
+      "Buff_Nitsa_Level4_DamageUp": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level4/Buff_Nitsa_Level4_DamageUp.Buff_Nitsa_Level4_DamageUp_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6971
+      },
+      "Buff_Fork_Nitsa_Lv1": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Nitsa/Buff_Fork_Nitsa_Lv1.Buff_Fork_Nitsa_Lv1_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7154
+      },
+      "Buff_Fork_Nitsa_Lv2": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Nitsa/Buff_Fork_Nitsa_Lv2.Buff_Fork_Nitsa_Lv2_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7155
+      },
+      "Buff_Fork_Nitsa_Lv3": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Nitsa/Buff_Fork_Nitsa_Lv3.Buff_Fork_Nitsa_Lv3_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7156
+      },
+      "Buff_Fork_Nitsa_Lv4": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Nitsa/Buff_Fork_Nitsa_Lv4.Buff_Fork_Nitsa_Lv4_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7157
+      },
+      "Buff_Fork_Nitsa_Lv5": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Nitsa/Buff_Fork_Nitsa_Lv5.Buff_Fork_Nitsa_Lv5_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7158
+      },
+      "Buff_Fork_Nitsa_Akansoul": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Nitsa/Buff_Fork_Nitsa_Akansoul.Buff_Fork_Nitsa_Akansoul_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7159
+      },
+      "Buff_Fork_Nitsa_CritDmg": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Nitsa/Buff_Fork_Nitsa_CritDmg.Buff_Fork_Nitsa_CritDmg_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7160
+      },
+      "Buff_Fork_Nitsa_Trigger": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Nitsa/Buff_Fork_Nitsa_Trigger.Buff_Fork_Nitsa_Trigger_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7161
+      },
+      "Buff_Fork_Ellie_Lv1": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Ellie/Buff_Fork_Ellie_Lv1.Buff_Fork_Ellie_Lv1_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7162
+      },
+      "Buff_Fork_Ellie_Lv2": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Ellie/Buff_Fork_Ellie_Lv2.Buff_Fork_Ellie_Lv2_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7163
+      },
+      "Buff_Fork_Ellie_Lv3": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Ellie/Buff_Fork_Ellie_Lv3.Buff_Fork_Ellie_Lv3_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7164
+      },
+      "Buff_Fork_Ellie_Lv4": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Ellie/Buff_Fork_Ellie_Lv4.Buff_Fork_Ellie_Lv4_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7165
+      },
+      "Buff_Fork_Ellie_Lv5": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Ellie/Buff_Fork_Ellie_Lv5.Buff_Fork_Ellie_Lv5_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7166
+      },
+      "Buff_Fork_Ellie_Trigger": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Ellie/Buff_Fork_Ellie_Trigger.Buff_Fork_Ellie_Trigger_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7167
+      },
+      "Buff_Fork_Ellie_Effect": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Fork/Fork_Ellie/Buff_Fork_Ellie_Effect.Buff_Fork_Ellie_Effect_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7168
+      },
+      "GE_ElectricElf_AttackCooldown": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/ElectricElf/GE_ElectricElf_AttackCooldown.GE_ElectricElf_AttackCooldown_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7149
+      },
+      "GE_ElectricElf_Actions": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/ElectricElf/GE_ElectricElf_Actions.GE_ElectricElf_Actions_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7150
+      },
+      "GE_boss_101_pillarCenter_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_101/GE/GE_boss_101_pillarCenter_Dmg01_BP.GE_boss_101_pillarCenter_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7151
+      },
+      "Buff_Boss41_1_skill08_Search": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/Buff/Buff_Boss41_1_skill08_Search.Buff_Boss41_1_skill08_Search_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7169
+      },
+      "Buff_Boss41_1_skill08_LockBreakSearch": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/Buff/Buff_Boss41_1_skill08_LockBreakSearch.Buff_Boss41_1_skill08_LockBreakSearch_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7170
+      },
+      "Buff_Boss41_1_skill08_LockBreak": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/Buff/Buff_Boss41_1_skill08_LockBreak.Buff_Boss41_1_skill08_LockBreak_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7171
+      },
+      "Buff_Boss41_1_skill08_Lock": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/Buff/Buff_Boss41_1_skill08_Lock.Buff_Boss41_1_skill08_Lock_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7172
+      },
+      "Buff_Boss41_1_skill08_HitStop": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/Buff/Buff_Boss41_1_skill08_HitStop.Buff_Boss41_1_skill08_HitStop_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7173
+      },
+      "Buff_Boss41_1_skill08_Counter": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/Buff/Buff_Boss41_1_skill08_Counter.Buff_Boss41_1_skill08_Counter_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7174
+      },
+      "GE_mon_boss41_1_act08_Out": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/Hit/GE_mon_boss41_1_act08_Out.GE_mon_boss41_1_act08_Out_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7175
+      },
+      "GE_Nimo_SuiCong1_Melee1_HitBack1": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Effect/GE_Nimo_SuiCong1_Melee1_HitBack1.GE_Nimo_SuiCong1_Melee1_HitBack1_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7176
+      },
+      "Buff_Player_Eri044_G_Kill": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_G_Kill.Buff_Player_Eri044_G_Kill_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7177
+      },
+      "Buff_Player_Eri044_G_Kill_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/Buff/Buff_Player_Eri044_G_Kill_Damage.Buff_Player_Eri044_G_Kill_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7178
+      },
+      "GE_Player_Nimo_Skill2_Hold2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Skill2_Hold2_Damage.GE_Player_Nimo_Skill2_Hold2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7179
+      },
+      "GE_Player_Nimo_Skill2_Hold3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Skill2_Hold3_Damage.GE_Player_Nimo_Skill2_Hold3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7180
+      },
+      "Buff_CantMove_D0291074": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_029/Dating/D0291074/Buff_CantMove_D0291074.Buff_CantMove_D0291074_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7181
+      },
+      "Buff_Nimo094_Level6_Extra_TagB": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Upgrade/Buff_Nimo094_Level6_Extra_TagB.Buff_Nimo094_Level6_Extra_TagB_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7182
+      },
+      "Buff_Eri044_Passive3": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_044_Eri/PassiveEffect/Buff_Eri044_Passive3.Buff_Eri044_Passive3_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6953
+      },
+      "GE_Player_Nimo_Skill3_Traction_Level4": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Effect/GE_Player_Nimo_Skill3_Traction_Level4.GE_Player_Nimo_Skill3_Traction_Level4_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7183
+      },
+      "GE_Player_Yao098_Melee7_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Damage/GE_Player_Yao098_Melee7_Damage.GE_Player_Yao098_Melee7_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7184
+      },
+      "GE_Player_Yao098_Melee6_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Damage/GE_Player_Yao098_Melee6_Damage.GE_Player_Yao098_Melee6_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7185
+      },
+      "GE_Player_Yao098_Melee5_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Damage/GE_Player_Yao098_Melee5_Damage.GE_Player_Yao098_Melee5_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7186
+      },
+      "GE_Player_Yao098_Melee4_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Damage/GE_Player_Yao098_Melee4_Damage.GE_Player_Yao098_Melee4_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7187
+      },
+      "GE_Player_Yao098_Melee3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Damage/GE_Player_Yao098_Melee3_Damage.GE_Player_Yao098_Melee3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7188
+      },
+      "GE_Player_Yao098_Melee2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Damage/GE_Player_Yao098_Melee2_Damage.GE_Player_Yao098_Melee2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7189
+      },
+      "GE_Player_Yao098_Melee1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Damage/GE_Player_Yao098_Melee1_Damage.GE_Player_Yao098_Melee1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7190
+      },
+      "GE_Player_Yao098_Melee7_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Effect/GE_Player_Yao098_Melee7_HitBack.GE_Player_Yao098_Melee7_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7191
+      },
+      "GE_Player_Yao098_Melee6_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Effect/GE_Player_Yao098_Melee6_HitBack.GE_Player_Yao098_Melee6_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7192
+      },
+      "GE_Player_Yao098_Melee5_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Effect/GE_Player_Yao098_Melee5_HitBack.GE_Player_Yao098_Melee5_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7193
+      },
+      "GE_Player_Yao098_Melee4_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Effect/GE_Player_Yao098_Melee4_HitBack.GE_Player_Yao098_Melee4_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7194
+      },
+      "GE_Player_Yao098_Melee3_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Effect/GE_Player_Yao098_Melee3_HitBack.GE_Player_Yao098_Melee3_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7195
+      },
+      "GE_Player_Yao098_Melee2_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Effect/GE_Player_Yao098_Melee2_HitBack.GE_Player_Yao098_Melee2_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7196
+      },
+      "GE_Player_Yao098_Melee1_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Effect/GE_Player_Yao098_Melee1_HitBack.GE_Player_Yao098_Melee1_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7197
+      },
+      "Buff_Abyss_Phase_017": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/Abyss/Phases/P17/Buff_Abyss_Phase_017.Buff_Abyss_Phase_017_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7198
+      },
+      "GE_poison_Debuff_BagDouble": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/GE_poison_Debuff_BagDouble.GE_poison_Debuff_BagDouble_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7199
+      },
+      "Buff_Reaction_5_Bag_Effect": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/BagActivity/commonEffect/Buff_Reaction_5_Bag_Effect.Buff_Reaction_5_Bag_Effect_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7200
+      },
+      "Buff_Reaction_GuangAn_Night": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction_GuangAn/Buff_Reaction_GuangAn_Night.Buff_Reaction_GuangAn_Night_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7201
+      },
+      "Buff_Reaction_GuangAn_Day": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction_GuangAn/Buff_Reaction_GuangAn_Day.Buff_Reaction_GuangAn_Day_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7202
+      },
+      "Buff_Reaction_ZhouXiang_Target_CD": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction_ZhouXiang/Buff_Reaction_ZhouXiang_Target_CD.Buff_Reaction_ZhouXiang_Target_CD_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7203
+      },
+      "Buff_Reaction_ZhouXiang_Target_CantMove": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction_ZhouXiang/Buff_Reaction_ZhouXiang_Target_CantMove.Buff_Reaction_ZhouXiang_Target_CantMove_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7204
+      },
+      "Buff_Reaction_ZhouXiang_Damage_Zhou": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction_ZhouXiang/Buff_Reaction_ZhouXiang_Damage_Zhou.Buff_Reaction_ZhouXiang_Damage_Zhou_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7205
+      },
+      "Buff_Reaction_ZhouXiang_Damage_Xiang": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction_ZhouXiang/Buff_Reaction_ZhouXiang_Damage_Xiang.Buff_Reaction_ZhouXiang_Damage_Xiang_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7206
+      },
+      "Buff_TPS_InfiniteReserveAmmo": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/TPS/Buff_TPS_InfiniteReserveAmmo.Buff_TPS_InfiniteReserveAmmo_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7207
+      },
+      "Buff_Boss41_1_ParryTag": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/Buff/Buff_Boss41_1_ParryTag.Buff_Boss41_1_ParryTag_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7208
+      },
+      "GE_boss_41_1_back_medium": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/Hit/GE_boss_41_1_back_medium.GE_boss_41_1_back_medium_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7209
+      },
+      "GE_mon_068_act05_Dmg02_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act05_Dmg02_BP.GE_mon_068_act05_Dmg02_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7210
+      },
+      "GE_mon_068_act05_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act05_Dmg01_BP.GE_mon_068_act05_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7211
+      },
+      "GE_mon_068_act04_Dmg03_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act04_Dmg03_BP.GE_mon_068_act04_Dmg03_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7212
+      },
+      "GE_mon_068_act04_Dmg02_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act04_Dmg02_BP.GE_mon_068_act04_Dmg02_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7213
+      },
+      "GE_mon_068_act04_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act04_Dmg01_BP.GE_mon_068_act04_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7214
+      },
+      "GE_mon_068_act03_Dmg02_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act03_Dmg02_BP.GE_mon_068_act03_Dmg02_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7215
+      },
+      "GE_mon_068_act03_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act03_Dmg01_BP.GE_mon_068_act03_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7216
+      },
+      "GE_mon_068_act02_Dmg03_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act02_Dmg03_BP.GE_mon_068_act02_Dmg03_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7217
+      },
+      "GE_mon_068_act02_Dmg02_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act02_Dmg02_BP.GE_mon_068_act02_Dmg02_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7218
+      },
+      "GE_mon_068_act02_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act02_Dmg01_BP.GE_mon_068_act02_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7219
+      },
+      "GE_mon_068_act01_Dmg04_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act01_Dmg04_BP.GE_mon_068_act01_Dmg04_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7220
+      },
+      "GE_mon_068_act01_Dmg03_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act01_Dmg03_BP.GE_mon_068_act01_Dmg03_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7221
+      },
+      "GE_mon_068_act01_Dmg02_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act01_Dmg02_BP.GE_mon_068_act01_Dmg02_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7222
+      },
+      "GE_mon_068_act01_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_68/GE/GE_mon_068_act01_Dmg01_BP.GE_mon_068_act01_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7223
+      },
+      "Buff_Nitsa_NoSkill": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Buff_Nitsa_NoSkill.Buff_Nitsa_NoSkill_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7224
+      },
+      "Buff_Nitsa_Super_Skill_BaTi": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_Super_Skill_BaTi.Buff_Nitsa_Super_Skill_BaTi_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7225
+      },
+      "GE_Player_Yao098_Skill2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Damage/GE_Player_Yao098_Skill2_Damage.GE_Player_Yao098_Skill2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7226
+      },
+      "GE_Player_Yao098_Skill1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Damage/GE_Player_Yao098_Skill1_Damage.GE_Player_Yao098_Skill1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7227
+      },
+      "GE_Player_Yao098_Melee9_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Damage/GE_Player_Yao098_Melee9_Damage.GE_Player_Yao098_Melee9_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7228
+      },
+      "GE_Player_Yao098_Melee8_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Damage/GE_Player_Yao098_Melee8_Damage.GE_Player_Yao098_Melee8_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7229
+      },
+      "GE_Player_Yao098_Skill2_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Effect/GE_Player_Yao098_Skill2_HitBack.GE_Player_Yao098_Skill2_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7230
+      },
+      "GE_Player_Yao098_Skill1_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Effect/GE_Player_Yao098_Skill1_HitBack.GE_Player_Yao098_Skill1_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7231
+      },
+      "GE_Player_Yao098_Melee9_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Effect/GE_Player_Yao098_Melee9_HitBack.GE_Player_Yao098_Melee9_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7232
+      },
+      "GE_Player_Yao098_Melee8_HitBack": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Effect/GE_Player_Yao098_Melee8_HitBack.GE_Player_Yao098_Melee8_HitBack_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7233
+      },
+      "Buff_Yao098_AttackEvadeCombo": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/MontageSelect/Buff_Yao098_AttackEvadeCombo.Buff_Yao098_AttackEvadeCombo_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7234
+      },
+      "Buff_Nimo_GSkill_Parry": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Buff/Buff_Nimo_GSkill_Parry.Buff_Nimo_GSkill_Parry_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7235
+      },
+      "Buff_Nitsa_Level5_DefUp_Qiantai": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level5/Buff_Nitsa_Level5_DefUp_Qiantai.Buff_Nitsa_Level5_DefUp_Qiantai_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7236
+      },
+      "Buff_Nitsa_AddBranch": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_AddBranch.Buff_Nitsa_AddBranch_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7237
+      },
+      "GE_Player_Nimo_SuiCong2_Melee2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_Melee2_Damage.GE_Player_Nimo_SuiCong2_Melee2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7238
+      },
+      "GE_Player_Nimo_SuiCong1_Melee5_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong1_Melee5_Damage.GE_Player_Nimo_SuiCong1_Melee5_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7240
+      },
+      "GE_Player_Nimo_SuiCong1_Melee4_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong1_Melee4_Damage.GE_Player_Nimo_SuiCong1_Melee4_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7241
+      },
+      "GE_Player_Nimo_SuiCong1_Melee3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong1_Melee3_Damage.GE_Player_Nimo_SuiCong1_Melee3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7242
+      },
+      "GE_Player_Nimo_SuiCong1_Melee2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong1_Melee2_Damage.GE_Player_Nimo_SuiCong1_Melee2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7243
+      },
+      "GE_Player_Nimo_SuiCong1_Melee1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong1_Melee1_Damage.GE_Player_Nimo_SuiCong1_Melee1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7244
+      },
+      "Buff_Nimo_SuiCong1_UltraSkill": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Effect/Buff_Nimo_SuiCong1_UltraSkill.Buff_Nimo_SuiCong1_UltraSkill_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7245
+      },
+      "GE_Player_Nimo_Melee4_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee4_1_Damage.GE_Player_Nimo_Melee4_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7246
+      },
+      "GE_Player_Nimo_Melee2_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee2_2_Damage.GE_Player_Nimo_Melee2_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7247
+      },
+      "GE_Player_Nimo_Melee2_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee2_1_Damage.GE_Player_Nimo_Melee2_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7248
+      },
+      "GE_Player_Nimo_Melee4_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee4_2_Damage.GE_Player_Nimo_Melee4_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7249
+      },
+      "GE_Player_Nimo_Melee4_3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee4_3_Damage.GE_Player_Nimo_Melee4_3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7250
+      },
+      "GE_Player_Nimo_Melee4_4_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee4_4_Damage.GE_Player_Nimo_Melee4_4_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7251
+      },
+      "Buff_Yao098_State2": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Buff/Buff_Yao098_State2.Buff_Yao098_State2_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7252
+      },
+      "Buff_Yao098_SkillSubCD": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Buff/Buff_Yao098_SkillSubCD.Buff_Yao098_SkillSubCD_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7253
+      },
+      "Buff_Yao098_SkillEX": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/MontageSelect/Buff_Yao098_SkillEX.Buff_Yao098_SkillEX_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7254
+      },
+      "GE_Player_Nimo_Melee5_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee5_1_Damage.GE_Player_Nimo_Melee5_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6804
+      },
+      "GE_Player_Nimo_Melee5_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Melee5_2_Damage.GE_Player_Nimo_Melee5_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7255
+      },
+      "GE_Player_Nimo_Branch_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Branch_1_Damage.GE_Player_Nimo_Branch_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6809
+      },
+      "GE_Player_Nimo_Branch_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Branch_2_Damage.GE_Player_Nimo_Branch_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7256
+      },
+      "GE_Player_Nimo_Branch_3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Branch_3_Damage.GE_Player_Nimo_Branch_3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7257
+      },
+      "GE_Player_Nitsa_Passive1_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/PassiveEffect/GE_Player_Nitsa_Passive1_1_Damage.GE_Player_Nitsa_Passive1_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7258
+      },
+      "Buff_Nitsa_CheckLeaveBattle": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Buff_Nitsa_CheckLeaveBattle.Buff_Nitsa_CheckLeaveBattle_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7260
+      },
+      "GE_mon_106c_act04_GrantCounter": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_106c/GE_mon_106c_act04_GrantCounter.GE_mon_106c_act04_GrantCounter_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7261
+      },
+      "GE_mon_106c_act04_OnHitFX": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_106c/GE_mon_106c_act04_OnHitFX.GE_mon_106c_act04_OnHitFX_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7262
+      },
+      "GE_mon_106c_act04_PlayHitFX": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_106c/GE_mon_106c_act04_PlayHitFX.GE_mon_106c_act04_PlayHitFX_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7263
+      },
+      "Buff_Nitsa_Level6_Super_Skill_BaTi": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level6/Buff_Nitsa_Level6_Super_Skill_BaTi.Buff_Nitsa_Level6_Super_Skill_BaTi_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7264
+      },
+      "Buff_Nitsa_Passive2_AnXing": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Buff_Nitsa_Passive2_AnXing.Buff_Nitsa_Passive2_AnXing_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7265
+      },
+      "GE_Player_Nimo_UltraSkill2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_UltraSkill2_Damage.GE_Player_Nimo_UltraSkill2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7259
+      },
+      "GE_Player_Nimo_Skill2_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Skill2_2_Damage.GE_Player_Nimo_Skill2_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7266
+      },
+      "GE_Player_Nimo_Skill2_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_Skill2_1_Damage.GE_Player_Nimo_Skill2_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7267
+      },
+      "GE_Player_Nimo_QTE_3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_QTE_3_Damage.GE_Player_Nimo_QTE_3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7268
+      },
+      "GE_Player_Nimo_QTE_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_QTE_2_Damage.GE_Player_Nimo_QTE_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7269
+      },
+      "GE_Player_Nimo_QTE_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Damage/GE_Player_Nimo_QTE_1_Damage.GE_Player_Nimo_QTE_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7270
+      },
+      "Buff_Yao098_SkillReset": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_098_Yao/Buff/Buff_Yao098_SkillReset.Buff_Yao098_SkillReset_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7271
+      },
+      "GE_Player_Nimo_SuiCong2_Skill3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_Skill3_Damage.GE_Player_Nimo_SuiCong2_Skill3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7272
+      },
+      "Buff_Nimo_SuiCong_Skill2": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Effect/Buff_Nimo_SuiCong_Skill2.Buff_Nimo_SuiCong_Skill2_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7273
+      },
+      "GE_FirearmDamageBase": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/GE_FirearmDamageBase.GE_FirearmDamageBase_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7275
+      },
+      "Ge_boss_41_act12_sword_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/Ge_boss_41_act12_sword_dam_BP.Ge_boss_41_act12_sword_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7276
+      },
+      "Ge_boss_41_act11_sword_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/Ge_boss_41_act11_sword_dam_BP.Ge_boss_41_act11_sword_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7277
+      },
+      "Ge_boss_41_1_summon_knight_bullet_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/Ge_boss_41_1_summon_knight_bullet_dam_BP.Ge_boss_41_1_summon_knight_bullet_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7278
+      },
+      "Ge_boss_41_1_summon_knight_act2_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/Ge_boss_41_1_summon_knight_act2_dam_BP.Ge_boss_41_1_summon_knight_act2_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7279
+      },
+      "Ge_boss_41_1_summon_knight_act1_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/Ge_boss_41_1_summon_knight_act1_dam_BP.Ge_boss_41_1_summon_knight_act1_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7280
+      },
+      "Ge_boss_41_act02_05_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act02/Ge_boss_41_act02_05_dam_BP.Ge_boss_41_act02_05_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7281
+      },
+      "Ge_boss_41_act02_04_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act02/Ge_boss_41_act02_04_dam_BP.Ge_boss_41_act02_04_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7282
+      },
+      "Ge_boss_41_act02_03_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act02/Ge_boss_41_act02_03_dam_BP.Ge_boss_41_act02_03_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7283
+      },
+      "Ge_boss_41_act02_02_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act02/Ge_boss_41_act02_02_dam_BP.Ge_boss_41_act02_02_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7284
+      },
+      "Ge_boss_41_act02_01_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act02/Ge_boss_41_act02_01_dam_BP.Ge_boss_41_act02_01_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7285
+      },
+      "Ge_boss_41_act03_03_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act03/Ge_boss_41_act03_03_dam_BP.Ge_boss_41_act03_03_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7286
+      },
+      "Ge_boss_41_act03_02_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act03/Ge_boss_41_act03_02_dam_BP.Ge_boss_41_act03_02_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7287
+      },
+      "Ge_boss_41_act03_01_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act03/Ge_boss_41_act03_01_dam_BP.Ge_boss_41_act03_01_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7288
+      },
+      "Ge_boss_41_act04_04_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act04/Ge_boss_41_act04_04_dam_BP.Ge_boss_41_act04_04_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7289
+      },
+      "Ge_boss_41_act04_03_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act04/Ge_boss_41_act04_03_dam_BP.Ge_boss_41_act04_03_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7290
+      },
+      "Ge_boss_41_act04_02_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act04/Ge_boss_41_act04_02_dam_BP.Ge_boss_41_act04_02_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7291
+      },
+      "Ge_boss_41_act04_01_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act04/Ge_boss_41_act04_01_dam_BP.Ge_boss_41_act04_01_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7292
+      },
+      "Ge_boss_41_act05_03_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act05/Ge_boss_41_act05_03_dam_BP.Ge_boss_41_act05_03_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7293
+      },
+      "Ge_boss_41_act05_02_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act05/Ge_boss_41_act05_02_dam_BP.Ge_boss_41_act05_02_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7294
+      },
+      "Ge_boss_41_act05_01_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act05/Ge_boss_41_act05_01_dam_BP.Ge_boss_41_act05_01_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7295
+      },
+      "Ge_boss_41_act06_01_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act06/Ge_boss_41_act06_01_dam_BP.Ge_boss_41_act06_01_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7296
+      },
+      "Ge_boss_41_act07_01_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act07/Ge_boss_41_act07_01_dam_BP.Ge_boss_41_act07_01_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7297
+      },
+      "Ge_boss_41_act08_02_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act08/Ge_boss_41_act08_02_dam_BP.Ge_boss_41_act08_02_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7298
+      },
+      "Ge_boss_41_act08_01_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act08/Ge_boss_41_act08_01_dam_BP.Ge_boss_41_act08_01_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7299
+      },
+      "Ge_boss_41_act09_01_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act09/Ge_boss_41_act09_01_dam_BP.Ge_boss_41_act09_01_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7300
+      },
+      "Ge_boss_41_act10_01_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act10/Ge_boss_41_act10_01_dam_BP.Ge_boss_41_act10_01_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7301
+      },
+      "Ge_boss_41_act13_04_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act13/Ge_boss_41_act13_04_dam_BP.Ge_boss_41_act13_04_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7302
+      },
+      "Ge_boss_41_act13_03_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act13/Ge_boss_41_act13_03_dam_BP.Ge_boss_41_act13_03_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7303
+      },
+      "Ge_boss_41_act13_02_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act13/Ge_boss_41_act13_02_dam_BP.Ge_boss_41_act13_02_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7304
+      },
+      "Ge_boss_41_act13_01_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act13/Ge_boss_41_act13_01_dam_BP.Ge_boss_41_act13_01_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7305
+      },
+      "GE_Boss_41_2_act01_Dmg_3_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act01_Dmg_3_BP.GE_Boss_41_2_act01_Dmg_3_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7306
+      },
+      "GE_Boss_41_2_act01_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act01_Dmg_2_BP.GE_Boss_41_2_act01_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7307
+      },
+      "GE_Boss_41_2_act01_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act01_Dmg_1_BP.GE_Boss_41_2_act01_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7308
+      },
+      "GE_mon_106a_act03_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_106a/GE_mon_106a_act03_back.GE_mon_106a_act03_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7309
+      },
+      "GE_mon_106a_act02_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_106a/GE_mon_106a_act02_Dmg01_BP.GE_mon_106a_act02_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7310
+      },
+      "GE_mon_106a_act01_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_106a/GE_mon_106a_act01_Dmg01_BP.GE_mon_106a_act01_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7311
+      },
+      "GE_mon_106a_act01_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_106a/GE_mon_106a_act01_back.GE_mon_106a_act01_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7312
+      },
+      "GE_mon_106b_act03_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_106b/GE_mon_106b_act03_back.GE_mon_106b_act03_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7313
+      },
+      "GE_mon_106b_act02_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_106b/GE_mon_106b_act02_Dmg01_BP.GE_mon_106b_act02_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7314
+      },
+      "GE_mon_106b_act01_Dmg01_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_106b/GE_mon_106b_act01_Dmg01_BP.GE_mon_106b_act01_Dmg01_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7315
+      },
+      "GE_mon_106b_act01_back": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/mon_106b/GE_mon_106b_act01_back.GE_mon_106b_act01_back_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7316
+      },
+      "Buff_Nitsa_Level6_Check_Critdamage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Upgrade/Level6_EX/Buff_Nitsa_Level6_Check_Critdamage.Buff_Nitsa_Level6_Check_Critdamage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7317
+      },
+      "GE_Player_Nimo_SuiCong2_Skill2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_Skill2_Damage.GE_Player_Nimo_SuiCong2_Skill2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7274
+      },
+      "GE_Player_Nimo_SuiCong2_QTE_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_QTE_Damage.GE_Player_Nimo_SuiCong2_QTE_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7318
+      },
+      "GE_Player_Nimo_SuiCong2_UltraSkill_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_UltraSkill_Damage.GE_Player_Nimo_SuiCong2_UltraSkill_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7319
+      },
+      "GE_Player_Nimo_SuiCong2_Melee1_4_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_Melee1_4_Damage.GE_Player_Nimo_SuiCong2_Melee1_4_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7320
+      },
+      "GE_Player_Nimo_SuiCong2_Melee1_3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_Melee1_3_Damage.GE_Player_Nimo_SuiCong2_Melee1_3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7321
+      },
+      "GE_Player_Nimo_SuiCong2_Melee1_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_Melee1_2_Damage.GE_Player_Nimo_SuiCong2_Melee1_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7322
+      },
+      "GE_Player_Nimo_SuiCong2_Melee1_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_Melee1_1_Damage.GE_Player_Nimo_SuiCong2_Melee1_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7323
+      },
+      "GE_Player_Nimo_SuiCong1_Melee1_4_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong1_Melee1_4_Damage.GE_Player_Nimo_SuiCong1_Melee1_4_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7324
+      },
+      "GE_Player_Nimo_SuiCong1_Melee1_3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong1_Melee1_3_Damage.GE_Player_Nimo_SuiCong1_Melee1_3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7325
+      },
+      "GE_Player_Nimo_SuiCong1_Melee1_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong1_Melee1_2_Damage.GE_Player_Nimo_SuiCong1_Melee1_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7326
+      },
+      "GE_Player_Nimo_SuiCong1_Melee1_1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong1_Melee1_1_Damage.GE_Player_Nimo_SuiCong1_Melee1_1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7327
+      },
+      "Buff_Nimo_Skill_cheat_1": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Buff/Buff_Nimo_Skill_cheat_1.Buff_Nimo_Skill_cheat_1_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7328
+      },
+      "Buff_ChangeRobot": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Character/Robot/Buff_ChangeRobot.Buff_ChangeRobot_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7329
+      },
+      "Buff_Nimo_Skill_cheat_2": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_094_Nimo/Buff/Buff_Nimo_Skill_cheat_2.Buff_Nimo_Skill_cheat_2_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6802
+      },
+      "GE_Boss_41_2_act13_Dmg_5_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act13_Dmg_5_BP.GE_Boss_41_2_act13_Dmg_5_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6805
+      },
+      "GE_Boss_41_2_act13_Dmg_4_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act13_Dmg_4_BP.GE_Boss_41_2_act13_Dmg_4_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 6807
+      },
+      "GE_Boss_41_2_act13_Dmg_3_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act13_Dmg_3_BP.GE_Boss_41_2_act13_Dmg_3_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7239
+      },
+      "GE_Boss_41_2_act13_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act13_Dmg_2_BP.GE_Boss_41_2_act13_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7330
+      },
+      "GE_Boss_41_2_act13_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act13_Dmg_1_BP.GE_Boss_41_2_act13_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7331
+      },
+      "GE_Boss_41_2_act13_Bullet_Dmg_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act13_Bullet_Dmg_BP.GE_Boss_41_2_act13_Bullet_Dmg_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7332
+      },
+      "GE_Boss_41_2_act12_Dmg_3_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act12_Dmg_3_BP.GE_Boss_41_2_act12_Dmg_3_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7333
+      },
+      "GE_Boss_41_2_act12_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act12_Dmg_2_BP.GE_Boss_41_2_act12_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7334
+      },
+      "GE_Boss_41_2_act12_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act12_Dmg_1_BP.GE_Boss_41_2_act12_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7335
+      },
+      "GE_Boss_41_2_act12_DmgBox_Dmg_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act12_DmgBox_Dmg_BP.GE_Boss_41_2_act12_DmgBox_Dmg_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7336
+      },
+      "GE_Boss_41_2_act11_Dmg_5_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act11_Dmg_5_BP.GE_Boss_41_2_act11_Dmg_5_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7337
+      },
+      "GE_Boss_41_2_act11_Dmg_4_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act11_Dmg_4_BP.GE_Boss_41_2_act11_Dmg_4_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7338
+      },
+      "GE_Boss_41_2_act11_Dmg_3_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act11_Dmg_3_BP.GE_Boss_41_2_act11_Dmg_3_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7339
+      },
+      "GE_Boss_41_2_act11_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act11_Dmg_2_BP.GE_Boss_41_2_act11_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7340
+      },
+      "GE_Boss_41_2_act11_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act11_Dmg_1_BP.GE_Boss_41_2_act11_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7341
+      },
+      "GE_Boss_41_2_act11_DmgBox_Dmg_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act11_DmgBox_Dmg_BP.GE_Boss_41_2_act11_DmgBox_Dmg_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7342
+      },
+      "GE_Boss_41_2_act10_Dmg_4_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act10_Dmg_4_BP.GE_Boss_41_2_act10_Dmg_4_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7343
+      },
+      "GE_Boss_41_2_act10_Dmg_3_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act10_Dmg_3_BP.GE_Boss_41_2_act10_Dmg_3_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7344
+      },
+      "GE_Boss_41_2_act10_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act10_Dmg_2_BP.GE_Boss_41_2_act10_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7345
+      },
+      "GE_Boss_41_2_act10_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act10_Dmg_1_BP.GE_Boss_41_2_act10_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7346
+      },
+      "GE_Boss_41_2_act10_Bullet_Dmg_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act10_Bullet_Dmg_BP.GE_Boss_41_2_act10_Bullet_Dmg_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7347
+      },
+      "GE_Boss_41_2_act09_Dmg_3_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act09_Dmg_3_BP.GE_Boss_41_2_act09_Dmg_3_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7348
+      },
+      "GE_Boss_41_2_act09_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act09_Dmg_2_BP.GE_Boss_41_2_act09_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7349
+      },
+      "GE_Boss_41_2_act09_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act09_Dmg_1_BP.GE_Boss_41_2_act09_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7350
+      },
+      "GE_Boss_41_2_act08_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act08_Dmg_2_BP.GE_Boss_41_2_act08_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7351
+      },
+      "GE_Boss_41_2_act08_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act08_Dmg_1_BP.GE_Boss_41_2_act08_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7352
+      },
+      "GE_Boss_41_2_act07_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act07_Dmg_2_BP.GE_Boss_41_2_act07_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7353
+      },
+      "GE_Boss_41_2_act07_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act07_Dmg_1_BP.GE_Boss_41_2_act07_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7354
+      },
+      "GE_Boss_41_2_act06_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act06_Dmg_1_BP.GE_Boss_41_2_act06_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7355
+      },
+      "GE_Boss_41_2_act05_Dmg_6_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act05_Dmg_6_BP.GE_Boss_41_2_act05_Dmg_6_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7356
+      },
+      "GE_Boss_41_2_act05_Dmg_5_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act05_Dmg_5_BP.GE_Boss_41_2_act05_Dmg_5_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7357
+      },
+      "GE_Boss_41_2_act05_Dmg_4_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act05_Dmg_4_BP.GE_Boss_41_2_act05_Dmg_4_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7358
+      },
+      "GE_Boss_41_2_act05_Dmg_3_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act05_Dmg_3_BP.GE_Boss_41_2_act05_Dmg_3_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7359
+      },
+      "GE_Boss_41_2_act05_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act05_Dmg_2_BP.GE_Boss_41_2_act05_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7360
+      },
+      "GE_Boss_41_2_act05_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act05_Dmg_1_BP.GE_Boss_41_2_act05_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7361
+      },
+      "GE_Boss_41_2_act04_Dmg_4_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act04_Dmg_4_BP.GE_Boss_41_2_act04_Dmg_4_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7362
+      },
+      "GE_Boss_41_2_act04_Dmg_3_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act04_Dmg_3_BP.GE_Boss_41_2_act04_Dmg_3_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7363
+      },
+      "GE_Boss_41_2_act04_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act04_Dmg_2_BP.GE_Boss_41_2_act04_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7364
+      },
+      "GE_Boss_41_2_act04_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act04_Dmg_1_BP.GE_Boss_41_2_act04_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7365
+      },
+      "GE_Boss_41_2_act03_Dmg_3_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act03_Dmg_3_BP.GE_Boss_41_2_act03_Dmg_3_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7366
+      },
+      "GE_Boss_41_2_act03_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act03_Dmg_2_BP.GE_Boss_41_2_act03_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7367
+      },
+      "GE_Boss_41_2_act03_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act03_Dmg_1_BP.GE_Boss_41_2_act03_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7368
+      },
+      "GE_Boss_41_2_act02_Dmg_2_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act02_Dmg_2_BP.GE_Boss_41_2_act02_Dmg_2_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7369
+      },
+      "GE_Boss_41_2_act02_Dmg_1_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/boss_41_2/GE/GE_Boss_41_2_act02_Dmg_1_BP.GE_Boss_41_2_act02_Dmg_1_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7370
+      },
+      "GE_Player_Nitsa_Melee4_4_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_Melee4_4_Damage.GE_Player_Nitsa_Melee4_4_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7371
+      },
+      "GE_Player_Nitsa_Melee3_3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Damage/GE_Player_Nitsa_Melee3_3_Damage.GE_Player_Nitsa_Melee3_3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7372
+      },
+      "Buff_Reaction_GuangAn_Guang": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction_GuangAn/Buff_Reaction_GuangAn_Guang.Buff_Reaction_GuangAn_Guang_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7373
+      },
+      "GE_Player_Nimo_SuiCong2_Skill3_2_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_Skill3_2_Damage.GE_Player_Nimo_SuiCong2_Skill3_2_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7374
+      },
+      "Buff_Skia_ShadowMeleeWindow": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_008_Skia/Effect/Buff_Skia_ShadowMeleeWindow.Buff_Skia_ShadowMeleeWindow_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7375
+      },
+      "GE_Player_Female051_unarmed_UltraSkill4_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/F/Damage/GE_Player_Female051_unarmed_UltraSkill4_Damage_gunplay.GE_Player_Female051_unarmed_UltraSkill4_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7376
+      },
+      "GE_Player_Female051_unarmed_UltraSkill3_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/F/Damage/GE_Player_Female051_unarmed_UltraSkill3_Damage_gunplay.GE_Player_Female051_unarmed_UltraSkill3_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7377
+      },
+      "GE_Player_Female051_unarmed_UltraSkill2_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/F/Damage/GE_Player_Female051_unarmed_UltraSkill2_Damage_gunplay.GE_Player_Female051_unarmed_UltraSkill2_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7378
+      },
+      "GE_Player_Female051_unarmed_UltraSkill1_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/F/Damage/GE_Player_Female051_unarmed_UltraSkill1_Damage_gunplay.GE_Player_Female051_unarmed_UltraSkill1_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7379
+      },
+      "GE_Player_Female051_unarmed_Melee5_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/F/Damage/GE_Player_Female051_unarmed_Melee5_Damage_gunplay.GE_Player_Female051_unarmed_Melee5_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7380
+      },
+      "GE_Player_Female051_unarmed_Melee4_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/F/Damage/GE_Player_Female051_unarmed_Melee4_Damage_gunplay.GE_Player_Female051_unarmed_Melee4_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7381
+      },
+      "GE_Player_Female051_unarmed_Melee4_2_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/F/Damage/GE_Player_Female051_unarmed_Melee4_2_Damage_gunplay.GE_Player_Female051_unarmed_Melee4_2_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7382
+      },
+      "GE_Player_Female051_unarmed_Melee4_1_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/F/Damage/GE_Player_Female051_unarmed_Melee4_1_Damage_gunplay.GE_Player_Female051_unarmed_Melee4_1_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7383
+      },
+      "GE_Player_Female051_unarmed_Melee3_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/F/Damage/GE_Player_Female051_unarmed_Melee3_Damage_gunplay.GE_Player_Female051_unarmed_Melee3_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7384
+      },
+      "GE_Player_Female051_unarmed_Melee2_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/F/Damage/GE_Player_Female051_unarmed_Melee2_Damage_gunplay.GE_Player_Female051_unarmed_Melee2_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7385
+      },
+      "GE_Player_Female051_unarmed_Melee1_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/F/Damage/GE_Player_Female051_unarmed_Melee1_Damage_gunplay.GE_Player_Female051_unarmed_Melee1_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7386
+      },
+      "GE_Player_Female046_unarmed_UltraSkill4_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/M/Damage/GE_Player_Female046_unarmed_UltraSkill4_Damage_gunplay.GE_Player_Female046_unarmed_UltraSkill4_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7387
+      },
+      "GE_Player_Female046_unarmed_UltraSkill3_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/M/Damage/GE_Player_Female046_unarmed_UltraSkill3_Damage_gunplay.GE_Player_Female046_unarmed_UltraSkill3_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7388
+      },
+      "GE_Player_Female046_unarmed_UltraSkill2_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/M/Damage/GE_Player_Female046_unarmed_UltraSkill2_Damage_gunplay.GE_Player_Female046_unarmed_UltraSkill2_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7389
+      },
+      "GE_Player_Female046_unarmed_UltraSkill1_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/M/Damage/GE_Player_Female046_unarmed_UltraSkill1_Damage_gunplay.GE_Player_Female046_unarmed_UltraSkill1_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7390
+      },
+      "GE_Player_Female046_unarmed_Melee5_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/M/Damage/GE_Player_Female046_unarmed_Melee5_Damage_gunplay.GE_Player_Female046_unarmed_Melee5_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7391
+      },
+      "GE_Player_Female046_unarmed_Melee4_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/M/Damage/GE_Player_Female046_unarmed_Melee4_Damage_gunplay.GE_Player_Female046_unarmed_Melee4_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7392
+      },
+      "GE_Player_Female046_unarmed_Melee4_2_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/M/Damage/GE_Player_Female046_unarmed_Melee4_2_Damage_gunplay.GE_Player_Female046_unarmed_Melee4_2_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7393
+      },
+      "GE_Player_Female046_unarmed_Melee4_1_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/M/Damage/GE_Player_Female046_unarmed_Melee4_1_Damage_gunplay.GE_Player_Female046_unarmed_Melee4_1_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7394
+      },
+      "GE_Player_Female046_unarmed_Melee3_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/M/Damage/GE_Player_Female046_unarmed_Melee3_Damage_gunplay.GE_Player_Female046_unarmed_Melee3_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7395
+      },
+      "GE_Player_Female046_unarmed_Melee2_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/M/Damage/GE_Player_Female046_unarmed_Melee2_Damage_gunplay.GE_Player_Female046_unarmed_Melee2_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7396
+      },
+      "GE_Player_Female046_unarmed_Melee1_Damage_gunplay": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/UnArmed/M/Damage/GE_Player_Female046_unarmed_Melee1_Damage_gunplay.GE_Player_Female046_unarmed_Melee1_Damage_gunplay_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7397
+      },
+      "Buff_Reaction_GuangAn_Guang_Display": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction_GuangAn/Buff_Reaction_GuangAn_Guang_Display.Buff_Reaction_GuangAn_Guang_Display_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7398
+      },
+      "Buff_Reaction_GuangAn_An_Display": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction_GuangAn/Buff_Reaction_GuangAn_An_Display.Buff_Reaction_GuangAn_An_Display_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7399
+      },
+      "Buff_Reaction_GuangAn_An": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Buff/element/Reaction/ReactionEffect/Reaction_GuangAn/Buff_Reaction_GuangAn_An.Buff_Reaction_GuangAn_An_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7400
+      },
+      "Buff_Gunplay_TimeStop": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/TimeStop/Buff_Gunplay_TimeStop.Buff_Gunplay_TimeStop_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7401
+      },
+      "Ge_boss_41_act07_02_dam_BP": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Boss_41_1/DamageGE/act07/Ge_boss_41_act07_02_dam_BP.Ge_boss_41_act07_02_dam_BP_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7402
+      },
+      "GE_Player_Nimo_SuiCong2_Melee4_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_Melee4_Damage.GE_Player_Nimo_SuiCong2_Melee4_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7403
+      },
+      "GE_Player_Nimo_SuiCong2_Melee3_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_Melee3_Damage.GE_Player_Nimo_SuiCong2_Melee3_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7404
+      },
+      "GE_Player_Nimo_SuiCong2_Melee1_Damage": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Monster/Nimo_SuiCong/Damage/GE_Player_Nimo_SuiCong2_Melee1_Damage.GE_Player_Nimo_SuiCong2_Melee1_Damage_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7405
+      },
+      "Buff_Nitsa_NoSkill_into": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Buff_Nitsa_NoSkill_into.Buff_Nitsa_NoSkill_into_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7406
+      },
+      "Buff_Nitsa_CheckBlue": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Buff_Nitsa_CheckBlue.Buff_Nitsa_CheckBlue_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7407
+      },
+      "Buff_Nitsa_SupSkill_into_Stop": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_SupSkill_into_Stop.Buff_Nitsa_SupSkill_into_Stop_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7408
+      },
+      "Buff_Nitsa_Super_Melee_BaTi": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Buff/Effect/Buff_Nitsa_Super_Melee_BaTi.Buff_Nitsa_Super_Melee_BaTi_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7409
+      },
+      "Buff_Nitsa078_Bluecount": {
+        "GameplayEffectClass": {
+          "AssetPathName": "/Game/Blueprints/Abilities/Player/Ability_078_Nitsa/Resource/Buff_Nitsa078_Bluecount.Buff_Nitsa078_Bluecount_C",
+          "SubPathString": ""
+        },
+        "UniqueIndex": 7410
       }
     }
   }

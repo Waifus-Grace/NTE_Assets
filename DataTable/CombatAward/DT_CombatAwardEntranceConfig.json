@@ -683,6 +683,102 @@
           "fork_MotorCandy",
           "fork_BlastCandy"
         ]
+      },
+      "CombatAward_08": {
+        "StartDateTime": {
+          "MainlandTime": {
+            "Year": 2026,
+            "Month": 12,
+            "Day": 17,
+            "Hour": 6,
+            "minute": 30,
+            "Second": 0
+          },
+          "OverseaTime": {
+            "Year": 2026,
+            "Month": 12,
+            "Day": 22,
+            "Hour": 22,
+            "minute": 30,
+            "Second": 0
+          },
+          "OverseaUseUTCTime": true
+        },
+        "EndDateTime": {
+          "MainlandTime": {
+            "Year": 2027,
+            "Month": 1,
+            "Day": 28,
+            "Hour": 0,
+            "minute": 0,
+            "Second": 0
+          },
+          "OverseaTime": {
+            "Year": 2027,
+            "Month": 2,
+            "Day": 2,
+            "Hour": 16,
+            "minute": 0,
+            "Second": 0
+          },
+          "OverseaUseUTCTime": true
+        },
+        "AwardConfigPackId": "CombatAward2",
+        "MaxLevel": 80,
+        "InitialCertificateConfigId": "InitialCertificate",
+        "AdvancedCertificateConfigId": "AdvancedCertificat08",
+        "BuyCertificateAwardArray": [],
+        "CostCapitalItem": {
+          "ItemID": "Annulith",
+          "Amount": 100
+        },
+        "CapitalByExp": 1000,
+        "DailyQuestArray": [
+          "CombatAwardDailyQuest_01",
+          "CombatAwardDailyQuest_02",
+          "CombatAwardDailyQuest_03",
+          "CombatAwardDailyQuest_04"
+        ],
+        "WeeklyQuestArray": [
+          "CombatAwardWeeklyQuest_01",
+          "CombatAwardWeeklyQuest_02",
+          "CombatAwardWeeklyQuest_03",
+          "CombatAwardWeeklyQuest_04",
+          "CombatAwardWeeklyQuest_05",
+          "CombatAwardWeeklyQuest_06",
+          "CombatAwardWeeklyQuest_07",
+          "CombatAwardWeeklyQuest_08"
+        ],
+        "OnceQuestArray": [
+          "CombatAwardOnceQuest08_01",
+          "CombatAwardOnceQuest08_02",
+          "CombatAwardOnceQuest08_03",
+          "CombatAwardOnceQuest08_04",
+          "CombatAwardOnceQuest08_05",
+          "CombatAwardOnceQuest08_06",
+          "CombatAwardOnceQuest08_07",
+          "CombatAwardOnceQuest08_08",
+          "CombatAwardOnceQuest08_09",
+          "CombatAwardOnceQuest08_10"
+        ],
+        "WeeklyGetMaxExp": 12000,
+        "InitialCardProductID": "com.pwrd.yihuan.pass.68",
+        "InitialCardMailID": "BPPurchaseException68",
+        "AdvancedCardProductID": "com.pwrd.yihuan.pass.128",
+        "AdvancedCardMailID": "BPPurchaseException128",
+        "UpgradeCardProductID": "com.pwrd.yihuan.pass.60",
+        "UpgradeCardMailID": "BPPurchaseException60",
+        "OverTimeAwardMailID": "BPUnclaimedAwards",
+        "TotalAwardShow": "drop_combat_levelup2",
+        "ExtraAwardShow": "drop_combat_unlock_08",
+        "ActiveCertificateLevelAwardShow": "drop_combat_unlock_08",
+        "ForkShowArray": [
+          "fork_BoxingCandy",
+          "fork_KnightCandy",
+          "fork_ThiefCandy",
+          "fork_MotorCandy",
+          "fork_BlastCandy"
+        ]
       }
     }
   }

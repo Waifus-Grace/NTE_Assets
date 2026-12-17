@@ -1043,6 +1043,107 @@
           }
         ],
         "DinnerActorMap": []
+      },
+      "exe_canteen": {
+        "DinnerActionMap": [
+          {
+            "Key": "talk",
+            "Value": {
+              "Montages": [
+                {
+                  "Role": "EDatingRole::Player",
+                  "ActionMontageMap": [
+                    {
+                      "Key": "1046",
+                      "Value": {
+                        "ObjectName": "AnimMontage'player_m_date_exe_breath_loop_Montage'",
+                        "ObjectPath": "/Game/Characters/Player/046_male/animation/date/player_m_date_exe_breath_loop_Montage.0"
+                      }
+                    },
+                    {
+                      "Key": "1051",
+                      "Value": {
+                        "ObjectName": "AnimMontage'player_f_date_exe_breath_loop_Montage'",
+                        "ObjectPath": "/Game/Characters/Player/051_female/animation/Date/player_f_date_exe_breath_loop_Montage.0"
+                      }
+                    }
+                  ],
+                  "CAS_ActionMap": []
+                }
+              ],
+              "DisplayName": "",
+              "icon": null,
+              "DateEatMontageName": "Date_execateen_breath"
+            }
+          }
+        ],
+        "DinnerActorMap": []
+      },
+      "firework_Nitsa": {
+        "DinnerActionMap": [
+          {
+            "Key": "firework_Nitsa",
+            "Value": {
+              "Montages": [
+                {
+                  "Role": "EDatingRole::Player",
+                  "ActionMontageMap": [
+                    {
+                      "Key": "1046",
+                      "Value": {
+                        "ObjectName": "AnimMontage'npc_player_m_Nitsa_date_Fireworks_eat_Montage'",
+                        "ObjectPath": "/Game/Characters/Player/046_male/animation/date/npc_player_m_Nitsa_date_Fireworks_eat_Montage.0"
+                      }
+                    },
+                    {
+                      "Key": "1051",
+                      "Value": {
+                        "ObjectName": "AnimMontage'npc_player_f_Nitsa_date_Fireworks_eat_Montage'",
+                        "ObjectPath": "/Game/Characters/Player/051_female/animation/Date/npc_player_f_Nitsa_date_Fireworks_eat_Montage.0"
+                      }
+                    }
+                  ],
+                  "CAS_ActionMap": []
+                }
+              ],
+              "DisplayName": "",
+              "icon": {
+                "ObjectName": "Texture2D'YH_UI_Likeability_Butten_09'",
+                "ObjectPath": "/Game/UI/UI/likeability/Date/YH_UI_Likeability_Butten_09.0"
+              },
+              "DateEatMontageName": "Date_Nitsa_EatWait"
+            }
+          }
+        ],
+        "DinnerActorMap": []
+      },
+      "firework_Nitsa1": {
+        "DinnerActionMap": [
+          {
+            "Key": "firework_Nitsa1",
+            "Value": {
+              "Montages": [],
+              "DisplayName": "",
+              "icon": null,
+              "DateEatMontageName": ""
+            }
+          }
+        ],
+        "DinnerActorMap": []
+      },
+      "Bigfish_Nitsa": {
+        "DinnerActionMap": [
+          {
+            "Key": "Bigfish_Nitsa",
+            "Value": {
+              "Montages": [],
+              "DisplayName": "",
+              "icon": null,
+              "DateEatMontageName": ""
+            }
+          }
+        ],
+        "DinnerActorMap": []
       }
     }
   }

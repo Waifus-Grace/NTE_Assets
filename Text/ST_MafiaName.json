@@ -1,0 +1,21 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_MafiaName",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Text/ST_MafiaName",
+    "StringTable": {
+      "TableNamespace": "ST_MafiaName",
+      "KeysToEntries": {
+        "MafiaName_001": "天鸟会",
+        "MafiaName_002": "三狸会",
+        "MafiaName_003": "迦楼罗",
+        "MafiaName_Group_00101": "天鸟会-坂本组",
+        "MafiaName_Group_00102": "天鸟会-柯里尼家族",
+        "MafiaName_Group_00103": "天鸟会-莲沼组"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

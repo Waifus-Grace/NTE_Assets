@@ -1,0 +1,65 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_ActivityQuestPopup",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/DT_ActivityQuestPopup",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'HTActivityQuestPopupRow'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "Gang20Intro_Test": {
+        "PopupUIID": "ActivityQuestPopup",
+        "ActiveCondition": [
+          {
+            "QuestId": "L200001"
+          }
+        ],
+        "Entries": [
+          {
+            "QuestId": "L200001",
+            "Title": {
+              "TableId": "/Game/Text/ST_ActivityQuestPopup.ST_ActivityQuestPopup",
+              "Key": "Gang20TestTitle",
+              "SourceString": "黑帮都市主线",
+              "LocalizedString": "黑帮都市主线"
+            },
+            "Description": {
+              "TableId": "/Game/Text/ST_ActivityQuestPopup.ST_ActivityQuestPopup",
+              "Key": "Gang20TestDesc",
+              "SourceString": "翳约你今晚八点会面。",
+              "LocalizedString": "翳约你今晚八点会面。"
+            },
+            "Image": {
+              "AssetPathName": "/Game/UI/UI/Quest/ReviewQuest/UI_YH_JQHG_MainEpisodes_Images_001.UI_YH_JQHG_MainEpisodes_Images_001",
+              "SubPathString": ""
+            }
+          },
+          {
+            "QuestId": "S112101",
+            "Title": {
+              "TableId": "/Game/Text/ST_SideQuest_DYD.ST_SideQuest_DYD",
+              "Key": "S112101_QuestName",
+              "SourceString": "创立库霸分部",
+              "LocalizedString": "创立库霸分部"
+            },
+            "Description": {
+              "TableId": "/Game/Text/ST_ActivityQuestPopup.ST_ActivityQuestPopup",
+              "Key": "KubaTestDesc",
+              "SourceString": "前往库霸快送站。",
+              "LocalizedString": "前往库霸快送站。"
+            },
+            "Image": {
+              "AssetPathName": "/Game/UI/UI/DeliveryCompany/LogisticsrelationNetwork/UI_YH_Kool_Relationship_List_images_001.UI_YH_Kool_Relationship_List_images_001",
+              "SubPathString": ""
+            }
+          }
+        ]
+      }
+    }
+  }
+]

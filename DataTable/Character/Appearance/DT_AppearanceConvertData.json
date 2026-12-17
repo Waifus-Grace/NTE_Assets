@@ -1,0 +1,39 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_AppearanceConvertData",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Character/Appearance/DT_AppearanceConvertData",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'AppearanceConvertData'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "Fashion_1019_nighty": {
+        "Time": {
+          "MainlandTime": {
+            "Year": 2037,
+            "Month": 12,
+            "Day": 17,
+            "Hour": 6,
+            "minute": 30,
+            "Second": 0
+          },
+          "OverseaTime": {
+            "Year": 0,
+            "Month": 0,
+            "Day": 0,
+            "Hour": 0,
+            "minute": 0,
+            "Second": 0
+          },
+          "OverseaUseUTCTime": true
+        },
+        "TargetFashionID": "Fashion_1019_nighty_Re"
+      }
+    }
+  }
+]

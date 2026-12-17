@@ -19,7 +19,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_1",
           "SourceString": "微型鉴定仪器",
-          "LocalizedString": "Micro Appraisal Device"
+          "LocalizedString": "微型鉴定仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -36,7 +36,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_1_Desc",
           "SourceString": "随机展示1件藏品。",
-          "LocalizedString": "Reveals 1 random collectible."
+          "LocalizedString": "随机展示1件藏品。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -54,6 +54,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -65,7 +66,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_2",
           "SourceString": "小型鉴定仪器",
-          "LocalizedString": "Small Appraisal Device"
+          "LocalizedString": "小型鉴定仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -82,7 +83,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_2_Desc",
           "SourceString": "随机展示2件藏品。",
-          "LocalizedString": "Reveals 2 random collectibles."
+          "LocalizedString": "随机展示2件藏品。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -100,6 +101,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -111,7 +113,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_3",
           "SourceString": "中型鉴定仪器",
-          "LocalizedString": "Medium Appraisal Device"
+          "LocalizedString": "中型鉴定仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -128,7 +130,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_3_Desc",
           "SourceString": "随机展示3件藏品。",
-          "LocalizedString": "Reveals 3 random collectibles."
+          "LocalizedString": "随机展示3件藏品。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -146,6 +148,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -157,7 +160,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_4",
           "SourceString": "大型鉴定仪器",
-          "LocalizedString": "Large Appraisal Device"
+          "LocalizedString": "大型鉴定仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -174,7 +177,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_4_Desc",
           "SourceString": "随机展示5件藏品。",
-          "LocalizedString": "Reveals 5 random collectibles."
+          "LocalizedString": "随机展示5件藏品。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -192,6 +195,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -203,7 +207,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_5",
           "SourceString": "超级鉴定仪器",
-          "LocalizedString": "Super Appraisal Device"
+          "LocalizedString": "超级鉴定仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -220,7 +224,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_5_Desc",
           "SourceString": "随机展示6件藏品。",
-          "LocalizedString": "Reveals 6 random collectibles."
+          "LocalizedString": "随机展示6件藏品。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -238,6 +242,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -249,7 +254,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_1",
           "SourceString": "微型品鉴仪器",
-          "LocalizedString": "Micro Evaluation Device"
+          "LocalizedString": "微型品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -266,7 +271,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_1_Desc",
           "SourceString": "随机展示2件藏品的品质。",
-          "LocalizedString": "Reveals the rarity of 2 random collectibles."
+          "LocalizedString": "随机展示2件藏品的品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -284,6 +289,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -295,7 +301,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_2",
           "SourceString": "小型品鉴仪器",
-          "LocalizedString": "Small Evaluation Device"
+          "LocalizedString": "小型品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -312,7 +318,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_2_Desc",
           "SourceString": "随机展示4件藏品的品质。",
-          "LocalizedString": "Reveals the rarity of 4 random collectibles."
+          "LocalizedString": "随机展示4件藏品的品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -330,6 +336,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -341,7 +348,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_3",
           "SourceString": "中型品鉴仪器",
-          "LocalizedString": "Medium Evaluation Device"
+          "LocalizedString": "中型品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -358,7 +365,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_3_Desc",
           "SourceString": "随机展示6件藏品的品质。",
-          "LocalizedString": "Reveals the rarity of 6 random collectibles."
+          "LocalizedString": "随机展示6件藏品的品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -376,6 +383,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -387,7 +395,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_4",
           "SourceString": "大型品鉴仪器",
-          "LocalizedString": "Large Evaluation Device"
+          "LocalizedString": "大型品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -404,7 +412,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_4_Desc",
           "SourceString": "随机展示8件藏品的品质。",
-          "LocalizedString": "Reveals the rarity of 8 random collectibles."
+          "LocalizedString": "随机展示8件藏品的品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -422,6 +430,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -433,7 +442,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_5",
           "SourceString": "超级品鉴仪器",
-          "LocalizedString": "Super Evaluation Device"
+          "LocalizedString": "超级品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -450,7 +459,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_5_Desc",
           "SourceString": "随机展示10件藏品的品质。",
-          "LocalizedString": "Reveals the rarity of 10 random collectibles."
+          "LocalizedString": "随机展示10件藏品的品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -468,6 +477,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -479,7 +489,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_OutLine_1",
           "SourceString": "微型尺寸仪器",
-          "LocalizedString": "Micro Size Device"
+          "LocalizedString": "微型尺寸仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -496,7 +506,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Outline_1_Desc",
           "SourceString": "随机展示4件藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of 4 random collectibles."
+          "LocalizedString": "随机展示4件藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -514,6 +524,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -525,7 +536,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_OutLine_2",
           "SourceString": "小型尺寸仪器",
-          "LocalizedString": "Small Size Device"
+          "LocalizedString": "小型尺寸仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -542,7 +553,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Outline_2_Desc",
           "SourceString": "随机展示6件藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of 6 random collectibles."
+          "LocalizedString": "随机展示6件藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -560,6 +571,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -571,7 +583,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_OutLine_3",
           "SourceString": "中型尺寸仪器",
-          "LocalizedString": "Medium Size Device"
+          "LocalizedString": "中型尺寸仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -588,7 +600,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Outline_3_Desc",
           "SourceString": "随机展示8件藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of 8 random collectibles."
+          "LocalizedString": "随机展示8件藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -606,6 +618,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -617,7 +630,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_OutLine_4",
           "SourceString": "大型尺寸仪器",
-          "LocalizedString": "Large Size Device"
+          "LocalizedString": "大型尺寸仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -634,7 +647,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Outline_4_Desc",
           "SourceString": "随机展示10件藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of 10 random collectibles."
+          "LocalizedString": "随机展示10件藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -652,6 +665,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -663,7 +677,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_OutLine_5",
           "SourceString": "超级尺寸仪器",
-          "LocalizedString": "Super Size Device"
+          "LocalizedString": "超级尺寸仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -680,7 +694,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Outline_5_Desc",
           "SourceString": "随机展示12件藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of 12 random collectibles."
+          "LocalizedString": "随机展示12件藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -698,6 +712,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -709,7 +724,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityNum_1",
           "SourceString": "绿品计数仪器",
-          "LocalizedString": "Green-rarity Count Device"
+          "LocalizedString": "绿品计数仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -726,7 +741,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityNum_1_Desc",
           "SourceString": "本局内所有绿色品质藏品的总数量为{0}件。",
-          "LocalizedString": "Total number of Green-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有绿色品质藏品的总数量为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -746,6 +761,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -757,7 +773,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityNum_2",
           "SourceString": "蓝品计数仪器",
-          "LocalizedString": "Blue-rarity Count Device"
+          "LocalizedString": "蓝品计数仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -774,7 +790,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityNum_2_Desc",
           "SourceString": "本局内所有蓝色品质藏品的总数量为{0}件。",
-          "LocalizedString": "Total number of Blue-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有蓝色品质藏品的总数量为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -794,6 +810,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -805,7 +822,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityNum_3",
           "SourceString": "紫品计数仪器",
-          "LocalizedString": "Purple-rarity Count Device"
+          "LocalizedString": "紫品计数仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -822,7 +839,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityNum_3_Desc",
           "SourceString": "本局内所有紫色品质藏品的总数量为{0}件。",
-          "LocalizedString": "Total number of Purple-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有紫色品质藏品的总数量为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -842,6 +859,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -853,7 +871,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityNum_4",
           "SourceString": "金品计数仪器",
-          "LocalizedString": "Gold-rarity Count Device"
+          "LocalizedString": "金品计数仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -870,7 +888,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityNum_4_Desc",
           "SourceString": "本局内所有金色品质藏品的总数量为{0}件。",
-          "LocalizedString": "Total number of Gold-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有金色品质藏品的总数量为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -890,6 +908,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -901,7 +920,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityNum_5",
           "SourceString": "红品计数仪器",
-          "LocalizedString": "Red-rarity Count Device"
+          "LocalizedString": "红品计数仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -918,7 +937,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityNum_5_Desc",
           "SourceString": "本局内所有红色品质藏品的总数量为{0}件。",
-          "LocalizedString": "Total number of Red-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有红色品质藏品的总数量为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -938,6 +957,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -949,7 +969,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityGridNum_1",
           "SourceString": "绿品占格仪器",
-          "LocalizedString": "Green-rarity Slot Device"
+          "LocalizedString": "绿品占格仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_CellCount"
@@ -966,7 +986,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityGridNum_1_Desc",
           "SourceString": "本局内所有绿色品质藏品的所占格数为{0}。",
-          "LocalizedString": "Total slots occupied by Green-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有绿色品质藏品的所占格数为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -986,6 +1006,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -997,7 +1018,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityGridNum_2",
           "SourceString": "蓝品占格仪器",
-          "LocalizedString": "Blue-rarity Slot Device"
+          "LocalizedString": "蓝品占格仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_CellCount"
@@ -1014,7 +1035,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityGridNum_2_Desc",
           "SourceString": "本局内所有蓝色品质藏品的所占格数为{0}。",
-          "LocalizedString": "Total slots occupied by Blue-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有蓝色品质藏品的所占格数为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1034,6 +1055,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1045,7 +1067,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityGridNum_3",
           "SourceString": "紫品占格仪器",
-          "LocalizedString": "Purple-rarity Slot Device"
+          "LocalizedString": "紫品占格仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_CellCount"
@@ -1062,7 +1084,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityGridNum_3_Desc",
           "SourceString": "本局内所有紫色品质藏品的所占格数为{0}。",
-          "LocalizedString": "Total slots occupied by Purple-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有紫色品质藏品的所占格数为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1082,6 +1104,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1093,7 +1116,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityGridNum_4",
           "SourceString": "金品占格仪器",
-          "LocalizedString": "Gold-rarity Slot Device"
+          "LocalizedString": "金品占格仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_CellCount"
@@ -1110,7 +1133,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityGridNum_4_Desc",
           "SourceString": "本局内所有金色品质藏品的所占格数为{0}。",
-          "LocalizedString": "Total slots occupied by Gold-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有金色品质藏品的所占格数为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1130,6 +1153,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1141,7 +1165,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityGridNum_5",
           "SourceString": "红品占格仪器",
-          "LocalizedString": "Red-rarity Slot Device"
+          "LocalizedString": "红品占格仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_CellCount"
@@ -1158,7 +1182,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityGridNum_5_Desc",
           "SourceString": "本局内所有红色品质藏品的所占格数为{0}。",
-          "LocalizedString": "Total slots occupied by Red-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有红色品质藏品的所占格数为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1178,6 +1202,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1189,7 +1214,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityAveragePrice_1",
           "SourceString": "绿品均价仪器",
-          "LocalizedString": "Green-rarity Average Value Device"
+          "LocalizedString": "绿品均价仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -1206,7 +1231,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAveragePrice_1_Desc",
           "SourceString": "本局内所有绿色品质藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of all Green-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有绿色品质藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1226,6 +1251,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1237,7 +1263,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityAveragePrice_2",
           "SourceString": "蓝品均价仪器",
-          "LocalizedString": "Blue-rarity Average Value Device"
+          "LocalizedString": "蓝品均价仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -1254,7 +1280,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAveragePrice_2_Desc",
           "SourceString": "本局内所有蓝色品质藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of all Blue-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有蓝色品质藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1274,6 +1300,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1285,7 +1312,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityAveragePrice_3",
           "SourceString": "紫品均价仪器",
-          "LocalizedString": "Purple-rarity Average Value Device"
+          "LocalizedString": "紫品均价仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -1302,7 +1329,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAveragePrice_3_Desc",
           "SourceString": "本局内所有紫色品质藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of all Purple-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有紫色品质藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1322,6 +1349,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1333,7 +1361,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityAveragePrice_4",
           "SourceString": "金品均价仪器",
-          "LocalizedString": "Gold-rarity Average Value Device"
+          "LocalizedString": "金品均价仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -1350,7 +1378,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAveragePrice_4_Desc",
           "SourceString": "本局内所有金色品质藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of all Gold-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有金色品质藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1370,6 +1398,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1381,7 +1410,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityAveragePrice_5",
           "SourceString": "红品均价仪器",
-          "LocalizedString": "Red-rarity Average Value Device"
+          "LocalizedString": "红品均价仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -1398,7 +1427,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAveragePrice_5_Desc",
           "SourceString": "本局内所有红色品质藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of all Red-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有红色品质藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1418,6 +1447,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1429,7 +1459,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_GridAveragePrice_1",
           "SourceString": "单格均价仪器",
-          "LocalizedString": "Single-Slot Average Value Device"
+          "LocalizedString": "单格均价仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -1446,7 +1476,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_GridAveragePrice_1_Desc",
           "SourceString": "本局内单格藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of 1-slot collectibles this round: {0}."
+          "LocalizedString": "本局内单格藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1464,6 +1494,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1475,7 +1506,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_GridAveragePrice_2",
           "SourceString": "二格均价仪器",
-          "LocalizedString": "Two-Slot Average Value Device"
+          "LocalizedString": "二格均价仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -1492,7 +1523,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_GridAveragePrice_2_Desc",
           "SourceString": "本局内二格藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of 2-slot collectibles this round: {0}."
+          "LocalizedString": "本局内二格藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1510,6 +1541,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1521,7 +1553,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_GridAveragePrice_3",
           "SourceString": "六格均价仪器",
-          "LocalizedString": "Six-Slot Average Value Device"
+          "LocalizedString": "六格均价仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -1538,7 +1570,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_GridAveragePrice_3_Desc",
           "SourceString": "本局内六格藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of 6-slot collectibles this round: {0}."
+          "LocalizedString": "本局内六格藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1556,6 +1588,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1567,7 +1600,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_GridAveragePrice_4",
           "SourceString": "九格均价仪器",
-          "LocalizedString": "Nine-Slot Average Value Device"
+          "LocalizedString": "九格均价仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -1584,7 +1617,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_GridAveragePrice_4_Desc",
           "SourceString": "本局内九格藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of 9-slot collectibles this round: {0}."
+          "LocalizedString": "本局内九格藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1602,6 +1635,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1613,7 +1647,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityAllPrice_1",
           "SourceString": "绿品估值仪器",
-          "LocalizedString": "Green-rarity Valuation Device"
+          "LocalizedString": "绿品估值仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_TotalValue"
@@ -1630,7 +1664,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAllPrice_1_Desc",
           "SourceString": "本局内所有绿色品质藏品的总价值为{0}。",
-          "LocalizedString": "Total value of all Green-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有绿色品质藏品的总价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1650,6 +1684,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1661,7 +1696,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityAllPrice_2",
           "SourceString": "蓝品估值仪器",
-          "LocalizedString": "Blue-rarity Valuation Device"
+          "LocalizedString": "蓝品估值仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_TotalValue"
@@ -1678,7 +1713,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAllPrice_2_Desc",
           "SourceString": "本局内所有蓝色品质藏品的总价值为{0}。",
-          "LocalizedString": "Total value of all Blue-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有蓝色品质藏品的总价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1698,6 +1733,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1709,7 +1745,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityAllPrice_3",
           "SourceString": "紫品估值仪器",
-          "LocalizedString": "Purple-rarity Valuation Device"
+          "LocalizedString": "紫品估值仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_TotalValue"
@@ -1726,7 +1762,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAllPrice_3_Desc",
           "SourceString": "本局内所有紫色品质藏品的总价值为{0}。",
-          "LocalizedString": "Total value of all Purple-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有紫色品质藏品的总价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1746,6 +1782,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1757,7 +1794,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityAllPrice_4",
           "SourceString": "金品估值仪器",
-          "LocalizedString": "Gold-rarity Valuation Device"
+          "LocalizedString": "金品估值仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_TotalValue"
@@ -1774,7 +1811,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAllPrice_4_Desc",
           "SourceString": "本局内所有金色品质藏品的总价值为{0}。",
-          "LocalizedString": "Total value of all Gold-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有金色品质藏品的总价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1794,6 +1831,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1805,7 +1843,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_RarityAllPrice_5",
           "SourceString": "红品估值仪器",
-          "LocalizedString": "Red-rarity Valuation Device"
+          "LocalizedString": "红品估值仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_TotalValue"
@@ -1822,7 +1860,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAllPrice_5_Desc",
           "SourceString": "本局内所有红色品质藏品的总价值为{0}。",
-          "LocalizedString": "Total value of all Red-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有红色品质藏品的总价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1842,6 +1880,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1853,7 +1892,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_1",
           "SourceString": "古董品鉴仪器",
-          "LocalizedString": "Antique Evaluation Device"
+          "LocalizedString": "古董品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -1870,7 +1909,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_1_Desc",
           "SourceString": "随机展示3件古董类藏品的颜色品质。",
-          "LocalizedString": "Reveals the rarity of 3 random Antique collectibles."
+          "LocalizedString": "随机展示3件古董类藏品的颜色品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1888,6 +1927,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1899,7 +1939,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_2",
           "SourceString": "宝石品鉴仪器",
-          "LocalizedString": "Gem Evaluation Device"
+          "LocalizedString": "宝石品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -1916,7 +1956,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_2_Desc",
           "SourceString": "随机展示3件宝石类藏品的颜色品质。",
-          "LocalizedString": "Reveals the rarity of 3 random Gem collectibles."
+          "LocalizedString": "随机展示3件宝石类藏品的颜色品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1934,6 +1974,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1945,7 +1986,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_3",
           "SourceString": "科技品鉴仪器",
-          "LocalizedString": "Tech Evaluation Device"
+          "LocalizedString": "科技品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -1962,7 +2003,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_3_Desc",
           "SourceString": "随机展示3件科技类藏品的颜色品质。",
-          "LocalizedString": "Reveals the rarity of 3 random Tech collectibles."
+          "LocalizedString": "随机展示3件科技类藏品的颜色品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -1980,6 +2021,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -1991,7 +2033,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_4",
           "SourceString": "食品品鉴仪器",
-          "LocalizedString": "Food Evaluation Device"
+          "LocalizedString": "食品品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -2008,7 +2050,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_4_Desc",
           "SourceString": "随机展示3件食品类藏品的颜色品质。",
-          "LocalizedString": "Reveals the rarity of 3 random Food collectibles."
+          "LocalizedString": "随机展示3件食品类藏品的颜色品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2026,6 +2068,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2037,7 +2080,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_5",
           "SourceString": "日用品鉴仪器",
-          "LocalizedString": "Daily Goods Evaluation Device"
+          "LocalizedString": "日用品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -2054,7 +2097,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_5_Desc",
           "SourceString": "随机展示3件日用品类藏品的颜色品质。",
-          "LocalizedString": "Reveals the rarity of 3 random Daily Goods collectibles."
+          "LocalizedString": "随机展示3件日用品类藏品的颜色品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2072,6 +2115,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2083,7 +2127,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_6",
           "SourceString": "异象品鉴仪器",
-          "LocalizedString": "Anomaly Evaluation Device"
+          "LocalizedString": "异象品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -2100,7 +2144,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_KindInspection_6_Desc",
           "SourceString": "随机展示3件异象残留物类藏品的颜色品质。",
-          "LocalizedString": "Reveals the rarity of 3 random Anomaly Residual collectibles."
+          "LocalizedString": "随机展示3件异象残留物类藏品的颜色品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2118,6 +2162,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2129,7 +2174,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_HugePrice",
           "SourceString": "特殊估值仪器",
-          "LocalizedString": "Special Valuation Device"
+          "LocalizedString": "特殊估值仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_ReallyValue"
@@ -2146,7 +2191,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_HugePrice_Desc",
           "SourceString": "随机显示的占格数最多的一件藏品的价值是{0}。",
-          "LocalizedString": "Value of 1 random revealed collectible that occupies the most slots: {0}."
+          "LocalizedString": "随机显示的占格数最多的一件藏品的价值是{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2164,6 +2209,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2175,7 +2221,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_HugeOutline",
           "SourceString": "特殊尺寸仪器",
-          "LocalizedString": "Special Size Device"
+          "LocalizedString": "特殊尺寸仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -2192,7 +2238,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_HugeOutline_Desc",
           "SourceString": "随机展示所占格数最多的一件藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouette of 1 random collectible that occupies the most slots."
+          "LocalizedString": "随机展示所占格数最多的一件藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2210,6 +2256,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2221,7 +2268,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_HugeRarity",
           "SourceString": "特殊品鉴仪器",
-          "LocalizedString": "Special Evaluation Device"
+          "LocalizedString": "特殊品鉴仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -2238,7 +2285,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_HugeRarity_Desc",
           "SourceString": "随机展示所占格数最多的一件藏品的品质。",
-          "LocalizedString": "Reveals the rarity of 1 random collectible that occupies the most slots."
+          "LocalizedString": "随机展示所占格数最多的一件藏品的品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2256,6 +2303,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2267,7 +2315,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_BestInspection",
           "SourceString": "至尊鉴定仪器",
-          "LocalizedString": "Supreme Appraisal Device"
+          "LocalizedString": "至尊鉴定仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -2284,7 +2332,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_BestInspection_Desc",
           "SourceString": "随机显示信息完全未知且品质最高的一件藏品。",
-          "LocalizedString": "Randomly reveals one highest-rarity collectible with no information revealed."
+          "LocalizedString": "随机显示信息完全未知且品质最高的一件藏品。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2302,6 +2350,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2313,7 +2362,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_HugeLook",
           "SourceString": "特殊鉴定仪器",
-          "LocalizedString": "Special Appraisal Device"
+          "LocalizedString": "特殊鉴定仪器"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -2330,7 +2379,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_HugeLook_Desc",
           "SourceString": "随机显示所占格数最多的一件藏品。",
-          "LocalizedString": "Reveals 1 random collectible that occupies the most slots."
+          "LocalizedString": "随机显示所占格数最多的一件藏品。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2348,6 +2397,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2367,7 +2417,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -2387,7 +2437,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityNum_2_Desc",
           "SourceString": "本局内所有蓝色品质藏品的总数量为{0}件。",
-          "LocalizedString": "Total number of Blue-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有蓝色品质藏品的总数量为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2407,6 +2457,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2426,7 +2477,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -2446,7 +2497,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityNum_3_Desc",
           "SourceString": "本局内所有紫色品质藏品的总数量为{0}件。",
-          "LocalizedString": "Total number of Purple-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有紫色品质藏品的总数量为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2466,6 +2517,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2483,7 +2535,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -2503,7 +2555,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityNum_4_Desc",
           "SourceString": "本局内所有金色品质藏品的总数量为{0}件。",
-          "LocalizedString": "Total number of Gold-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有金色品质藏品的总数量为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2523,6 +2575,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2536,7 +2589,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -2556,7 +2609,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityNum_5_Desc",
           "SourceString": "本局内所有红色品质藏品的总数量为{0}件。",
-          "LocalizedString": "Total number of Red-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有红色品质藏品的总数量为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2576,6 +2629,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2595,7 +2649,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -2615,7 +2669,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAveragePrice_2_Desc",
           "SourceString": "本局内所有蓝色品质藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of all Blue-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有蓝色品质藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2635,6 +2689,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2654,7 +2709,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -2674,7 +2729,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAveragePrice_3_Desc",
           "SourceString": "本局内所有紫色品质藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of all Purple-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有紫色品质藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2694,6 +2749,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2713,7 +2769,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -2733,7 +2789,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAveragePrice_4_Desc",
           "SourceString": "本局内所有金色品质藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of all Gold-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有金色品质藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2753,6 +2809,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2766,7 +2823,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_AverageValue"
@@ -2786,7 +2843,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityAveragePrice_5_Desc",
           "SourceString": "本局内所有红色品质藏品的平均价值为{0}。",
-          "LocalizedString": "Average value of all Red-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有红色品质藏品的平均价值为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2806,6 +2863,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2825,7 +2883,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -2845,7 +2903,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Outline_1_Desc",
           "SourceString": "随机展示4件藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of 4 random collectibles."
+          "LocalizedString": "随机展示4件藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2863,6 +2921,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2880,7 +2939,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -2900,7 +2959,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Outline_2_Desc",
           "SourceString": "随机展示6件藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of 6 random collectibles."
+          "LocalizedString": "随机展示6件藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2918,6 +2977,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2935,7 +2995,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -2955,7 +3015,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Outline_3_Desc",
           "SourceString": "随机展示8件藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of 8 random collectibles."
+          "LocalizedString": "随机展示8件藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -2973,6 +3033,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -2992,7 +3053,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -3012,7 +3073,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_1_Desc",
           "SourceString": "随机展示2件藏品的品质。",
-          "LocalizedString": "Reveals the rarity of 2 random collectibles."
+          "LocalizedString": "随机展示2件藏品的品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3030,6 +3091,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3049,7 +3111,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -3069,7 +3131,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_2_Desc",
           "SourceString": "随机展示4件藏品的品质。",
-          "LocalizedString": "Reveals the rarity of 4 random collectibles."
+          "LocalizedString": "随机展示4件藏品的品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3087,6 +3149,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3106,7 +3169,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -3126,7 +3189,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_3_Desc",
           "SourceString": "随机展示6件藏品的品质。",
-          "LocalizedString": "Reveals the rarity of 6 random collectibles."
+          "LocalizedString": "随机展示6件藏品的品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3144,6 +3207,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3163,7 +3227,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -3183,7 +3247,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_2_Desc",
           "SourceString": "随机展示2件藏品。",
-          "LocalizedString": "Reveals 2 random collectibles."
+          "LocalizedString": "随机展示2件藏品。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3201,6 +3265,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3220,7 +3285,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -3240,7 +3305,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_3_Desc",
           "SourceString": "随机展示3件藏品。",
-          "LocalizedString": "Reveals 3 random collectibles."
+          "LocalizedString": "随机展示3件藏品。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3258,6 +3323,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3275,7 +3341,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -3295,7 +3361,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_4_Desc",
           "SourceString": "随机展示5件藏品。",
-          "LocalizedString": "Reveals 5 random collectibles."
+          "LocalizedString": "随机展示5件藏品。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3313,6 +3379,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3332,7 +3399,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_CellCount"
@@ -3352,7 +3419,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityGridNum_2_Desc",
           "SourceString": "本局内所有蓝色品质藏品的所占格数为{0}。",
-          "LocalizedString": "Total slots occupied by Blue-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有蓝色品质藏品的所占格数为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3372,6 +3439,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3391,7 +3459,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_CellCount"
@@ -3411,7 +3479,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityGridNum_3_Desc",
           "SourceString": "本局内所有紫色品质藏品的所占格数为{0}。",
-          "LocalizedString": "Total slots occupied by Purple-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有紫色品质藏品的所占格数为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3431,6 +3499,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3450,7 +3519,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_CellCount"
@@ -3470,7 +3539,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityGridNum_4_Desc",
           "SourceString": "本局内所有金色品质藏品的所占格数为{0}。",
-          "LocalizedString": "Total slots occupied by Gold-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有金色品质藏品的所占格数为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3490,6 +3559,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3503,7 +3573,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_CellCount"
@@ -3523,7 +3593,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Info_RarityGridNum_5_Desc",
           "SourceString": "本局内所有红色品质藏品的所占格数为{0}。",
-          "LocalizedString": "Total slots occupied by Red-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内所有红色品质藏品的所占格数为{0}。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3543,6 +3613,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3562,7 +3633,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_CellCount"
@@ -3582,7 +3653,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_AllGrids_Desc",
           "SourceString": "本局内所有藏品的总格数为{0}格。",
-          "LocalizedString": "Total slots occupied by collectibles this round: {0}."
+          "LocalizedString": "本局内所有藏品的总格数为{0}格。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3600,6 +3671,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3619,7 +3691,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_Desc",
           "SourceString": "拍卖师公开情报",
-          "LocalizedString": "Auctioneer Public Intel"
+          "LocalizedString": "拍卖师公开情报"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -3639,7 +3711,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "PublicInfo_AllNums_Desc",
           "SourceString": "本局内所有藏品的总数量为{0}件。",
-          "LocalizedString": "Total number of collectibles this round: {0}."
+          "LocalizedString": "本局内所有藏品的总数量为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3657,6 +3729,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3668,7 +3741,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character1_SkillName",
           "SourceString": "无鹿",
-          "LocalizedString": "Blindsense"
+          "LocalizedString": "无鹿"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_QualAndOutl"
@@ -3687,7 +3760,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character1_SkillDesc_1",
           "SourceString": "展示所有白色品质藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of all White-rarity collectibles."
+          "LocalizedString": "展示所有白色品质藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3707,6 +3780,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3718,7 +3792,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character1_SkillName",
           "SourceString": "无鹿",
-          "LocalizedString": "Blindsense"
+          "LocalizedString": "无鹿"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_QualAndOutl"
@@ -3737,7 +3811,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character1_SkillDesc_2",
           "SourceString": "展示所有绿色品质藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of all Green-rarity collectibles."
+          "LocalizedString": "展示所有绿色品质藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3757,6 +3831,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3768,7 +3843,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character1_SkillName",
           "SourceString": "无鹿",
-          "LocalizedString": "Blindsense"
+          "LocalizedString": "无鹿"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_QualAndOutl"
@@ -3787,7 +3862,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character1_SkillDesc_3",
           "SourceString": "展示所有蓝色品质藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of all Blue-rarity collectibles."
+          "LocalizedString": "展示所有蓝色品质藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3807,6 +3882,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3818,7 +3894,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character1_SkillName",
           "SourceString": "无鹿",
-          "LocalizedString": "Blindsense"
+          "LocalizedString": "无鹿"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_QualAndOutl"
@@ -3837,7 +3913,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character1_SkillDesc_4",
           "SourceString": "展示所有紫色品质藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of all Purple-rarity collectibles."
+          "LocalizedString": "展示所有紫色品质藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3857,6 +3933,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3868,7 +3945,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character2_SkillName",
           "SourceString": "抽牌！",
-          "LocalizedString": "Draw!"
+          "LocalizedString": "抽牌！"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_QualAndOutl"
@@ -3887,7 +3964,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character2_SkillDesc_1",
           "SourceString": "随机展示5件藏品的品质和轮廓。",
-          "LocalizedString": "Reveals the rarity and silhouettes of 5 random collectibles."
+          "LocalizedString": "随机展示5件藏品的品质和轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3905,6 +3982,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3916,7 +3994,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character2_SkillName",
           "SourceString": "抽牌！",
-          "LocalizedString": "Draw!"
+          "LocalizedString": "抽牌！"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -3935,7 +4013,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character2_SkillDesc_2",
           "SourceString": "随机展示2件信息完全未知藏品的品质",
-          "LocalizedString": "Reveals the rarity of 2 unknown collectibles."
+          "LocalizedString": "随机展示2件信息完全未知藏品的品质"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -3953,6 +4031,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -3964,7 +4043,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character2_SkillName",
           "SourceString": "抽牌！",
-          "LocalizedString": "Draw!"
+          "LocalizedString": "抽牌！"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -3983,7 +4062,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character2_SkillDesc_2",
           "SourceString": "随机展示2件信息完全未知藏品的品质",
-          "LocalizedString": "Reveals the rarity of 2 unknown collectibles."
+          "LocalizedString": "随机展示2件信息完全未知藏品的品质"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4001,6 +4080,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4012,7 +4092,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character2_SkillName",
           "SourceString": "抽牌！",
-          "LocalizedString": "Draw!"
+          "LocalizedString": "抽牌！"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -4031,7 +4111,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character2_SkillDesc_2",
           "SourceString": "随机展示2件信息完全未知藏品的品质",
-          "LocalizedString": "Reveals the rarity of 2 unknown collectibles."
+          "LocalizedString": "随机展示2件信息完全未知藏品的品质"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4049,6 +4129,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4060,7 +4141,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character2_SkillName",
           "SourceString": "抽牌！",
-          "LocalizedString": "Draw!"
+          "LocalizedString": "抽牌！"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -4079,7 +4160,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character2_SkillDesc_2",
           "SourceString": "随机展示2件信息完全未知藏品的品质",
-          "LocalizedString": "Reveals the rarity of 2 unknown collectibles."
+          "LocalizedString": "随机展示2件信息完全未知藏品的品质"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4097,6 +4178,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4108,7 +4190,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character3_SkillName",
           "SourceString": "千眼其一",
-          "LocalizedString": "Eye Among Thousands"
+          "LocalizedString": "千眼其一"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -4127,7 +4209,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character3_SkillDesc_1",
           "SourceString": "本局内紫色，金色和红色品质藏品的总件数为{0}件。",
-          "LocalizedString": "Total number of Purple-, Gold-, and Red-rarity collectibles this round: {0}."
+          "LocalizedString": "本局内紫色，金色和红色品质藏品的总件数为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4149,6 +4231,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4160,7 +4243,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character4_SkillName",
           "SourceString": "玫约速递",
-          "LocalizedString": "Rose Pact Express"
+          "LocalizedString": "玫约速递"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -4179,7 +4262,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character4_SkillDesc_1",
           "SourceString": "随机展示一件品质最高的藏品的轮廓",
-          "LocalizedString": "Reveals the silhouette of 1 random collectible of the highest rarity."
+          "LocalizedString": "随机展示一件品质最高的藏品的轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4197,6 +4280,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4208,7 +4292,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character4_SkillName",
           "SourceString": "玫约速递",
-          "LocalizedString": "Rose Pact Express"
+          "LocalizedString": "玫约速递"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_QualAndOutl"
@@ -4227,7 +4311,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character4_SkillDesc_2",
           "SourceString": "随机展示一件完全未知藏品的品质和轮廓",
-          "LocalizedString": "Reveals the silhouette of 1 random unknown collectible of the highest rarity."
+          "LocalizedString": "随机展示一件完全未知藏品的品质和轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4245,6 +4329,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4256,7 +4341,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character4_SkillName",
           "SourceString": "玫约速递",
-          "LocalizedString": "Rose Pact Express"
+          "LocalizedString": "玫约速递"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_QualAndOutl"
@@ -4275,7 +4360,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character4_SkillDesc_2",
           "SourceString": "随机展示一件完全未知藏品的品质和轮廓",
-          "LocalizedString": "Reveals the silhouette of 1 random unknown collectible of the highest rarity."
+          "LocalizedString": "随机展示一件完全未知藏品的品质和轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4293,6 +4378,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4304,7 +4390,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character4_SkillName",
           "SourceString": "玫约速递",
-          "LocalizedString": "Rose Pact Express"
+          "LocalizedString": "玫约速递"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_QualAndOutl"
@@ -4323,7 +4409,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character4_SkillDesc_2",
           "SourceString": "随机展示一件完全未知藏品的品质和轮廓",
-          "LocalizedString": "Reveals the silhouette of 1 random unknown collectible of the highest rarity."
+          "LocalizedString": "随机展示一件完全未知藏品的品质和轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4341,6 +4427,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4352,7 +4439,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character4_SkillName",
           "SourceString": "玫约速递",
-          "LocalizedString": "Rose Pact Express"
+          "LocalizedString": "玫约速递"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_QualAndOutl"
@@ -4371,7 +4458,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character4_SkillDesc_2",
           "SourceString": "随机展示一件完全未知藏品的品质和轮廓",
-          "LocalizedString": "Reveals the silhouette of 1 random unknown collectible of the highest rarity."
+          "LocalizedString": "随机展示一件完全未知藏品的品质和轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4389,6 +4476,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4400,7 +4488,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character5_SkillName",
           "SourceString": "下午茶",
-          "LocalizedString": "Afternoon Tea"
+          "LocalizedString": "下午茶"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -4419,7 +4507,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character5_SkillDesc_1",
           "SourceString": "随机展示8件藏品的轮廓",
-          "LocalizedString": "Reveals the silhouettes of 8 random collectibles."
+          "LocalizedString": "随机展示8件藏品的轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4437,6 +4525,7 @@
           "AssignID": "C5"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4448,7 +4537,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character5_SkillName",
           "SourceString": "下午茶",
-          "LocalizedString": "Afternoon Tea"
+          "LocalizedString": "下午茶"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -4467,7 +4556,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character5_SkillDesc_2",
           "SourceString": "显示第一回合展示的8件藏品",
-          "LocalizedString": "Reveals the 8 collectibles shown in Round 1."
+          "LocalizedString": "显示第一回合展示的8件藏品"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4485,6 +4574,7 @@
           "AssignID": "C5"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4496,7 +4586,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character6_SkillName",
           "SourceString": "上膛",
-          "LocalizedString": "Loaded"
+          "LocalizedString": "上膛"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -4515,7 +4605,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character6_SkillDesc_1",
           "SourceString": "展示全部藏品的品质",
-          "LocalizedString": "Reveals the rarity of all collectibles."
+          "LocalizedString": "展示全部藏品的品质"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4533,6 +4623,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4544,7 +4635,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character7_SkillName",
           "SourceString": "图书馆守则",
-          "LocalizedString": "Library Rules"
+          "LocalizedString": "图书馆守则"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_QualAndOutl"
@@ -4563,7 +4654,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character7_SkillDesc_1",
           "SourceString": "显示白色，绿色和蓝色品质藏品的品质和轮廓。",
-          "LocalizedString": "Reveals the rarity and silhouettes of all White-, Green-, and Blue-rarity collectibles."
+          "LocalizedString": "显示白色，绿色和蓝色品质藏品的品质和轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4585,6 +4676,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4596,7 +4688,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character8_SkillName",
           "SourceString": "时间长河",
-          "LocalizedString": "River of Time"
+          "LocalizedString": "时间长河"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -4615,7 +4707,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character8_SkillDesc_1",
           "SourceString": "随机展示1种未知类型藏品的轮廓",
-          "LocalizedString": "Reveals the silhouette of 1 random collectible of unknown type"
+          "LocalizedString": "随机展示1种未知类型藏品的轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4633,6 +4725,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4644,7 +4737,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character8_SkillName",
           "SourceString": "时间长河",
-          "LocalizedString": "River of Time"
+          "LocalizedString": "时间长河"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -4663,7 +4756,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character8_SkillDesc_1",
           "SourceString": "随机展示1种未知类型藏品的轮廓",
-          "LocalizedString": "Reveals the silhouette of 1 random collectible of unknown type"
+          "LocalizedString": "随机展示1种未知类型藏品的轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4681,6 +4774,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4692,7 +4786,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character8_SkillName",
           "SourceString": "时间长河",
-          "LocalizedString": "River of Time"
+          "LocalizedString": "时间长河"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -4711,7 +4805,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character8_SkillDesc_1",
           "SourceString": "随机展示1种未知类型藏品的轮廓",
-          "LocalizedString": "Reveals the silhouette of 1 random collectible of unknown type"
+          "LocalizedString": "随机展示1种未知类型藏品的轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4729,6 +4823,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4740,7 +4835,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character8_SkillName",
           "SourceString": "时间长河",
-          "LocalizedString": "River of Time"
+          "LocalizedString": "时间长河"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -4759,7 +4854,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character8_SkillDesc_1",
           "SourceString": "随机展示1种未知类型藏品的轮廓",
-          "LocalizedString": "Reveals the silhouette of 1 random collectible of unknown type"
+          "LocalizedString": "随机展示1种未知类型藏品的轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4777,6 +4872,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4788,7 +4884,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character8_SkillName",
           "SourceString": "时间长河",
-          "LocalizedString": "River of Time"
+          "LocalizedString": "时间长河"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -4807,7 +4903,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character8_SkillDesc_2",
           "SourceString": "展示所有品质已知的藏品的轮廓",
-          "LocalizedString": "Reveals the silhouettes of all collectibles with known rarity."
+          "LocalizedString": "展示所有品质已知的藏品的轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4825,6 +4921,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4836,7 +4933,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character9_SkillName",
           "SourceString": "未卜先知",
-          "LocalizedString": "Second Sight"
+          "LocalizedString": "未卜先知"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -4857,7 +4954,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character9_SkillDesc_1",
           "SourceString": "本局内所有藏品的总数量为{0}件。",
-          "LocalizedString": "Total number of collectibles this round: {0}."
+          "LocalizedString": "本局内所有藏品的总数量为{0}件。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4875,6 +4972,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4886,7 +4984,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character9_SkillName",
           "SourceString": "未卜先知",
-          "LocalizedString": "Second Sight"
+          "LocalizedString": "未卜先知"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -4907,7 +5005,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character4_SkillDesc_1",
           "SourceString": "随机展示一件品质最高的藏品的轮廓",
-          "LocalizedString": "Reveals the silhouette of 1 random collectible of the highest rarity."
+          "LocalizedString": "随机展示一件品质最高的藏品的轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4925,6 +5023,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4936,7 +5035,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character9_SkillName",
           "SourceString": "未卜先知",
-          "LocalizedString": "Second Sight"
+          "LocalizedString": "未卜先知"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Whole"
@@ -4957,7 +5056,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Inspection_3_Desc",
           "SourceString": "随机展示3件藏品。",
-          "LocalizedString": "Reveals 3 random collectibles."
+          "LocalizedString": "随机展示3件藏品。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -4975,6 +5074,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -4986,7 +5086,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character9_SkillName",
           "SourceString": "未卜先知",
-          "LocalizedString": "Second Sight"
+          "LocalizedString": "未卜先知"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Quality"
@@ -5007,7 +5107,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Rarity_3_Desc",
           "SourceString": "随机展示6件藏品的品质。",
-          "LocalizedString": "Reveals the rarity of 6 random collectibles."
+          "LocalizedString": "随机展示6件藏品的品质。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -5025,6 +5125,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -5036,7 +5137,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character9_SkillName",
           "SourceString": "未卜先知",
-          "LocalizedString": "Second Sight"
+          "LocalizedString": "未卜先知"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -5057,7 +5158,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Item_Outline_2_Desc",
           "SourceString": "随机展示6件藏品的轮廓。",
-          "LocalizedString": "Reveals the silhouettes of 6 random collectibles."
+          "LocalizedString": "随机展示6件藏品的轮廓。"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -5075,6 +5176,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -5086,7 +5188,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character9_SkillName",
           "SourceString": "未卜先知",
-          "LocalizedString": "Second Sight"
+          "LocalizedString": "未卜先知"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_ReallyValue"
@@ -5107,7 +5209,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character9_SkillDesc_6",
           "SourceString": "随机显示的一件最高品质藏品的价值是{0}",
-          "LocalizedString": "Value of 1 random revealed collectible of the highest rarity: {0}."
+          "LocalizedString": "随机显示的一件最高品质藏品的价值是{0}"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -5125,6 +5227,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -5136,7 +5239,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character9_SkillName",
           "SourceString": "未卜先知",
-          "LocalizedString": "Second Sight"
+          "LocalizedString": "未卜先知"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_Count"
@@ -5197,6 +5300,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [],
         "ExtraSkillID": "None"
@@ -5208,7 +5312,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character10_SkillName",
           "SourceString": "神秘来电",
-          "LocalizedString": "Mystery Call"
+          "LocalizedString": "神秘来电"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -5231,7 +5335,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character10_SkillDesc_1",
           "SourceString": "随机展示4件信息完全未知藏品的轮廓",
-          "LocalizedString": "Reveals the silhouettes of 4 unknown collectibles."
+          "LocalizedString": "随机展示4件信息完全未知藏品的轮廓"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -5249,6 +5353,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": true,
         "BidRankListLastRound": [
           2,
@@ -5264,7 +5369,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character10_SkillName02",
           "SourceString": "场外来电",
-          "LocalizedString": "Insider Call"
+          "LocalizedString": "场外来电"
         },
         "InfoType": [
           "EBidKingInfoType::EBidKing_OutLine"
@@ -5281,7 +5386,7 @@
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "Character10_SkillDesc_2",
           "SourceString": "随机展示3件其他竞拍者的已知藏品信息",
-          "LocalizedString": "Reveals what other bidders know about 3 collectibles."
+          "LocalizedString": "随机展示3件其他竞拍者的已知藏品信息"
         },
         "Num": 1,
         "RandomExpandInfoPool": [],
@@ -5299,6 +5404,7 @@
           "AssignID": "None"
         },
         "InfoParamsMap": [],
+        "bEmptySkill": false,
         "bExtraSkillCondition": false,
         "BidRankListLastRound": [
           2,
@@ -5306,6 +5412,214 @@
           4
         ],
         "ExtraSkillID": "None"
+      },
+      "Character11_Skill_1": {
+        "InfoPoolArray": [],
+        "WeightArray": [],
+        "InfoTitle": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Character11_SkillName",
+          "SourceString": "即兴出演",
+          "LocalizedString": "即兴出演"
+        },
+        "InfoType": [
+          "EBidKingInfoType::EBidKing_CellCount"
+        ],
+        "bElymsSkill": false,
+        "ElymsSkillCollectionCount": 3,
+        "InfoIcon": {
+          "AssetPathName": "/Game/UI/UI/Bid/InGame/YH_UI_Auction_XinXi_Icon_playerhuili.YH_UI_Auction_XinXi_Icon_playerhuili",
+          "SubPathString": ""
+        },
+        "ActiveRoundArray": [
+          2
+        ],
+        "InfoCate": "EBidKingInfoCategory::EBidKing_Character",
+        "DisplayText": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Info_RarityGridNum_4_Desc",
+          "SourceString": "本局内所有金色品质藏品的所占格数为{0}。",
+          "LocalizedString": "本局内所有金色品质藏品的所占格数为{0}。"
+        },
+        "Num": 1,
+        "RandomExpandInfoPool": [],
+        "InfoParams": {
+          "bUnknown": false,
+          "bQualityKnown": false,
+          "bOutlineKnown": false,
+          "Amount": 0,
+          "bMaxQuality": false,
+          "QualityType": [
+            "ITEM_QUALITY_ORANGE"
+          ],
+          "CellAmount": 0,
+          "RandomTypeIDAmount": 0,
+          "RandomTypeIDTag": "None",
+          "CollectionTypeID": "None",
+          "AssignID": "None"
+        },
+        "InfoParamsMap": [],
+        "bEmptySkill": false,
+        "bExtraSkillCondition": true,
+        "BidRankListLastRound": [
+          1
+        ],
+        "ExtraSkillID": "Character11_Skill_Special"
+      },
+      "Character11_Skill_2": {
+        "InfoPoolArray": [],
+        "WeightArray": [],
+        "InfoTitle": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Character11_SkillName",
+          "SourceString": "即兴出演",
+          "LocalizedString": "即兴出演"
+        },
+        "InfoType": [
+          "EBidKingInfoType::EBidKing_CellCount"
+        ],
+        "bElymsSkill": false,
+        "ElymsSkillCollectionCount": 3,
+        "InfoIcon": {
+          "AssetPathName": "/Game/UI/UI/Bid/InGame/YH_UI_Auction_XinXi_Icon_playerhuili.YH_UI_Auction_XinXi_Icon_playerhuili",
+          "SubPathString": ""
+        },
+        "ActiveRoundArray": [
+          4
+        ],
+        "InfoCate": "EBidKingInfoCategory::EBidKing_Character",
+        "DisplayText": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Info_RarityGridNum_5_Desc",
+          "SourceString": "本局内所有红色品质藏品的所占格数为{0}。",
+          "LocalizedString": "本局内所有红色品质藏品的所占格数为{0}。"
+        },
+        "Num": 1,
+        "RandomExpandInfoPool": [],
+        "InfoParams": {
+          "bUnknown": false,
+          "bQualityKnown": false,
+          "bOutlineKnown": false,
+          "Amount": 0,
+          "bMaxQuality": false,
+          "QualityType": [
+            "ITEM_QUALITY_RED"
+          ],
+          "CellAmount": 0,
+          "RandomTypeIDAmount": 0,
+          "RandomTypeIDTag": "None",
+          "CollectionTypeID": "None",
+          "AssignID": "None"
+        },
+        "InfoParamsMap": [],
+        "bEmptySkill": false,
+        "bExtraSkillCondition": true,
+        "BidRankListLastRound": [
+          1
+        ],
+        "ExtraSkillID": "Character11_Skill_Special"
+      },
+      "Character11_Skill_Special": {
+        "InfoPoolArray": [],
+        "WeightArray": [],
+        "InfoTitle": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Character11_SkillName02",
+          "SourceString": "即时场面调度",
+          "LocalizedString": "即时场面调度"
+        },
+        "InfoType": [
+          "EBidKingInfoType::EBidKing_Quality"
+        ],
+        "bElymsSkill": false,
+        "ElymsSkillCollectionCount": 3,
+        "InfoIcon": {
+          "AssetPathName": "/Game/UI/UI/Bid/InGame/YH_UI_Auction_XinXi_Icon_playerhuili.YH_UI_Auction_XinXi_Icon_playerhuili",
+          "SubPathString": ""
+        },
+        "ActiveRoundArray": [],
+        "InfoCate": "EBidKingInfoCategory::EBidKing_Character",
+        "DisplayText": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Character11_SkillNameDesc_3",
+          "SourceString": "随机展示2件藏品的品质",
+          "LocalizedString": "随机展示2件藏品的品质"
+        },
+        "Num": 1,
+        "RandomExpandInfoPool": [],
+        "InfoParams": {
+          "bUnknown": false,
+          "bQualityKnown": false,
+          "bOutlineKnown": false,
+          "Amount": 2,
+          "bMaxQuality": false,
+          "QualityType": [],
+          "CellAmount": 0,
+          "RandomTypeIDAmount": 0,
+          "RandomTypeIDTag": "None",
+          "CollectionTypeID": "None",
+          "AssignID": "None"
+        },
+        "InfoParamsMap": [],
+        "bEmptySkill": false,
+        "bExtraSkillCondition": false,
+        "BidRankListLastRound": [
+          0,
+          0,
+          0
+        ],
+        "ExtraSkillID": "None"
+      },
+      "Character11_Skill_3": {
+        "InfoPoolArray": [],
+        "WeightArray": [],
+        "InfoTitle": {
+          "CultureInvariantString": null
+        },
+        "InfoType": [
+          "EBidKingInfoType::EBidKing_CellCount"
+        ],
+        "bElymsSkill": false,
+        "ElymsSkillCollectionCount": 3,
+        "InfoIcon": {
+          "AssetPathName": "/Game/UI/UI/Bid/InGame/YH_UI_Auction_XinXi_Icon_playerhuili.YH_UI_Auction_XinXi_Icon_playerhuili",
+          "SubPathString": ""
+        },
+        "ActiveRoundArray": [
+          3,
+          5
+        ],
+        "InfoCate": "EBidKingInfoCategory::EBidKing_Character",
+        "DisplayText": {
+          "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
+          "Key": "Info_RarityGridNum_4_Desc",
+          "SourceString": "本局内所有金色品质藏品的所占格数为{0}。",
+          "LocalizedString": "本局内所有金色品质藏品的所占格数为{0}。"
+        },
+        "Num": 1,
+        "RandomExpandInfoPool": [],
+        "InfoParams": {
+          "bUnknown": false,
+          "bQualityKnown": false,
+          "bOutlineKnown": false,
+          "Amount": 0,
+          "bMaxQuality": false,
+          "QualityType": [
+            "ITEM_QUALITY_ORANGE"
+          ],
+          "CellAmount": 0,
+          "RandomTypeIDAmount": 0,
+          "RandomTypeIDTag": "None",
+          "CollectionTypeID": "None",
+          "AssignID": "None"
+        },
+        "InfoParamsMap": [],
+        "bEmptySkill": true,
+        "bExtraSkillCondition": true,
+        "BidRankListLastRound": [
+          1
+        ],
+        "ExtraSkillID": "Character11_Skill_Special"
       }
     }
   }

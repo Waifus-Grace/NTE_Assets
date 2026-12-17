@@ -201,7 +201,7 @@
       },
       "WidgetRole": {
         "WidgetNames": [
-          "WrapBoxCharacter"
+          "CharacterListCanvas"
         ],
         "WidgetOffset": {
           "Left": -350.0,
@@ -451,7 +451,11 @@
       },
       "WidgetVehicleNitrous": {
         "WidgetNames": [
-          "CP_VehicleNitrous"
+          "CP_VehicleNitrous",
+          "CP_VehicleBoost",
+          "CP_Jump",
+          "CP_VehicleCombat_Fire",
+          "CP_Camp"
         ],
         "WidgetOffset": {
           "Left": -480.8,
@@ -554,6 +558,70 @@
           "Top": -100.0,
           "Right": 100.0,
           "Bottom": 100.0
+        },
+        "RenderScale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "Opacity": 1.0
+      },
+      "WidgetVehicleUseWeapon": {
+        "WidgetNames": [
+          "CP_VehicleCombat_UseWeapon"
+        ],
+        "WidgetOffset": {
+          "Left": -643.5,
+          "Top": -410.0,
+          "Right": 156.0,
+          "Bottom": 156.0
+        },
+        "RenderScale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "Opacity": 1.0
+      },
+      "WidgetVehicleLeftShift": {
+        "WidgetNames": [
+          "CP_LeftShift"
+        ],
+        "WidgetOffset": {
+          "Left": 156.0,
+          "Top": -176.0,
+          "Right": 156.0,
+          "Bottom": 156.0
+        },
+        "RenderScale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "Opacity": 1.0
+      },
+      "WidgetVehicleRightShift": {
+        "WidgetNames": [
+          "CP_RightShift"
+        ],
+        "WidgetOffset": {
+          "Left": 464.0,
+          "Top": -180.0,
+          "Right": 156.0,
+          "Bottom": 156.0
+        },
+        "RenderScale": {
+          "X": 1.0,
+          "Y": 1.0
+        },
+        "Opacity": 1.0
+      },
+      "WidgetVehicleBicycleSprint": {
+        "WidgetNames": [
+          "CP_BicycleSprint"
+        ],
+        "WidgetOffset": {
+          "Left": 504.0,
+          "Top": -600.0,
+          "Right": 156.0,
+          "Bottom": 156.0
         },
         "RenderScale": {
           "X": 1.0,

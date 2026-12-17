@@ -12,31 +12,102 @@
       }
     },
     "Rows": {
-      "CodexEavesdropNPC1004_20261015": {
+      "Test_EavesdropEvent": {
         "bEnabled": true,
         "bInitiallyAvailable": true,
-        "LevelName": "MassAI_wtao",
-        "Dialogue": {
-          "AssetPathName": "/Game/Tests/Codex/Eavesdrop/Task3_20261010/DLG_EavesdropCase.DLG_EavesdropCase",
+        "LevelName": "TrainMap_Moxy",
+        "DIALOGUE": {
+          "AssetPathName": "/Game/TestMaps/Moxy/Gang_Sea/Process/Process_01_TT_Dlg.Process_01_TT_Dlg",
           "SubPathString": ""
         },
-        "CompletionSignal": "CodexCaseEavesdropComplete",
+        "CompletionSignal": "Test_EavesdropEvent",
         "HeadUpWidgetClass": {
           "AssetPathName": "/Game/UI/Blueprints/HeadUp/BPUI_EavesdropHeadUp.BPUI_EavesdropHeadUp_C",
           "SubPathString": ""
         },
-        "SocketName": "None",
+        "SocketName": "Bip001",
         "DisplayOffset": {
           "X": 0.0,
           "Y": 0.0,
-          "Z": 120.0
+          "Z": 70.0
         },
         "MaxShowDistanceCm": 1500.0,
-        "TooCloseAlertDistanceCm": 200.0,
-        "NPCAlertIdleState": {
-          "AssetPathName": "",
+        "TooCloseAlertDistanceCm": 500.0,
+        "DistanceMetric": "EHTEavesdropHeadUpMetric::ThreeDimensional",
+        "DistanceBoundary": "EHTEavesdropHeadUpBoundary::Exclusive",
+        "RefreshInterval": 0.25
+      },
+      "Gang_L200012_01": {
+        "bEnabled": true,
+        "bInitiallyAvailable": true,
+        "LevelName": "XL_map_bigworld_test",
+        "DIALOGUE": {
+          "AssetPathName": "/Game/Dialogue/Quest/Legend/L200001/Gang_DLG_Wiretap_01.Gang_DLG_Wiretap_01",
           "SubPathString": ""
         },
+        "CompletionSignal": "Gang_L200012_01",
+        "HeadUpWidgetClass": {
+          "AssetPathName": "/Game/UI/Blueprints/HeadUp/BPUI_EavesdropHeadUp.BPUI_EavesdropHeadUp_C",
+          "SubPathString": ""
+        },
+        "SocketName": "Bip001",
+        "DisplayOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 80.0
+        },
+        "MaxShowDistanceCm": 3000.0,
+        "TooCloseAlertDistanceCm": 0.0,
+        "DistanceMetric": "EHTEavesdropHeadUpMetric::ThreeDimensional",
+        "DistanceBoundary": "EHTEavesdropHeadUpBoundary::Exclusive",
+        "RefreshInterval": 0.25
+      },
+      "Gang_L200012_02": {
+        "bEnabled": true,
+        "bInitiallyAvailable": true,
+        "LevelName": "XL_map_bigworld_test",
+        "DIALOGUE": {
+          "AssetPathName": "/Game/Dialogue/Quest/Legend/L200001/Gang_DLG_Wiretap_02.Gang_DLG_Wiretap_02",
+          "SubPathString": ""
+        },
+        "CompletionSignal": "Gang_L200012_02",
+        "HeadUpWidgetClass": {
+          "AssetPathName": "/Game/UI/Blueprints/HeadUp/BPUI_EavesdropHeadUp.BPUI_EavesdropHeadUp_C",
+          "SubPathString": ""
+        },
+        "SocketName": "Bip001",
+        "DisplayOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 60.0
+        },
+        "MaxShowDistanceCm": 3000.0,
+        "TooCloseAlertDistanceCm": 0.0,
+        "DistanceMetric": "EHTEavesdropHeadUpMetric::ThreeDimensional",
+        "DistanceBoundary": "EHTEavesdropHeadUpBoundary::Exclusive",
+        "RefreshInterval": 0.25
+      },
+      "Gang_L200012_03": {
+        "bEnabled": true,
+        "bInitiallyAvailable": true,
+        "LevelName": "XL_map_bigworld_test",
+        "DIALOGUE": {
+          "AssetPathName": "/Game/Dialogue/Quest/Legend/L200001/Gang_DLG_Wiretap_03.Gang_DLG_Wiretap_03",
+          "SubPathString": ""
+        },
+        "CompletionSignal": "Gang_L200012_03",
+        "HeadUpWidgetClass": {
+          "AssetPathName": "/Game/UI/Blueprints/HeadUp/BPUI_EavesdropHeadUp.BPUI_EavesdropHeadUp_C",
+          "SubPathString": ""
+        },
+        "SocketName": "Bip001",
+        "DisplayOffset": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 80.0
+        },
+        "MaxShowDistanceCm": 3000.0,
+        "TooCloseAlertDistanceCm": 0.0,
         "DistanceMetric": "EHTEavesdropHeadUpMetric::ThreeDimensional",
         "DistanceBoundary": "EHTEavesdropHeadUpBoundary::Exclusive",
         "RefreshInterval": 0.25

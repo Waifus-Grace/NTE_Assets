@@ -1495,6 +1495,59 @@
         "ReturnTargetArmLengthSpeed": 1.5,
         "ReturnTargetArmLengthSpeedCurveFloatValue": null,
         "DelayShowUI": 1.0
+      },
+      "Boss_41_Lock": {
+        "SocketName": "Skill13Lock",
+        "ScreenXBias": {
+          "X": 0.49,
+          "Y": 0.51
+        },
+        "ScreenYBias": {
+          "X": 0.35,
+          "Y": 0.4
+        },
+        "EveryframeModifyPitch": 10.0,
+        "PitchSpeed": 10.0,
+        "YawSpeed": 10.0,
+        "SprintingArmLength": {
+          "bAmend": true,
+          "TargetValue": -100.0,
+          "EveryFrameMaxModify": -1.0,
+          "Speed": 5.0,
+          "CurveFloatValue": null,
+          "Tolerance": 0.1,
+          "InterpolationTask": null
+        },
+        "SocketOffsetY": {
+          "bAmend": true,
+          "TargetValue": 50.0,
+          "EveryFrameMaxModify": -1.0,
+          "Speed": 0.5,
+          "CurveFloatValue": null,
+          "Tolerance": 0.1,
+          "InterpolationTask": null
+        },
+        "SocketOffsetZ": {
+          "bAmend": true,
+          "TargetValue": 0.0,
+          "EveryFrameMaxModify": -1.0,
+          "Speed": 0.5,
+          "CurveFloatValue": null,
+          "Tolerance": 0.1,
+          "InterpolationTask": null
+        },
+        "bAdjustOtherParamSameTime": false,
+        "bAdjustBySocketOffset": false,
+        "EveryframeModifySockeyY": 3.0,
+        "EveryframeModifySockeyZ": 3.0,
+        "bAdjustRotationWhenReturn": false,
+        "ReturnSocketOffsetYSpeed": 1.0,
+        "ReturnSocketOffsetYSpeedCurveFloatValue": null,
+        "ReturnSocketOffsetZSpeed": 1.0,
+        "ReturnSocketOffsetZSpeedCurveFloatValue": null,
+        "ReturnTargetArmLengthSpeed": 1.0,
+        "ReturnTargetArmLengthSpeedCurveFloatValue": null,
+        "DelayShowUI": 1.0
       }
     }
   }

@@ -1,0 +1,85 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_BilliardsRobotInfo",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataTable/Billiards/DT_BilliardsRobotInfo",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'BilliardsRobotInfo'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "Test_111": {
+        "RobotName": {
+          "Namespace": "",
+          "Key": "6A5FB35D433F5C8BAE15B297B4BA3D6A",
+          "SourceString": "Test_111",
+          "LocalizedString": "Test_111"
+        },
+        "RobotAvatar": {
+          "ID": "None",
+          "FrameId": "None",
+          "BackGroundId": "None",
+          "TitleId": "None",
+          "TitleCustomNameValue": 0,
+          "TitleBlueprintIndex": -1
+        },
+        "RobotType": "EBilliardsRobotType::Rookie"
+      },
+      "Test_222": {
+        "RobotName": {
+          "Namespace": "",
+          "Key": "80EBFC0B404701C5588DF38267F18F90",
+          "SourceString": "Test_222",
+          "LocalizedString": "Test_222"
+        },
+        "RobotAvatar": {
+          "ID": "None",
+          "FrameId": "None",
+          "BackGroundId": "None",
+          "TitleId": "None",
+          "TitleCustomNameValue": 0,
+          "TitleBlueprintIndex": -1
+        },
+        "RobotType": "EBilliardsRobotType::Normal"
+      },
+      "Test_333": {
+        "RobotName": {
+          "Namespace": "",
+          "Key": "11283647437D510EBFB653B959EB5B18",
+          "SourceString": "Test_333",
+          "LocalizedString": "Test_333"
+        },
+        "RobotAvatar": {
+          "ID": "None",
+          "FrameId": "None",
+          "BackGroundId": "None",
+          "TitleId": "None",
+          "TitleCustomNameValue": 0,
+          "TitleBlueprintIndex": -1
+        },
+        "RobotType": "EBilliardsRobotType::Expert"
+      },
+      "Test_444": {
+        "RobotName": {
+          "Namespace": "",
+          "Key": "8162C62347AD0D97682B6892110DABAF",
+          "SourceString": "Test_444",
+          "LocalizedString": "Test_444"
+        },
+        "RobotAvatar": {
+          "ID": "None",
+          "FrameId": "None",
+          "BackGroundId": "None",
+          "TitleId": "None",
+          "TitleCustomNameValue": 0,
+          "TitleBlueprintIndex": -1
+        },
+        "RobotType": "EBilliardsRobotType::Master"
+      }
+    }
+  }
+]

@@ -13,13 +13,13 @@
     },
     "Rows": {
       "Logistics": {
-        "GameplayId": "Logistics",
+        "GameplayID": "Logistics",
         "RegisterGuideID": "GuideLogisticsCityGameplaySlotButton",
         "GameplayText": {
           "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
           "Key": "toq_QuestName",
           "SourceString": "同城派送",
-          "LocalizedString": "City Delivery"
+          "LocalizedString": "同城派送"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_006.UI_YH_CityGameplay_List_006",
@@ -39,18 +39,20 @@
           "ECityGameplayMutexType::CityGameplayMutex_TaxiGameplay"
         ],
         "StaminaChangeType": "EStaminaChangeType::TakeOrders",
-        "ExStaminaChangeTypeArray": [],
+        "ExStaminaChangeTypeArray": [
+          "EStaminaChangeType::Logistics"
+        ],
         "bDisplayBountyGameplay": false,
         "bCreateSlotInCityGameplay": true
       },
       "Race": {
-        "GameplayId": "Race",
+        "GameplayID": "Race",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "UI_Race",
           "SourceString": "车辆赛事",
-          "LocalizedString": "Races"
+          "LocalizedString": "车辆赛事"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_003.UI_YH_CityGameplay_List_003",
@@ -75,13 +77,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "Store": {
-        "GameplayId": "Store",
+        "GameplayID": "Store",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Store_131",
           "SourceString": "店长特供",
-          "LocalizedString": "Owner's Selection"
+          "LocalizedString": "店长特供"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_007.UI_YH_CityGameplay_List_007",
@@ -104,13 +106,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "Taxi": {
-        "GameplayId": "Taxi",
+        "GameplayID": "Taxi",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/UI/ST_LyyUI.ST_LyyUI",
           "Key": "TaxiGameplay_007",
           "SourceString": "雨燕出行",
-          "LocalizedString": "Swift Travel"
+          "LocalizedString": "雨燕出行"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_002.UI_YH_CityGameplay_List_002",
@@ -135,13 +137,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "Robbank": {
-        "GameplayId": "Robbank",
+        "GameplayID": "Robbank",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_Clone.ST_Clone",
           "Key": "DLC_bank_Safety_Name",
           "SourceString": "粉爪大劫案",
-          "LocalizedString": "Pink Paws Heist"
+          "LocalizedString": "粉爪大劫案"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_004.UI_YH_CityGameplay_List_004",
@@ -164,13 +166,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "FishingEntry": {
-        "GameplayId": "FishingEntry",
+        "GameplayID": "FishingEntry",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_Fishing.ST_Fishing",
           "Key": "UI_Fishing_Title",
           "SourceString": "海上钓客",
-          "LocalizedString": "Sea Angler"
+          "LocalizedString": "海上钓客"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_008.UI_YH_CityGameplay_List_008",
@@ -193,13 +195,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "majiang": {
-        "GameplayId": "majiang",
+        "GameplayID": "majiang",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "mahjong_entry",
           "SourceString": "小小麻雀",
-          "LocalizedString": "Little Sparrow"
+          "LocalizedString": "小小麻雀"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_001.UI_YH_CityGameplay_List_001",
@@ -222,13 +224,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "Tetris": {
-        "GameplayId": "Tetris",
+        "GameplayID": "Tetris",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Tetris_Name",
           "SourceString": "泯除方块",
-          "LocalizedString": "Tetrominoes"
+          "LocalizedString": "泯除方块"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_005.UI_YH_CityGameplay_List_005",
@@ -251,13 +253,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "Wiku": {
-        "GameplayId": "Wiku",
+        "GameplayID": "Wiku",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "BPUI_DrumPlaylistModule_Name",
           "SourceString": "超强音",
-          "LocalizedString": "Super Sound"
+          "LocalizedString": "超强音"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_009.UI_YH_CityGameplay_List_009",
@@ -280,13 +282,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "JailFight": {
-        "GameplayId": "JailFight",
+        "GameplayID": "JailFight",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "BPUI_PrisonMatch_MainTitle",
           "SourceString": "格斗俱乐部",
-          "LocalizedString": "Fight Club"
+          "LocalizedString": "格斗俱乐部"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_012.UI_YH_CityGameplay_List_012",
@@ -309,13 +311,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "Volleyball": {
-        "GameplayId": "Volleyball",
+        "GameplayID": "Volleyball",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_UI_Volleyball.ST_UI_Volleyball",
           "Key": "UI_Volleyball",
           "SourceString": "排球之星",
-          "LocalizedString": "Volley Star"
+          "LocalizedString": "排球之星"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_013.UI_YH_CityGameplay_List_013",
@@ -334,19 +336,19 @@
         "MutexGameplayArray": [],
         "StaminaChangeType": "EStaminaChangeType::VolleyPVEResult",
         "ExStaminaChangeTypeArray": [
-          "EStaminaChangeType::VolleyPVEWeekResult"
+          "EStaminaChangeType::VolleyPVPResult"
         ],
         "bDisplayBountyGameplay": true,
         "bCreateSlotInCityGameplay": true
       },
       "PropHunt": {
-        "GameplayId": "PropHunt",
+        "GameplayID": "PropHunt",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "PropHunt_Title",
           "SourceString": "徊影憧憧",
-          "LocalizedString": "Shadow-n-Seek"
+          "LocalizedString": "徊影憧憧"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_016.UI_YH_CityGameplay_List_016",
@@ -369,13 +371,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "BidKing": {
-        "GameplayId": "BidKing",
+        "GameplayID": "BidKing",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_UI_GYJ.ST_UI_GYJ",
           "Key": "BPUI_BidKingMainForm_Title",
           "SourceString": "即刻落槌",
-          "LocalizedString": "Going, Going, Gone!"
+          "LocalizedString": "即刻落槌"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_014.UI_YH_CityGameplay_List_014",
@@ -401,13 +403,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "ActWork": {
-        "GameplayId": "ActWork",
+        "GameplayID": "ActWork",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_UI_C.ST_UI_C",
           "Key": "DT_CityGamePlayDataTable_actwork",
           "SourceString": "添砖加瓦",
-          "LocalizedString": "Brick by Brick"
+          "LocalizedString": "添砖加瓦"
         },
         "GameplayIcon": {
           "AssetPathName": "/Game/UI/UI/GameplayEntrance/FunctionIcon/UI_YH_CityGameplay_List_015.UI_YH_CityGameplay_List_015",
@@ -430,13 +432,13 @@
         "bCreateSlotInCityGameplay": true
       },
       "Planting": {
-        "GameplayId": "Planting",
+        "GameplayID": "Planting",
         "RegisterGuideID": "None",
         "GameplayText": {
           "TableId": "/Game/Text/ST_UI_XZC.ST_UI_XZC",
           "Key": "Planting",
           "SourceString": "田地种植",
-          "LocalizedString": "Planting"
+          "LocalizedString": "田地种植"
         },
         "GameplayIcon": {
           "AssetPathName": "",
